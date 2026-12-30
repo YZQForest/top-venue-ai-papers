@@ -1,7 +1,7 @@
 # 无法自动下载 / 待手动处理论文链接清单
 
-- **更新时间（UTC）**：`2026-12-29T12:33:05Z`
-- **下载失败 / 返回非PDF（可优先重试或浏览器手动打开）**：**287** 篇
+- **更新时间（UTC）**：`2026-12-30T00:32:50Z`
+- **下载失败 / 返回非PDF（可优先重试或浏览器手动打开）**：**313** 篇
 - **闭源期刊 / 暂无公开 OA PDF（请走校园网/机构订阅或 Scholar）**：**914** 篇
 
 ## 一、下载失败 / 非 PDF 响应（完整链接）
@@ -1154,6 +1154,110 @@
    - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
    - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3767718) | [原尝试PDF](https://inria.hal.science/hal-05696316v1/file/progressivis_hal.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=ProgressiVis%3A%20A%20Language%20and%20Environment%20for%20Progressive%20Data%20Analysis%20and%20Visualization) · DOI: `10.1109/tvcg.2026.3767718`
 
+288. `1C|PR` **An ER-rule-based probabilistic linguistic MAGDM method with personalized semantic calibration, multi-dimensional hesitancy measurement and game-theoretic weighting** (2026-12-12)
+   - 状态: `failed` · 原因: HTTP 403: Forbidden
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115496) | [原尝试PDF](https://doi.org/10.2139/ssrn.7566449) | [Google Scholar](https://scholar.google.com/scholar?q=An%20ER-rule-based%20probabilistic%20linguistic%20MAGDM%20method%20with%20personalized%20semantic%20calibration%2C%20multi-dimensional%20hesitancy%20measurement%20and%20game-theoretic%20weighting) · DOI: `10.1016/j.patcog.2026.115496`
+
+289. `1C|TOG` **SchurVBD: Accelerating Vertex Block Descent by Mitigating Pseudo-Stiffness via Local Schur Relaxation** (2026-12-10)
+   - 状态: `failed` · 原因: HTTP 403: Forbidden
+   - 链接: [原文/DOI](https://doi.org/10.1145/3872759) | [原尝试PDF](https://dl.acm.org/doi/pdf/10.1145/3872759?download=true) | [Google Scholar](https://scholar.google.com/scholar?q=SchurVBD%3A%20Accelerating%20Vertex%20Block%20Descent%20by%20Mitigating%20Pseudo-Stiffness%20via%20Local%20Schur%20Relaxation) · DOI: `10.1145/3872759`
+
+290. `1C|PR` **OwareMatch: Transferring open-set knowledge for open-set semi-supervised learning** (2026-12-10)
+   - 状态: `failed` · 原因: HTTP 403: Forbidden
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115473) | [原尝试PDF](https://papers.ssrn.com/sol3/Delivery.cfm/e415bbbb-e757-4b53-b480-68e37067fd82-MECA.pdf?abstractid=7076373&mirid=1) | [Google Scholar](https://scholar.google.com/scholar?q=OwareMatch%3A%20Transferring%20open-set%20knowledge%20for%20open-set%20semi-supervised%20learning) · DOI: `10.1016/j.patcog.2026.115473`
+
+291. `1C|IJCV` **L-ROPE: Tackling 3D Continual Test-Time Domain Shifts via LoRA Routing and Progressive Expansion** (2026-12-08)
+   - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
+   - 链接: [原文/DOI](https://doi.org/10.1007/s11263-026-03148-9) | [原尝试PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-03148-9.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=L-ROPE%3A%20Tackling%203D%20Continual%20Test-Time%20Domain%20Shifts%20via%20LoRA%20Routing%20and%20Progressive%20Expansion) · DOI: `10.1007/s11263-026-03148-9`
+
+292. `1C|TOG` **Complexity-Driven Construction of Sparse Hierarchies for Implicit Constructive Solid Geometry** (2026-12-08)
+   - 状态: `failed` · 原因: HTTP 403: Forbidden
+   - 链接: [原文/DOI](https://doi.org/10.1145/3873960) | [原尝试PDF](https://dl.acm.org/doi/pdf/10.1145/3873960?download=true) | [Google Scholar](https://scholar.google.com/scholar?q=Complexity-Driven%20Construction%20of%20Sparse%20Hierarchies%20for%20Implicit%20Constructive%20Solid%20Geometry) · DOI: `10.1145/3873960`
+
+293. `1C|IJCV` **Memory-Guided Completion Network for Incomplete-Modality Text-Based Person Re-Identification** (2026-12-05)
+   - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
+   - 链接: [原文/DOI](https://doi.org/10.1007/s11263-026-03141-2) | [原尝试PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-03141-2.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=Memory-Guided%20Completion%20Network%20for%20Incomplete-Modality%20Text-Based%20Person%20Re-Identification) · DOI: `10.1007/s11263-026-03141-2`
+
+294. `1C|IJCV` **Learning Generalizable Dynamic Radiance Fields from Monocular Videos** (2026-12-04)
+   - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
+   - 链接: [原文/DOI](https://doi.org/10.1007/s11263-026-03130-5) | [原尝试PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-03130-5.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=Learning%20Generalizable%20Dynamic%20Radiance%20Fields%20from%20Monocular%20Videos) · DOI: `10.1007/s11263-026-03130-5`
+
+295. `1C|IJCV` **Memories in the Mind’s Eye: A Systematic Review of Video Memorability** (2026-12-02)
+   - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
+   - 链接: [原文/DOI](https://doi.org/10.1007/s11263-026-03134-1) | [原尝试PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-03134-1.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=Memories%20in%20the%20Mind%E2%80%99s%20Eye%3A%20A%20Systematic%20Review%20of%20Video%20Memorability) · DOI: `10.1007/s11263-026-03134-1`
+
+296. `1C|TOG` **An SPH Method for Elastoplastic Fracture with St. Venant-Kirchhoff Elasticity** (2026-12-01)
+   - 状态: `failed` · 原因: HTTP 403: Forbidden
+   - 链接: [原文/DOI](https://doi.org/10.1145/3872758) | [原尝试PDF](https://dl.acm.org/doi/pdf/10.1145/3872758?download=true) | [Google Scholar](https://scholar.google.com/scholar?q=An%20SPH%20Method%20for%20Elastoplastic%20Fracture%20with%20St.%20Venant-Kirchhoff%20Elasticity) · DOI: `10.1145/3872758`
+
+297. `1C|AIJ` **Breaking the Question-Value Dilemma: A Data-Efficient Human-Machine Collaboration for Consensus Acceleration** (2026-12-01)
+   - 状态: `failed` · 原因: HTTP 403: Forbidden
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.artint.2026.104681) | [原尝试PDF](https://www.sciencedirect.com/science/article/pii/S0004370226002079/pdf) | [Google Scholar](https://scholar.google.com/scholar?q=Breaking%20the%20Question-Value%20Dilemma%3A%20A%20Data-Efficient%20Human-Machine%20Collaboration%20for%20Consensus%20Acceleration) · DOI: `10.1016/j.artint.2026.104681`
+
+298. `1C|NeuralNetw` **Quantum reservoir computing has a copy bound: nonlinear temporal memory is limited by injected state copies** (2026-12-01)
+   - 状态: `failed` · 原因: HTTP 403: Forbidden
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110068) | [原尝试PDF](https://www.sciencedirect.com/science/article/pii/S0893608026015200/pdf) | [Google Scholar](https://scholar.google.com/scholar?q=Quantum%20reservoir%20computing%20has%20a%20copy%20bound%3A%20nonlinear%20temporal%20memory%20is%20limited%20by%20injected%20state%20copies) · DOI: `10.1016/j.neunet.2026.110068`
+
+299. `1C|IJCV` **Trigger Modulation via Motion Awareness and Sparse Keyframe Injection for Video Backdoor Attacks** (2026-11-30)
+   - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
+   - 链接: [原文/DOI](https://doi.org/10.1007/s11263-026-03102-9) | [原尝试PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-03102-9.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=Trigger%20Modulation%20via%20Motion%20Awareness%20and%20Sparse%20Keyframe%20Injection%20for%20Video%20Backdoor%20Attacks) · DOI: `10.1007/s11263-026-03102-9`
+
+300. `1C|IJCV` **Weather4Geo: Language-Guided Weather–Content Disentangling for All-Weather Drone Visual Geo-Localization** (2026-11-25)
+   - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
+   - 链接: [原文/DOI](https://doi.org/10.1007/s11263-026-03064-y) | [原尝试PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-03064-y.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=Weather4Geo%3A%20Language-Guided%20Weather%E2%80%93Content%20Disentangling%20for%20All-Weather%20Drone%20Visual%20Geo-Localization) · DOI: `10.1007/s11263-026-03064-y`
+
+301. `1C|CompLing` **Papers Without Code: Availability of GitHub Repositories Linked in *CL Publications** (2026-11-21)
+   - 状态: `failed` · 原因: HTTP 403: Forbidden
+   - 链接: [原文/DOI](https://doi.org/10.1162/coli.a.661) | [原尝试PDF](https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.661/2632375/coli.a.661.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=Papers%20Without%20Code%3A%20Availability%20of%20GitHub%20Repositories%20Linked%20in%20%2ACL%20Publications) · DOI: `10.1162/coli.a.661`
+
+302. `1C|IJCV` **Sound2Vision: Generating Diverse Visuals from Audio through Cross-Modal Latent Alignment** (2026-11-21)
+   - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
+   - 链接: [原文/DOI](https://doi.org/10.1007/s11263-026-03106-5) | [原尝试PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-03106-5.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=Sound2Vision%3A%20Generating%20Diverse%20Visuals%20from%20Audio%20through%20Cross-Modal%20Latent%20Alignment) · DOI: `10.1007/s11263-026-03106-5`
+
+303. `1C|IJCV` **APEX: Exploiting Anatomical and Pathological Insights for Context-Aware Gaze Estimation** (2026-11-19)
+   - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
+   - 链接: [原文/DOI](https://doi.org/10.1007/s11263-026-03127-0) | [原尝试PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-03127-0.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=APEX%3A%20Exploiting%20Anatomical%20and%20Pathological%20Insights%20for%20Context-Aware%20Gaze%20Estimation) · DOI: `10.1007/s11263-026-03127-0`
+
+304. `1C|IJCV` **GRAIL: Granularity Adaptive Representation for Class-Incremental Learning with Granular-Ball** (2026-11-19)
+   - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
+   - 链接: [原文/DOI](https://doi.org/10.1007/s11263-026-03091-9) | [原尝试PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-03091-9.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=GRAIL%3A%20Granularity%20Adaptive%20Representation%20for%20Class-Incremental%20Learning%20with%20Granular-Ball) · DOI: `10.1007/s11263-026-03091-9`
+
+305. `1C|AIJ` **Fair lotteries for collective choice** (2026-11-18)
+   - 状态: `failed` · 原因: HTTP 403: Forbidden
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.artint.2026.104661) | [原尝试PDF](https://www.sciencedirect.com/science/article/pii/S0004370226001876/pdf) | [Google Scholar](https://scholar.google.com/scholar?q=Fair%20lotteries%20for%20collective%20choice) · DOI: `10.1016/j.artint.2026.104661`
+
+306. `1C|AIJ` **Efficient extraction of EL+-ontology deductive modules** (2026-11-14)
+   - 状态: `failed` · 原因: HTTP 403: Forbidden
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.artint.2026.104658) | [原尝试PDF](https://www.sciencedirect.com/science/article/pii/S0004370226001840/pdf) | [Google Scholar](https://scholar.google.com/scholar?q=Efficient%20extraction%20of%20EL%2B-ontology%20deductive%20modules) · DOI: `10.1016/j.artint.2026.104658`
+
+307. `1C|AIJ` **Controlled query evaluation under epistemic policies** (2026-11-12)
+   - 状态: `failed` · 原因: HTTP 403: Forbidden
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.artint.2026.104657) | [原尝试PDF](https://www.sciencedirect.com/science/article/pii/S0004370226001839/pdf) | [Google Scholar](https://scholar.google.com/scholar?q=Controlled%20query%20evaluation%20under%20epistemic%20policies) · DOI: `10.1016/j.artint.2026.104657`
+
+308. `1C|IJCV` **3D CoCa v2: Contrastive Learners with Test-Time Search for Generalizable Spatial Intelligence** (2026-11-05)
+   - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
+   - 链接: [原文/DOI](https://doi.org/10.1007/s11263-026-03114-5) | [原尝试PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-03114-5.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=3D%20CoCa%20v2%3A%20Contrastive%20Learners%20with%20Test-Time%20Search%20for%20Generalizable%20Spatial%20Intelligence) · DOI: `10.1007/s11263-026-03114-5`
+
+309. `1C|IJCV` **Saving for the Future: Enhancing Generalization via Partial Logic Regularization** (2026-11-02)
+   - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
+   - 链接: [原文/DOI](https://doi.org/10.1007/s11263-026-03105-6) | [原尝试PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-03105-6.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=Saving%20for%20the%20Future%3A%20Enhancing%20Generalization%20via%20Partial%20Logic%20Regularization) · DOI: `10.1007/s11263-026-03105-6`
+
+310. `1C|IJCV` **BBoxMaskPose v2: Expanding Mutual Conditioning to 3D** (2026-11-01)
+   - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
+   - 链接: [原文/DOI](https://doi.org/10.1007/s11263-026-03113-6) | [原尝试PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-03113-6.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=BBoxMaskPose%20v2%3A%20Expanding%20Mutual%20Conditioning%20to%203D) · DOI: `10.1007/s11263-026-03113-6`
+
+311. `1C|IJCV` **Flexible Focus Sampling for Depth from Focus** (2026-10-29)
+   - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
+   - 链接: [原文/DOI](https://doi.org/10.1007/s11263-026-03104-7) | [原尝试PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-03104-7.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=Flexible%20Focus%20Sampling%20for%20Depth%20from%20Focus) · DOI: `10.1007/s11263-026-03104-7`
+
+312. `1C|IJCV` **EdgePoint2: Compact Descriptors for Superior Efficiency and Accuracy** (2026-10-28)
+   - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
+   - 链接: [原文/DOI](https://doi.org/10.1007/s11263-026-03085-7) | [原尝试PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-03085-7.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=EdgePoint2%3A%20Compact%20Descriptors%20for%20Superior%20Efficiency%20and%20Accuracy) · DOI: `10.1007/s11263-026-03085-7`
+
+313. `1C|IJCV` **Reconstruction and Restoration of 4D Light Fields via Super-resolved Inverse Image-Based Rendering** (2026-10-28)
+   - 状态: `non_pdf` · 原因: 链接返回非PDF内容（可能需机构订阅或人工打开验证）
+   - 链接: [原文/DOI](https://doi.org/10.1007/s11263-026-03111-8) | [原尝试PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-03111-8.pdf) | [Google Scholar](https://scholar.google.com/scholar?q=Reconstruction%20and%20Restoration%20of%204D%20Light%20Fields%20via%20Super-resolved%20Inverse%20Image-Based%20Rendering) · DOI: `10.1007/s11263-026-03111-8`
+
 
 ## 二、暂无公开 OA PDF（闭源 / 需机构权限）
 
@@ -2018,146 +2122,146 @@
 287. `1C|TPAMI` **Mr. DETR++: Instructive Multi-Route Training for Detection Transformers With Mixture-of-Experts** (2027-01-01)
    - 链接: [原文/DOI](https://doi.org/10.1109/tpami.2026.3743281) | [Google Scholar](https://scholar.google.com/scholar?q=Mr.%20DETR%2B%2B%3A%20Instructive%20Multi-Route%20Training%20for%20Detection%20Transformers%20With%20Mixture-of-Experts) · DOI: `10.1109/tpami.2026.3743281`
 
-288. `1C|NeuralNetw` **Fixed-time H∞ output synchronization for directed coupled reaction–diffusion neural networks with multiple delayed and adaptive output couplings** (2026-12-26)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110066) | [Google Scholar](https://scholar.google.com/scholar?q=Fixed-time%20H%E2%88%9E%20output%20synchronization%20for%20directed%20coupled%20reaction%E2%80%93diffusion%20neural%20networks%20with%20multiple%20delayed%20and%20adaptive%20output%20couplings) · DOI: `10.1016/j.neunet.2026.110066`
-
-289. `1C|PR` **A shared prompt pool learning with adaptive scale cross-attention for zero-shot anomaly detection** (2026-12-23)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115577) | [Google Scholar](https://scholar.google.com/scholar?q=A%20shared%20prompt%20pool%20learning%20with%20adaptive%20scale%20cross-attention%20for%20zero-shot%20anomaly%20detection) · DOI: `10.1016/j.patcog.2026.115577`
-
-290. `1C|TNNLS` **Certifiable Robust Defense for Trustworthy Autonomous Driving via Smoothed Adversarial Reinforcement Learning** (2026-12-22)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3764361) | [Google Scholar](https://scholar.google.com/scholar?q=Certifiable%20Robust%20Defense%20for%20Trustworthy%20Autonomous%20Driving%20via%20Smoothed%20Adversarial%20Reinforcement%20Learning) · DOI: `10.1109/tnnls.2026.3764361`
-
-291. `1C|MedIA` **Jigsaw-based hierarchical modeling self-supervised learning method for explainable ultrasound images recognition** (2026-12-22)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104435) | [Google Scholar](https://scholar.google.com/scholar?q=Jigsaw-based%20hierarchical%20modeling%20self-supervised%20learning%20method%20for%20explainable%20ultrasound%20images%20recognition) · DOI: `10.1016/j.media.2026.104435`
-
-292. `1C|PR` **Generalizable face forgery detection via Spatial-Frequency Decoupling and Knowledge Distillation-Guided Gated Fusion** (2026-12-21)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115540) | [Google Scholar](https://scholar.google.com/scholar?q=Generalizable%20face%20forgery%20detection%20via%20Spatial-Frequency%20Decoupling%20and%20Knowledge%20Distillation-Guided%20Gated%20Fusion) · DOI: `10.1016/j.patcog.2026.115540`
-
-293. `1C|PR` **Knowledge-guided vision-language feature enhancement for video anomaly detection** (2026-12-21)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115567) | [Google Scholar](https://scholar.google.com/scholar?q=Knowledge-guided%20vision-language%20feature%20enhancement%20for%20video%20anomaly%20detection) · DOI: `10.1016/j.patcog.2026.115567`
-
-294. `1C|ISPRS` **A vision-language framework incorporating style alignment and temporal selection for haze-robust remote sensing change detection** (2026-12-19)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.12.016) | [Google Scholar](https://scholar.google.com/scholar?q=A%20vision-language%20framework%20incorporating%20style%20alignment%20and%20temporal%20selection%20for%20haze-robust%20remote%20sensing%20change%20detection) · DOI: `10.1016/j.isprsjprs.2026.12.016`
-
-295. `1C|InfoFusion` **Data fusion approaches combining maternal-fetal data and ultrasound imaging to improve mode of delivery prediction after labour induction** (2026-12-18)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105080) | [Google Scholar](https://scholar.google.com/scholar?q=Data%20fusion%20approaches%20combining%20maternal-fetal%20data%20and%20ultrasound%20imaging%20to%20improve%20mode%20of%20delivery%20prediction%20after%20labour%20induction) · DOI: `10.1016/j.inffus.2026.105080`
-
-296. `1C|CVIU` **LF-BEV: Learned Frustum Positional Encoding and 3D spatial denoising for Transformer-based 3D detection** (2026-12-17)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105067) | [Google Scholar](https://scholar.google.com/scholar?q=LF-BEV%3A%20Learned%20Frustum%20Positional%20Encoding%20and%203D%20spatial%20denoising%20for%20Transformer-based%203D%20detection) · DOI: `10.1016/j.cviu.2026.105067`
-
-297. `1C|TPAMI` **MAP: Efficient and Scalable Multimodal Learning for Air Quality Forecasting** (2026-12-15)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tpami.2026.3764305) | [Google Scholar](https://scholar.google.com/scholar?q=MAP%3A%20Efficient%20and%20Scalable%20Multimodal%20Learning%20for%20Air%20Quality%20Forecasting) · DOI: `10.1109/tpami.2026.3764305`
-
-298. `1C|PR` **Open-vocabulary multi-label image recognition via Triplet Expert Distillation** (2026-12-15)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115485) | [Google Scholar](https://scholar.google.com/scholar?q=Open-vocabulary%20multi-label%20image%20recognition%20via%20Triplet%20Expert%20Distillation) · DOI: `10.1016/j.patcog.2026.115485`
-
-299. `1C|NeuralNetw` **Mitigating optimization stagnation in physics-informed neural networks via a non-monotonic activation function with adaptive affine transformation** (2026-12-15)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110045) | [Google Scholar](https://scholar.google.com/scholar?q=Mitigating%20optimization%20stagnation%20in%20physics-informed%20neural%20networks%20via%20a%20non-monotonic%20activation%20function%20with%20adaptive%20affine%20transformation) · DOI: `10.1016/j.neunet.2026.110045`
-
-300. `1C|NeuralNetw` **Resilient dynamic event-triggered synchronization of fractional-order clifford-valued fuzzy cellular neural networks with mixed delays and image authentication** (2026-12-15)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109981) | [Google Scholar](https://scholar.google.com/scholar?q=Resilient%20dynamic%20event-triggered%20synchronization%20of%20fractional-order%20clifford-valued%20fuzzy%20cellular%20neural%20networks%20with%20mixed%20delays%20and%20image%20authentication) · DOI: `10.1016/j.neunet.2026.109981`
-
-301. `1C|NeuralNetw` **Electromagneto-thermal analysis of Walters-B hybrid nanofluid over a Riga plate using fuzzy logic and artificial neural networks** (2026-12-15)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110038) | [Google Scholar](https://scholar.google.com/scholar?q=Electromagneto-thermal%20analysis%20of%20Walters-B%20hybrid%20nanofluid%20over%20a%20Riga%20plate%20using%20fuzzy%20logic%20and%20artificial%20neural%20networks) · DOI: `10.1016/j.neunet.2026.110038`
-
-302. `1C|TIP` **Light Field Video Compression With Scene-Adaptive Rate-Distortion Optimization and 4D Gaussian Splatting** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tip.2026.3761549) | [Google Scholar](https://scholar.google.com/scholar?q=Light%20Field%20Video%20Compression%20With%20Scene-Adaptive%20Rate-Distortion%20Optimization%20and%204D%20Gaussian%20Splatting) · DOI: `10.1109/tip.2026.3761549`
-
-303. `1C|ISPRS` **Adaptive cross-modal feature learning with joint detection and description for image-to-point cloud matching** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.12.007) | [Google Scholar](https://scholar.google.com/scholar?q=Adaptive%20cross-modal%20feature%20learning%20with%20joint%20detection%20and%20description%20for%20image-to-point%20cloud%20matching) · DOI: `10.1016/j.isprsjprs.2026.12.007`
-
-304. `1C|NeuralNetw` **CSWin-EDVM3D: A multi-modal dynamic voxelization-based 3D detection algorithm in vehicle-side and road-side settings** (2026-12-13)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110039) | [Google Scholar](https://scholar.google.com/scholar?q=CSWin-EDVM3D%3A%20A%20multi-modal%20dynamic%20voxelization-based%203D%20detection%20algorithm%20in%20vehicle-side%20and%20road-side%20settings) · DOI: `10.1016/j.neunet.2026.110039`
-
-305. `1C|InfoFusion` **ODFNet: An orthogonal diffusion fusion network for multimodal emotion recognition in conversation** (2026-12-12)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105076) | [Google Scholar](https://scholar.google.com/scholar?q=ODFNet%3A%20An%20orthogonal%20diffusion%20fusion%20network%20for%20multimodal%20emotion%20recognition%20in%20conversation) · DOI: `10.1016/j.inffus.2026.105076`
-
-306. `1C|InfoFusion` **AdverseMoE: A degradation-semantic information fusion framework for weather-invariant aerial object detection** (2026-12-11)
-   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.7284341) | [Google Scholar](https://scholar.google.com/scholar?q=AdverseMoE%3A%20A%20degradation-semantic%20information%20fusion%20framework%20for%20weather-invariant%20aerial%20object%20detection) · DOI: `10.1016/j.inffus.2026.105068`
-
-307. `1C|PR` **Angle-aware conformal certification for oriented object detection in optical aerial imagery** (2026-12-11)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115454) | [Google Scholar](https://scholar.google.com/scholar?q=Angle-aware%20conformal%20certification%20for%20oriented%20object%20detection%20in%20optical%20aerial%20imagery) · DOI: `10.1016/j.patcog.2026.115454`
-
-308. `1C|PR` **Rethinking domain adaptation via semantic prompts and object-aware mixing for adverse-weather object detection** (2026-12-09)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115494) | [Google Scholar](https://scholar.google.com/scholar?q=Rethinking%20domain%20adaptation%20via%20semantic%20prompts%20and%20object-aware%20mixing%20for%20adverse-weather%20object%20detection) · DOI: `10.1016/j.patcog.2026.115494`
-
-309. `1C|NeuralNetw` **Category-consistency-guided style alignment for cross-domain semantic segmentation** (2026-12-09)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109988) | [Google Scholar](https://scholar.google.com/scholar?q=Category-consistency-guided%20style%20alignment%20for%20cross-domain%20semantic%20segmentation) · DOI: `10.1016/j.neunet.2026.109988`
-
-310. `1C|NeuralNetw` **Memflector-coupled Hopfield neural network: Optoelectronic memory-induced complex dynamics and image encryption** (2026-12-08)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109914) | [Google Scholar](https://scholar.google.com/scholar?q=Memflector-coupled%20Hopfield%20neural%20network%3A%20Optoelectronic%20memory-induced%20complex%20dynamics%20and%20image%20encryption) · DOI: `10.1016/j.neunet.2026.109914`
-
-311. `1C|TACL` **ATQA: A Multimodal Arabic Benchmark for Textbook Question Answering** (2026-12-07)
-   - 链接: [原文/DOI](https://doi.org/10.1162/tacl.a.832) | [Google Scholar](https://scholar.google.com/scholar?q=ATQA%3A%20A%20Multimodal%20Arabic%20Benchmark%20for%20Textbook%20Question%20Answering) · DOI: `10.1162/tacl.a.832`
-
-312. `1C|NeuralNetw` **TSR-Net: Text-guided semantic rectification for underwater instance segmentation** (2026-12-07)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109989) | [Google Scholar](https://scholar.google.com/scholar?q=TSR-Net%3A%20Text-guided%20semantic%20rectification%20for%20underwater%20instance%20segmentation) · DOI: `10.1016/j.neunet.2026.109989`
-
-313. `1C|NeuralNetw` **Expansion-selection adaptive point-cloud sampling for neural network approximation of partial differential equations with low-regularity solutions** (2026-12-07)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110025) | [Google Scholar](https://scholar.google.com/scholar?q=Expansion-selection%20adaptive%20point-cloud%20sampling%20for%20neural%20network%20approximation%20of%20partial%20differential%20equations%20with%20low-regularity%20solutions) · DOI: `10.1016/j.neunet.2026.110025`
-
-314. `1C|ISPRS` **Physics-aware parameter-token learning for single-source domain generalization in SAR ship semantic segmentation** (2026-12-05)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.11.010) | [Google Scholar](https://scholar.google.com/scholar?q=Physics-aware%20parameter-token%20learning%20for%20single-source%20domain%20generalization%20in%20SAR%20ship%20semantic%20segmentation) · DOI: `10.1016/j.isprsjprs.2026.11.010`
-
-315. `1C|NeuralNetw` **HAGAN: Hypergraph and attention-driven multi-modal brain MRI translation with tumor structure awareness** (2026-12-04)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109992) | [Google Scholar](https://scholar.google.com/scholar?q=HAGAN%3A%20Hypergraph%20and%20attention-driven%20multi-modal%20brain%20MRI%20translation%20with%20tumor%20structure%20awareness) · DOI: `10.1016/j.neunet.2026.109992`
-
-316. `1C|NeuralNetw` **Enhanced fixed-time synchronization of quaternion-valued T-S fuzzy neural networks with application to dual-keystream image encryption** (2026-12-04)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109995) | [Google Scholar](https://scholar.google.com/scholar?q=Enhanced%20fixed-time%20synchronization%20of%20quaternion-valued%20T-S%20fuzzy%20neural%20networks%20with%20application%20to%20dual-keystream%20image%20encryption) · DOI: `10.1016/j.neunet.2026.109995`
-
-317. `1C|CVIU` **Multi-band Frequency-domain Supervision Network for camouflaged object detection** (2026-12-04)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105044) | [Google Scholar](https://scholar.google.com/scholar?q=Multi-band%20Frequency-domain%20Supervision%20Network%20for%20camouflaged%20object%20detection) · DOI: `10.1016/j.cviu.2026.105044`
-
-318. `1C|TMLR` **Latent Point Collapse on a Low Dimensional Embedding in Deep Neural Network Classifiers** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=h0IFTvq5Uj) | [Google Scholar](https://scholar.google.com/scholar?q=Latent%20Point%20Collapse%20on%20a%20Low%20Dimensional%20Embedding%20in%20Deep%20Neural%20Network%20Classifiers) · DOI: `10.48550/arxiv.2310.08224`
-
-319. `1C|TNNLS` **Robustness of Multiple Equilibria in Switched Neural Networks With Parameter Perturbations** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3755091) | [Google Scholar](https://scholar.google.com/scholar?q=Robustness%20of%20Multiple%20Equilibria%20in%20Switched%20Neural%20Networks%20With%20Parameter%20Perturbations) · DOI: `10.1109/tnnls.2026.3755091`
-
-320. `1C|NeuralNetw` **Layer-Sensitivity-Guided Tensor Ring Decomposition and Rank Pruning for Neural Network Compression** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110063) | [Google Scholar](https://scholar.google.com/scholar?q=Layer-Sensitivity-Guided%20Tensor%20Ring%20Decomposition%20and%20Rank%20Pruning%20for%20Neural%20Network%20Compression) · DOI: `10.1016/j.neunet.2026.110063`
-
-321. `1C|NeuralNetw` **LLM Entails Cognition: Deep Knowledge Tracing through Cognitive Prior Distillation** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110080) | [Google Scholar](https://scholar.google.com/scholar?q=LLM%20Entails%20Cognition%3A%20Deep%20Knowledge%20Tracing%20through%20Cognitive%20Prior%20Distillation) · DOI: `10.1016/j.neunet.2026.110080`
-
-322. `1C|NeuralNetw` **Periodic solutions and incremental exponential stability of recurrent neural networks with piecewise constant argument of generalized type** (2026-11-30)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109977) | [Google Scholar](https://scholar.google.com/scholar?q=Periodic%20solutions%20and%20incremental%20exponential%20stability%20of%20recurrent%20neural%20networks%20with%20piecewise%20constant%20argument%20of%20generalized%20type) · DOI: `10.1016/j.neunet.2026.109977`
-
-323. `1C|ISPRS` **MSDiff: Time-adaptive diffusion framework with texture-semantic condition for multispectral image semantic segmentation** (2026-11-25)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.11.015) | [Google Scholar](https://scholar.google.com/scholar?q=MSDiff%3A%20Time-adaptive%20diffusion%20framework%20with%20texture-semantic%20condition%20for%20multispectral%20image%20semantic%20segmentation) · DOI: `10.1016/j.isprsjprs.2026.11.015`
-
-324. `1C|TNNLS` **A Discrete-Time Gradient Neural Network With Adaptive Step Size for Time-Varying Nonlinear Optimization** (2026-11-24)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3752135) | [Google Scholar](https://scholar.google.com/scholar?q=A%20Discrete-Time%20Gradient%20Neural%20Network%20With%20Adaptive%20Step%20Size%20for%20Time-Varying%20Nonlinear%20Optimization) · DOI: `10.1109/tnnls.2026.3752135`
-
-325. `1C|CVIU` **Multimodal higher-order statistical adapter for video action recognition** (2026-11-24)
-   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.6685701) | [Google Scholar](https://scholar.google.com/scholar?q=Multimodal%20higher-order%20statistical%20adapter%20for%20video%20action%20recognition) · DOI: `10.1016/j.cviu.2026.105000`
-
-326. `1C|ISPRS` **DySegISW: A temporal deep learning framework for the dynamic segmentation of internal solitary waves from geostationary satellite imagery** (2026-11-20)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.11.014) | [Google Scholar](https://scholar.google.com/scholar?q=DySegISW%3A%20A%20temporal%20deep%20learning%20framework%20for%20the%20dynamic%20segmentation%20of%20internal%20solitary%20waves%20from%20geostationary%20satellite%20imagery) · DOI: `10.1016/j.isprsjprs.2026.11.014`
-
-327. `1C|ISPRS` **Hyperbolic vision-language cross-domain segmentation for multi-defect in tunnel linings** (2026-11-18)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.11.012) | [Google Scholar](https://scholar.google.com/scholar?q=Hyperbolic%20vision-language%20cross-domain%20segmentation%20for%20multi-defect%20in%20tunnel%20linings) · DOI: `10.1016/j.isprsjprs.2026.11.012`
-
-328. `1C|ISPRS` **LACLNet: Remote sensing semantic segmentation via language-aided context learning under incomplete supervision** (2026-11-18)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.11.011) | [Google Scholar](https://scholar.google.com/scholar?q=LACLNet%3A%20Remote%20sensing%20semantic%20segmentation%20via%20language-aided%20context%20learning%20under%20incomplete%20supervision) · DOI: `10.1016/j.isprsjprs.2026.11.011`
-
-329. `1C|ISPRS` **ASMS-YOLO: Asymmetric spatial multi-scale enhancement for object detection in aerial imagery** (2026-11-16)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.11.001) | [Google Scholar](https://scholar.google.com/scholar?q=ASMS-YOLO%3A%20Asymmetric%20spatial%20multi-scale%20enhancement%20for%20object%20detection%20in%20aerial%20imagery) · DOI: `10.1016/j.isprsjprs.2026.11.001`
-
-330. `1C|CVIU` **Efficient camera pose estimation for single and multiple scenes using performer attention encoders** (2026-11-03)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.104998) | [Google Scholar](https://scholar.google.com/scholar?q=Efficient%20camera%20pose%20estimation%20for%20single%20and%20multiple%20scenes%20using%20performer%20attention%20encoders) · DOI: `10.1016/j.cviu.2026.104998`
-
-331. `1C|CVIU` **From explicit to implicit prompts: Modeling uncertainty for camouflaged object detection** (2026-10-30)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.104993) | [Google Scholar](https://scholar.google.com/scholar?q=From%20explicit%20to%20implicit%20prompts%3A%20Modeling%20uncertainty%20for%20camouflaged%20object%20detection) · DOI: `10.1016/j.cviu.2026.104993`
-
-332. `1C|NeuralNetw` **Local fixed-time multistability of impulsive Hopfield neural networks under generalized impulsive sequence designs with applications to color image associative memories** (2026-12-28)
+288. `1C|NeuralNetw` **Local fixed-time multistability of impulsive Hopfield neural networks under generalized impulsive sequence designs with applications to color image associative memories** (2026-12-28)
    - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110069) | [Google Scholar](https://scholar.google.com/scholar?q=Local%20fixed-time%20multistability%20of%20impulsive%20Hopfield%20neural%20networks%20under%20generalized%20impulsive%20sequence%20designs%20with%20applications%20to%20color%20image%20associative%20memories) · DOI: `10.1016/j.neunet.2026.110069`
 
-333. `1C|NeuralNetw` **Event-triggered exponential synchronization for delayed memristive neural networks** (2026-12-28)
+289. `1C|NeuralNetw` **Event-triggered exponential synchronization for delayed memristive neural networks** (2026-12-28)
    - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110067) | [Google Scholar](https://scholar.google.com/scholar?q=Event-triggered%20exponential%20synchronization%20for%20delayed%20memristive%20neural%20networks) · DOI: `10.1016/j.neunet.2026.110067`
 
-334. `1C|ISPRS` **An integrated framework for nighttime cloud type analysis: combining clustering and semantic segmentation to quantify and predict radiative impacts using ground-based cloud images** (2026-12-28)
+290. `1C|ISPRS` **An integrated framework for nighttime cloud type analysis: combining clustering and semantic segmentation to quantify and predict radiative impacts using ground-based cloud images** (2026-12-28)
    - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.12.043) | [Google Scholar](https://scholar.google.com/scholar?q=An%20integrated%20framework%20for%20nighttime%20cloud%20type%20analysis%3A%20combining%20clustering%20and%20semantic%20segmentation%20to%20quantify%20and%20predict%20radiative%20impacts%20using%20ground-based%20cloud%20images) · DOI: `10.1016/j.isprsjprs.2026.12.043`
+
+291. `1C|NeuralNetw` **Fixed-time H∞ output synchronization for directed coupled reaction–diffusion neural networks with multiple delayed and adaptive output couplings** (2026-12-26)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110066) | [Google Scholar](https://scholar.google.com/scholar?q=Fixed-time%20H%E2%88%9E%20output%20synchronization%20for%20directed%20coupled%20reaction%E2%80%93diffusion%20neural%20networks%20with%20multiple%20delayed%20and%20adaptive%20output%20couplings) · DOI: `10.1016/j.neunet.2026.110066`
+
+292. `1C|PR` **A shared prompt pool learning with adaptive scale cross-attention for zero-shot anomaly detection** (2026-12-23)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115577) | [Google Scholar](https://scholar.google.com/scholar?q=A%20shared%20prompt%20pool%20learning%20with%20adaptive%20scale%20cross-attention%20for%20zero-shot%20anomaly%20detection) · DOI: `10.1016/j.patcog.2026.115577`
+
+293. `1C|TNNLS` **Certifiable Robust Defense for Trustworthy Autonomous Driving via Smoothed Adversarial Reinforcement Learning** (2026-12-22)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3764361) | [Google Scholar](https://scholar.google.com/scholar?q=Certifiable%20Robust%20Defense%20for%20Trustworthy%20Autonomous%20Driving%20via%20Smoothed%20Adversarial%20Reinforcement%20Learning) · DOI: `10.1109/tnnls.2026.3764361`
+
+294. `1C|MedIA` **Jigsaw-based hierarchical modeling self-supervised learning method for explainable ultrasound images recognition** (2026-12-22)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104435) | [Google Scholar](https://scholar.google.com/scholar?q=Jigsaw-based%20hierarchical%20modeling%20self-supervised%20learning%20method%20for%20explainable%20ultrasound%20images%20recognition) · DOI: `10.1016/j.media.2026.104435`
+
+295. `1C|PR` **Generalizable face forgery detection via Spatial-Frequency Decoupling and Knowledge Distillation-Guided Gated Fusion** (2026-12-21)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115540) | [Google Scholar](https://scholar.google.com/scholar?q=Generalizable%20face%20forgery%20detection%20via%20Spatial-Frequency%20Decoupling%20and%20Knowledge%20Distillation-Guided%20Gated%20Fusion) · DOI: `10.1016/j.patcog.2026.115540`
+
+296. `1C|PR` **Knowledge-guided vision-language feature enhancement for video anomaly detection** (2026-12-21)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115567) | [Google Scholar](https://scholar.google.com/scholar?q=Knowledge-guided%20vision-language%20feature%20enhancement%20for%20video%20anomaly%20detection) · DOI: `10.1016/j.patcog.2026.115567`
+
+297. `1C|ISPRS` **A vision-language framework incorporating style alignment and temporal selection for haze-robust remote sensing change detection** (2026-12-19)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.12.016) | [Google Scholar](https://scholar.google.com/scholar?q=A%20vision-language%20framework%20incorporating%20style%20alignment%20and%20temporal%20selection%20for%20haze-robust%20remote%20sensing%20change%20detection) · DOI: `10.1016/j.isprsjprs.2026.12.016`
+
+298. `1C|InfoFusion` **Data fusion approaches combining maternal-fetal data and ultrasound imaging to improve mode of delivery prediction after labour induction** (2026-12-18)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105080) | [Google Scholar](https://scholar.google.com/scholar?q=Data%20fusion%20approaches%20combining%20maternal-fetal%20data%20and%20ultrasound%20imaging%20to%20improve%20mode%20of%20delivery%20prediction%20after%20labour%20induction) · DOI: `10.1016/j.inffus.2026.105080`
+
+299. `1C|CVIU` **LF-BEV: Learned Frustum Positional Encoding and 3D spatial denoising for Transformer-based 3D detection** (2026-12-17)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105067) | [Google Scholar](https://scholar.google.com/scholar?q=LF-BEV%3A%20Learned%20Frustum%20Positional%20Encoding%20and%203D%20spatial%20denoising%20for%20Transformer-based%203D%20detection) · DOI: `10.1016/j.cviu.2026.105067`
+
+300. `1C|TPAMI` **MAP: Efficient and Scalable Multimodal Learning for Air Quality Forecasting** (2026-12-15)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tpami.2026.3764305) | [Google Scholar](https://scholar.google.com/scholar?q=MAP%3A%20Efficient%20and%20Scalable%20Multimodal%20Learning%20for%20Air%20Quality%20Forecasting) · DOI: `10.1109/tpami.2026.3764305`
+
+301. `1C|PR` **Open-vocabulary multi-label image recognition via Triplet Expert Distillation** (2026-12-15)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115485) | [Google Scholar](https://scholar.google.com/scholar?q=Open-vocabulary%20multi-label%20image%20recognition%20via%20Triplet%20Expert%20Distillation) · DOI: `10.1016/j.patcog.2026.115485`
+
+302. `1C|NeuralNetw` **Mitigating optimization stagnation in physics-informed neural networks via a non-monotonic activation function with adaptive affine transformation** (2026-12-15)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110045) | [Google Scholar](https://scholar.google.com/scholar?q=Mitigating%20optimization%20stagnation%20in%20physics-informed%20neural%20networks%20via%20a%20non-monotonic%20activation%20function%20with%20adaptive%20affine%20transformation) · DOI: `10.1016/j.neunet.2026.110045`
+
+303. `1C|NeuralNetw` **Resilient dynamic event-triggered synchronization of fractional-order clifford-valued fuzzy cellular neural networks with mixed delays and image authentication** (2026-12-15)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109981) | [Google Scholar](https://scholar.google.com/scholar?q=Resilient%20dynamic%20event-triggered%20synchronization%20of%20fractional-order%20clifford-valued%20fuzzy%20cellular%20neural%20networks%20with%20mixed%20delays%20and%20image%20authentication) · DOI: `10.1016/j.neunet.2026.109981`
+
+304. `1C|NeuralNetw` **Electromagneto-thermal analysis of Walters-B hybrid nanofluid over a Riga plate using fuzzy logic and artificial neural networks** (2026-12-15)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110038) | [Google Scholar](https://scholar.google.com/scholar?q=Electromagneto-thermal%20analysis%20of%20Walters-B%20hybrid%20nanofluid%20over%20a%20Riga%20plate%20using%20fuzzy%20logic%20and%20artificial%20neural%20networks) · DOI: `10.1016/j.neunet.2026.110038`
+
+305. `1C|TIP` **Light Field Video Compression With Scene-Adaptive Rate-Distortion Optimization and 4D Gaussian Splatting** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tip.2026.3761549) | [Google Scholar](https://scholar.google.com/scholar?q=Light%20Field%20Video%20Compression%20With%20Scene-Adaptive%20Rate-Distortion%20Optimization%20and%204D%20Gaussian%20Splatting) · DOI: `10.1109/tip.2026.3761549`
+
+306. `1C|ISPRS` **Adaptive cross-modal feature learning with joint detection and description for image-to-point cloud matching** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.12.007) | [Google Scholar](https://scholar.google.com/scholar?q=Adaptive%20cross-modal%20feature%20learning%20with%20joint%20detection%20and%20description%20for%20image-to-point%20cloud%20matching) · DOI: `10.1016/j.isprsjprs.2026.12.007`
+
+307. `1C|NeuralNetw` **CSWin-EDVM3D: A multi-modal dynamic voxelization-based 3D detection algorithm in vehicle-side and road-side settings** (2026-12-13)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110039) | [Google Scholar](https://scholar.google.com/scholar?q=CSWin-EDVM3D%3A%20A%20multi-modal%20dynamic%20voxelization-based%203D%20detection%20algorithm%20in%20vehicle-side%20and%20road-side%20settings) · DOI: `10.1016/j.neunet.2026.110039`
+
+308. `1C|InfoFusion` **ODFNet: An orthogonal diffusion fusion network for multimodal emotion recognition in conversation** (2026-12-12)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105076) | [Google Scholar](https://scholar.google.com/scholar?q=ODFNet%3A%20An%20orthogonal%20diffusion%20fusion%20network%20for%20multimodal%20emotion%20recognition%20in%20conversation) · DOI: `10.1016/j.inffus.2026.105076`
+
+309. `1C|InfoFusion` **AdverseMoE: A degradation-semantic information fusion framework for weather-invariant aerial object detection** (2026-12-11)
+   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.7284341) | [Google Scholar](https://scholar.google.com/scholar?q=AdverseMoE%3A%20A%20degradation-semantic%20information%20fusion%20framework%20for%20weather-invariant%20aerial%20object%20detection) · DOI: `10.1016/j.inffus.2026.105068`
+
+310. `1C|PR` **Angle-aware conformal certification for oriented object detection in optical aerial imagery** (2026-12-11)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115454) | [Google Scholar](https://scholar.google.com/scholar?q=Angle-aware%20conformal%20certification%20for%20oriented%20object%20detection%20in%20optical%20aerial%20imagery) · DOI: `10.1016/j.patcog.2026.115454`
+
+311. `1C|PR` **Rethinking domain adaptation via semantic prompts and object-aware mixing for adverse-weather object detection** (2026-12-09)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115494) | [Google Scholar](https://scholar.google.com/scholar?q=Rethinking%20domain%20adaptation%20via%20semantic%20prompts%20and%20object-aware%20mixing%20for%20adverse-weather%20object%20detection) · DOI: `10.1016/j.patcog.2026.115494`
+
+312. `1C|NeuralNetw` **Category-consistency-guided style alignment for cross-domain semantic segmentation** (2026-12-09)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109988) | [Google Scholar](https://scholar.google.com/scholar?q=Category-consistency-guided%20style%20alignment%20for%20cross-domain%20semantic%20segmentation) · DOI: `10.1016/j.neunet.2026.109988`
+
+313. `1C|NeuralNetw` **Memflector-coupled Hopfield neural network: Optoelectronic memory-induced complex dynamics and image encryption** (2026-12-08)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109914) | [Google Scholar](https://scholar.google.com/scholar?q=Memflector-coupled%20Hopfield%20neural%20network%3A%20Optoelectronic%20memory-induced%20complex%20dynamics%20and%20image%20encryption) · DOI: `10.1016/j.neunet.2026.109914`
+
+314. `1C|TACL` **ATQA: A Multimodal Arabic Benchmark for Textbook Question Answering** (2026-12-07)
+   - 链接: [原文/DOI](https://doi.org/10.1162/tacl.a.832) | [Google Scholar](https://scholar.google.com/scholar?q=ATQA%3A%20A%20Multimodal%20Arabic%20Benchmark%20for%20Textbook%20Question%20Answering) · DOI: `10.1162/tacl.a.832`
+
+315. `1C|NeuralNetw` **TSR-Net: Text-guided semantic rectification for underwater instance segmentation** (2026-12-07)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109989) | [Google Scholar](https://scholar.google.com/scholar?q=TSR-Net%3A%20Text-guided%20semantic%20rectification%20for%20underwater%20instance%20segmentation) · DOI: `10.1016/j.neunet.2026.109989`
+
+316. `1C|NeuralNetw` **Expansion-selection adaptive point-cloud sampling for neural network approximation of partial differential equations with low-regularity solutions** (2026-12-07)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110025) | [Google Scholar](https://scholar.google.com/scholar?q=Expansion-selection%20adaptive%20point-cloud%20sampling%20for%20neural%20network%20approximation%20of%20partial%20differential%20equations%20with%20low-regularity%20solutions) · DOI: `10.1016/j.neunet.2026.110025`
+
+317. `1C|ISPRS` **Physics-aware parameter-token learning for single-source domain generalization in SAR ship semantic segmentation** (2026-12-05)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.11.010) | [Google Scholar](https://scholar.google.com/scholar?q=Physics-aware%20parameter-token%20learning%20for%20single-source%20domain%20generalization%20in%20SAR%20ship%20semantic%20segmentation) · DOI: `10.1016/j.isprsjprs.2026.11.010`
+
+318. `1C|NeuralNetw` **HAGAN: Hypergraph and attention-driven multi-modal brain MRI translation with tumor structure awareness** (2026-12-04)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109992) | [Google Scholar](https://scholar.google.com/scholar?q=HAGAN%3A%20Hypergraph%20and%20attention-driven%20multi-modal%20brain%20MRI%20translation%20with%20tumor%20structure%20awareness) · DOI: `10.1016/j.neunet.2026.109992`
+
+319. `1C|NeuralNetw` **Enhanced fixed-time synchronization of quaternion-valued T-S fuzzy neural networks with application to dual-keystream image encryption** (2026-12-04)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109995) | [Google Scholar](https://scholar.google.com/scholar?q=Enhanced%20fixed-time%20synchronization%20of%20quaternion-valued%20T-S%20fuzzy%20neural%20networks%20with%20application%20to%20dual-keystream%20image%20encryption) · DOI: `10.1016/j.neunet.2026.109995`
+
+320. `1C|CVIU` **Multi-band Frequency-domain Supervision Network for camouflaged object detection** (2026-12-04)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105044) | [Google Scholar](https://scholar.google.com/scholar?q=Multi-band%20Frequency-domain%20Supervision%20Network%20for%20camouflaged%20object%20detection) · DOI: `10.1016/j.cviu.2026.105044`
+
+321. `1C|TMLR` **Latent Point Collapse on a Low Dimensional Embedding in Deep Neural Network Classifiers** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=h0IFTvq5Uj) | [Google Scholar](https://scholar.google.com/scholar?q=Latent%20Point%20Collapse%20on%20a%20Low%20Dimensional%20Embedding%20in%20Deep%20Neural%20Network%20Classifiers) · DOI: `10.48550/arxiv.2310.08224`
+
+322. `1C|TNNLS` **Robustness of Multiple Equilibria in Switched Neural Networks With Parameter Perturbations** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3755091) | [Google Scholar](https://scholar.google.com/scholar?q=Robustness%20of%20Multiple%20Equilibria%20in%20Switched%20Neural%20Networks%20With%20Parameter%20Perturbations) · DOI: `10.1109/tnnls.2026.3755091`
+
+323. `1C|NeuralNetw` **Layer-Sensitivity-Guided Tensor Ring Decomposition and Rank Pruning for Neural Network Compression** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110063) | [Google Scholar](https://scholar.google.com/scholar?q=Layer-Sensitivity-Guided%20Tensor%20Ring%20Decomposition%20and%20Rank%20Pruning%20for%20Neural%20Network%20Compression) · DOI: `10.1016/j.neunet.2026.110063`
+
+324. `1C|NeuralNetw` **LLM Entails Cognition: Deep Knowledge Tracing through Cognitive Prior Distillation** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110080) | [Google Scholar](https://scholar.google.com/scholar?q=LLM%20Entails%20Cognition%3A%20Deep%20Knowledge%20Tracing%20through%20Cognitive%20Prior%20Distillation) · DOI: `10.1016/j.neunet.2026.110080`
+
+325. `1C|NeuralNetw` **Periodic solutions and incremental exponential stability of recurrent neural networks with piecewise constant argument of generalized type** (2026-11-30)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109977) | [Google Scholar](https://scholar.google.com/scholar?q=Periodic%20solutions%20and%20incremental%20exponential%20stability%20of%20recurrent%20neural%20networks%20with%20piecewise%20constant%20argument%20of%20generalized%20type) · DOI: `10.1016/j.neunet.2026.109977`
+
+326. `1C|ISPRS` **MSDiff: Time-adaptive diffusion framework with texture-semantic condition for multispectral image semantic segmentation** (2026-11-25)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.11.015) | [Google Scholar](https://scholar.google.com/scholar?q=MSDiff%3A%20Time-adaptive%20diffusion%20framework%20with%20texture-semantic%20condition%20for%20multispectral%20image%20semantic%20segmentation) · DOI: `10.1016/j.isprsjprs.2026.11.015`
+
+327. `1C|TNNLS` **A Discrete-Time Gradient Neural Network With Adaptive Step Size for Time-Varying Nonlinear Optimization** (2026-11-24)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3752135) | [Google Scholar](https://scholar.google.com/scholar?q=A%20Discrete-Time%20Gradient%20Neural%20Network%20With%20Adaptive%20Step%20Size%20for%20Time-Varying%20Nonlinear%20Optimization) · DOI: `10.1109/tnnls.2026.3752135`
+
+328. `1C|CVIU` **Multimodal higher-order statistical adapter for video action recognition** (2026-11-24)
+   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.6685701) | [Google Scholar](https://scholar.google.com/scholar?q=Multimodal%20higher-order%20statistical%20adapter%20for%20video%20action%20recognition) · DOI: `10.1016/j.cviu.2026.105000`
+
+329. `1C|ISPRS` **DySegISW: A temporal deep learning framework for the dynamic segmentation of internal solitary waves from geostationary satellite imagery** (2026-11-20)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.11.014) | [Google Scholar](https://scholar.google.com/scholar?q=DySegISW%3A%20A%20temporal%20deep%20learning%20framework%20for%20the%20dynamic%20segmentation%20of%20internal%20solitary%20waves%20from%20geostationary%20satellite%20imagery) · DOI: `10.1016/j.isprsjprs.2026.11.014`
+
+330. `1C|ISPRS` **Hyperbolic vision-language cross-domain segmentation for multi-defect in tunnel linings** (2026-11-18)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.11.012) | [Google Scholar](https://scholar.google.com/scholar?q=Hyperbolic%20vision-language%20cross-domain%20segmentation%20for%20multi-defect%20in%20tunnel%20linings) · DOI: `10.1016/j.isprsjprs.2026.11.012`
+
+331. `1C|ISPRS` **LACLNet: Remote sensing semantic segmentation via language-aided context learning under incomplete supervision** (2026-11-18)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.11.011) | [Google Scholar](https://scholar.google.com/scholar?q=LACLNet%3A%20Remote%20sensing%20semantic%20segmentation%20via%20language-aided%20context%20learning%20under%20incomplete%20supervision) · DOI: `10.1016/j.isprsjprs.2026.11.011`
+
+332. `1C|ISPRS` **ASMS-YOLO: Asymmetric spatial multi-scale enhancement for object detection in aerial imagery** (2026-11-16)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.isprsjprs.2026.11.001) | [Google Scholar](https://scholar.google.com/scholar?q=ASMS-YOLO%3A%20Asymmetric%20spatial%20multi-scale%20enhancement%20for%20object%20detection%20in%20aerial%20imagery) · DOI: `10.1016/j.isprsjprs.2026.11.001`
+
+333. `1C|CVIU` **Efficient camera pose estimation for single and multiple scenes using performer attention encoders** (2026-11-03)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.104998) | [Google Scholar](https://scholar.google.com/scholar?q=Efficient%20camera%20pose%20estimation%20for%20single%20and%20multiple%20scenes%20using%20performer%20attention%20encoders) · DOI: `10.1016/j.cviu.2026.104998`
+
+334. `1C|CVIU` **From explicit to implicit prompts: Modeling uncertainty for camouflaged object detection** (2026-10-30)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.104993) | [Google Scholar](https://scholar.google.com/scholar?q=From%20explicit%20to%20implicit%20prompts%3A%20Modeling%20uncertainty%20for%20camouflaged%20object%20detection) · DOI: `10.1016/j.cviu.2026.104993`
 
 335. `1C|CompLing` **LLM Analysis of 150+ Years of German Parliamentary Debates on Migration Reveals a Shift from Postwar Solidarity to Anti-solidarity in the Last Decade** (2026-12-23)
    - 链接: [原文/DOI](https://doi.org/10.1162/coli.a.666) | [Google Scholar](https://scholar.google.com/scholar?q=LLM%20Analysis%20of%20150%2B%20Years%20of%20German%20Parliamentary%20Debates%20on%20Migration%20Reveals%20a%20Shift%20from%20Postwar%20Solidarity%20to%20Anti-solidarity%20in%20the%20Last%20Decade) · DOI: `10.1162/coli.a.666`
@@ -2798,218 +2902,218 @@
 547. `1C|MedIA` **Learning efficient non-rigid registration in k-space for accelerated Magnetic Resonance Imaging** (2027-01-01)
    - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104296) | [Google Scholar](https://scholar.google.com/scholar?q=Learning%20efficient%20non-rigid%20registration%20in%20k-space%20for%20accelerated%20Magnetic%20Resonance%20Imaging) · DOI: `10.1016/j.media.2026.104296`
 
-548. `1C|TVCG` **Conveying Causality through Visualization: A Survey of Visual Causal Inference** (2026-12-25)
+548. `1C|NeuralNetw` **Unleashing spatial reasoning in LLMs with graph-based spatial memory for next POI recommendation** (2026-12-28)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110072) | [Google Scholar](https://scholar.google.com/scholar?q=Unleashing%20spatial%20reasoning%20in%20LLMs%20with%20graph-based%20spatial%20memory%20for%20next%20POI%20recommendation) · DOI: `10.1016/j.neunet.2026.110072`
+
+549. `1C|TVCG` **Conveying Causality through Visualization: A Survey of Visual Causal Inference** (2026-12-25)
    - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3767977) | [Google Scholar](https://scholar.google.com/scholar?q=Conveying%20Causality%20through%20Visualization%3A%20A%20Survey%20of%20Visual%20Causal%20Inference) · DOI: `10.1109/tvcg.2026.3767977`
 
-549. `1C|PR` **MCGNet: Low-light image enhancement network based on multi-scale contextual features and Graph-inspired Channel-wise Attention** (2026-12-24)
-   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.6055451) | [Google Scholar](https://scholar.google.com/scholar?q=MCGNet%3A%20Low-light%20image%20enhancement%20network%20based%20on%20multi-scale%20contextual%20features%20and%20Graph-inspired%20Channel-wise%20Attention) · DOI: `10.1016/j.patcog.2026.115566`
-
-550. `1C|PR` **Data-derived time scales for label-free anomaly detection in sparse event streams** (2026-12-24)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115704) | [Google Scholar](https://scholar.google.com/scholar?q=Data-derived%20time%20scales%20for%20label-free%20anomaly%20detection%20in%20sparse%20event%20streams) · DOI: `10.1016/j.patcog.2026.115704`
-
-551. `1C|PR` **Outlier detection by fusing fuzzy granularity with density curvature and feature perturbation** (2026-12-22)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115575) | [Google Scholar](https://scholar.google.com/scholar?q=Outlier%20detection%20by%20fusing%20fuzzy%20granularity%20with%20density%20curvature%20and%20feature%20perturbation) · DOI: `10.1016/j.patcog.2026.115575`
-
-552. `1C|NeuralNetw` **PG-MoE: A probabilistically-guided multi-scale mixture of experts for unsupervised anomaly detection** (2026-12-22)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110058) | [Google Scholar](https://scholar.google.com/scholar?q=PG-MoE%3A%20A%20probabilistically-guided%20multi-scale%20mixture%20of%20experts%20for%20unsupervised%20anomaly%20detection) · DOI: `10.1016/j.neunet.2026.110058`
-
-553. `1C|NeuralNetw` **KTGCN: A node importance ranking model based on CNN-enhanced graph convolutional network** (2026-12-22)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110061) | [Google Scholar](https://scholar.google.com/scholar?q=KTGCN%3A%20A%20node%20importance%20ranking%20model%20based%20on%20CNN-enhanced%20graph%20convolutional%20network) · DOI: `10.1016/j.neunet.2026.110061`
-
-554. `1C|PR` **MultiConSeg: Multi-level constraint learning for weakly supervised thyroid nodule segmentation** (2026-12-19)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115559) | [Google Scholar](https://scholar.google.com/scholar?q=MultiConSeg%3A%20Multi-level%20constraint%20learning%20for%20weakly%20supervised%20thyroid%20nodule%20segmentation) · DOI: `10.1016/j.patcog.2026.115559`
-
-555. `1C|NeuralNetw` **Enhancing knowledge tracing with feedback-driven difficulty assessment and LLM-based semantic modeling** (2026-12-19)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110051) | [Google Scholar](https://scholar.google.com/scholar?q=Enhancing%20knowledge%20tracing%20with%20feedback-driven%20difficulty%20assessment%20and%20LLM-based%20semantic%20modeling) · DOI: `10.1016/j.neunet.2026.110051`
-
-556. `1C|PR` **ND-DiagNet: Fusion modeling of multiscale rs-fMRI and LLM-driven clinical semantics for neurodegenerative disease diagnosis** (2026-12-18)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115488) | [Google Scholar](https://scholar.google.com/scholar?q=ND-DiagNet%3A%20Fusion%20modeling%20of%20multiscale%20rs-fMRI%20and%20LLM-driven%20clinical%20semantics%20for%20neurodegenerative%20disease%20diagnosis) · DOI: `10.1016/j.patcog.2026.115488`
-
-557. `1C|NeuralNetw` **HLGR-Net: Hybrid local-global Co-encoding and reconciliation network for medical image segmentation** (2026-12-18)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110052) | [Google Scholar](https://scholar.google.com/scholar?q=HLGR-Net%3A%20Hybrid%20local-global%20Co-encoding%20and%20reconciliation%20network%20for%20medical%20image%20segmentation) · DOI: `10.1016/j.neunet.2026.110052`
-
-558. `1C|InfoFusion` **OT-FlowFuse: straightening generative flows via optimal transport for pan-cancer lesion segmentation** (2026-12-17)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105081) | [Google Scholar](https://scholar.google.com/scholar?q=OT-FlowFuse%3A%20straightening%20generative%20flows%20via%20optimal%20transport%20for%20pan-cancer%20lesion%20segmentation) · DOI: `10.1016/j.inffus.2026.105081`
-
-559. `1C|NeuralNetw` **Robust out-of-distribution detection through analysis of auxiliary data regularization** (2026-12-17)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110047) | [Google Scholar](https://scholar.google.com/scholar?q=Robust%20out-of-distribution%20detection%20through%20analysis%20of%20auxiliary%20data%20regularization) · DOI: `10.1016/j.neunet.2026.110047`
-
-560. `1C|InfoFusion` **WisCAD: Window and summary causal discrepancy for multivariate time series anomaly detection** (2026-12-16)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105078) | [Google Scholar](https://scholar.google.com/scholar?q=WisCAD%3A%20Window%20and%20summary%20causal%20discrepancy%20for%20multivariate%20time%20series%20anomaly%20detection) · DOI: `10.1016/j.inffus.2026.105078`
-
-561. `1C|PR` **Spatially-adaptive physical adversary for domain generalization in medical image segmentation** (2026-12-16)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115543) | [Google Scholar](https://scholar.google.com/scholar?q=Spatially-adaptive%20physical%20adversary%20for%20domain%20generalization%20in%20medical%20image%20segmentation) · DOI: `10.1016/j.patcog.2026.115543`
-
-562. `1C|TIP` **Optimal Scale-Equivariant Estimation and Robust Analytical Lloyd-Max Centroid Reconstruction for JPEG-Standard Image Compression** (2026-12-15)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tip.2026.3758230) | [Google Scholar](https://scholar.google.com/scholar?q=Optimal%20Scale-Equivariant%20Estimation%20and%20Robust%20Analytical%20Lloyd-Max%20Centroid%20Reconstruction%20for%20JPEG-Standard%20Image%20Compression) · DOI: `10.1109/tip.2026.3758230`
-
-563. `1C|MedIA` **PaGeNet: Multiscale pathology and genomic data fusion for predicting HER2-low expression in breast cancer** (2026-12-15)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104424) | [Google Scholar](https://scholar.google.com/scholar?q=PaGeNet%3A%20Multiscale%20pathology%20and%20genomic%20data%20fusion%20for%20predicting%20HER2-low%20expression%20in%20breast%20cancer) · DOI: `10.1016/j.media.2026.104424`
-
-564. `1C|PR` **One-class palmprint anti-spoofing via cross-scale coupling and spoof-aware anomaly detection** (2026-12-15)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115535) | [Google Scholar](https://scholar.google.com/scholar?q=One-class%20palmprint%20anti-spoofing%20via%20cross-scale%20coupling%20and%20spoof-aware%20anomaly%20detection) · DOI: `10.1016/j.patcog.2026.115535`
-
-565. `1C|TNNLS` **SPARK—Signal Processing With Adaptive Reconstruction via Knowledge-Aware GNNs** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3754188) | [Google Scholar](https://scholar.google.com/scholar?q=SPARK%E2%80%94Signal%20Processing%20With%20Adaptive%20Reconstruction%20via%20Knowledge-Aware%20GNNs) · DOI: `10.1109/tnnls.2026.3754188`
-
-566. `1C|TNNLS` **Unseen-Level Fault Data Generation via Fault Evolution Modeling in Latent Space for Ground-Source Heat Pump System** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3756415) | [Google Scholar](https://scholar.google.com/scholar?q=Unseen-Level%20Fault%20Data%20Generation%20via%20Fault%20Evolution%20Modeling%20in%20Latent%20Space%20for%20Ground-Source%20Heat%20Pump%20System) · DOI: `10.1109/tnnls.2026.3756415`
-
-567. `1C|TNNLS` **Geometry-Aware Harmonized Penalty Prototype Network With Dynamic High-Sensitivity Distance for Cross-Domain Few-Shot Fault Diagnosis** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3758720) | [Google Scholar](https://scholar.google.com/scholar?q=Geometry-Aware%20Harmonized%20Penalty%20Prototype%20Network%20With%20Dynamic%20High-Sensitivity%20Distance%20for%20Cross-Domain%20Few-Shot%20Fault%20Diagnosis) · DOI: `10.1109/tnnls.2026.3758720`
-
-568. `1C|MedIA` **Clinically-adapted quality-aware template matching for CT intracranial hemorrhage segmentation** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104434) | [Google Scholar](https://scholar.google.com/scholar?q=Clinically-adapted%20quality-aware%20template%20matching%20for%20CT%20intracranial%20hemorrhage%20segmentation) · DOI: `10.1016/j.media.2026.104434`
-
-569. `1C|PR` **SeM-TAD: Self-learning memory encoder for disentangled multivariate time series anomaly detection** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115539) | [Google Scholar](https://scholar.google.com/scholar?q=SeM-TAD%3A%20Self-learning%20memory%20encoder%20for%20disentangled%20multivariate%20time%20series%20anomaly%20detection) · DOI: `10.1016/j.patcog.2026.115539`
-
-570. `1C|PR` **Robust OOD detection via perturbation-semantic duality with stable perturbation optimization** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115529) | [Google Scholar](https://scholar.google.com/scholar?q=Robust%20OOD%20detection%20via%20perturbation-semantic%20duality%20with%20stable%20perturbation%20optimization) · DOI: `10.1016/j.patcog.2026.115529`
-
-571. `1C|PR` **PGLA-Fusion: A lightweight progressive ghost and local-attention network for infrared and visible image fusion** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115531) | [Google Scholar](https://scholar.google.com/scholar?q=PGLA-Fusion%3A%20A%20lightweight%20progressive%20ghost%20and%20local-attention%20network%20for%20infrared%20and%20visible%20image%20fusion) · DOI: `10.1016/j.patcog.2026.115531`
-
-572. `1C|NeuralNetw` **Handwritten mathematical expression recognition based on multi-granularity adaptive frequency domain fusion** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110043) | [Google Scholar](https://scholar.google.com/scholar?q=Handwritten%20mathematical%20expression%20recognition%20based%20on%20multi-granularity%20adaptive%20frequency%20domain%20fusion) · DOI: `10.1016/j.neunet.2026.110043`
-
-573. `1C|NeuralNetw` **Efficient video shadow detection via risk-guided token merging** (2026-12-13)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110042) | [Google Scholar](https://scholar.google.com/scholar?q=Efficient%20video%20shadow%20detection%20via%20risk-guided%20token%20merging) · DOI: `10.1016/j.neunet.2026.110042`
-
-574. `1C|PR` **TopoSAM: A multi-domain topology-preserving segmentation network for elongated structures** (2026-12-11)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115462) | [Google Scholar](https://scholar.google.com/scholar?q=TopoSAM%3A%20A%20multi-domain%20topology-preserving%20segmentation%20network%20for%20elongated%20structures) · DOI: `10.1016/j.patcog.2026.115462`
-
-575. `1C|PR` **SR-AGENTS: Cognitive decoupling for autonomous scientific equation discovery** (2026-12-10)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115512) | [Google Scholar](https://scholar.google.com/scholar?q=SR-AGENTS%3A%20Cognitive%20decoupling%20for%20autonomous%20scientific%20equation%20discovery) · DOI: `10.1016/j.patcog.2026.115512`
-
-576. `1C|PR` **Controllable single motion synthesis** (2026-12-10)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115517) | [Google Scholar](https://scholar.google.com/scholar?q=Controllable%20single%20motion%20synthesis) · DOI: `10.1016/j.patcog.2026.115517`
-
-577. `1C|PR` **Low-Rank Stochastic Perturbation for robust EEG-based visual decoding under uncertain neural observations** (2026-12-10)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115513) | [Google Scholar](https://scholar.google.com/scholar?q=Low-Rank%20Stochastic%20Perturbation%20for%20robust%20EEG-based%20visual%20decoding%20under%20uncertain%20neural%20observations) · DOI: `10.1016/j.patcog.2026.115513`
-
-578. `1C|PR` **Multi-scale fuzzy information fusion for granular-ball outlier detection** (2026-12-10)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115458) | [Google Scholar](https://scholar.google.com/scholar?q=Multi-scale%20fuzzy%20information%20fusion%20for%20granular-ball%20outlier%20detection) · DOI: `10.1016/j.patcog.2026.115458`
-
-579. `1C|InfoFusion` **Prototype-guided dynamic mixture-of-experts network for partially labeled multi-organ segmentation** (2026-12-10)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105072) | [Google Scholar](https://scholar.google.com/scholar?q=Prototype-guided%20dynamic%20mixture-of-experts%20network%20for%20partially%20labeled%20multi-organ%20segmentation) · DOI: `10.1016/j.inffus.2026.105072`
-
-580. `1C|NeuralNetw` **Vision-informed neural solvers for vehicle routing optimization** (2026-12-10)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110027) | [Google Scholar](https://scholar.google.com/scholar?q=Vision-informed%20neural%20solvers%20for%20vehicle%20routing%20optimization) · DOI: `10.1016/j.neunet.2026.110027`
-
-581. `1C|CVIU` **Conv-ViT-FFT: A cross-domain hybrid framework for robust and real-time deepfake detection on edge devices** (2026-12-09)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105053) | [Google Scholar](https://scholar.google.com/scholar?q=Conv-ViT-FFT%3A%20A%20cross-domain%20hybrid%20framework%20for%20robust%20and%20real-time%20deepfake%20detection%20on%20edge%20devices) · DOI: `10.1016/j.cviu.2026.105053`
-
-582. `1C|TIP` **2D Robust Non-Uniform Block Sparse Bayesian Learning for ISAR Pulse Reconstruction and Imaging** (2026-12-07)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tip.2026.3758229) | [Google Scholar](https://scholar.google.com/scholar?q=2D%20Robust%20Non-Uniform%20Block%20Sparse%20Bayesian%20Learning%20for%20ISAR%20Pulse%20Reconstruction%20and%20Imaging) · DOI: `10.1109/tip.2026.3758229`
-
-583. `1C|MedIA` **CEG-Net: Dual-branch edge-guided network with cross-branch gated fusion and adaptive statistical self-attention for medical image classification** (2026-12-07)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104419) | [Google Scholar](https://scholar.google.com/scholar?q=CEG-Net%3A%20Dual-branch%20edge-guided%20network%20with%20cross-branch%20gated%20fusion%20and%20adaptive%20statistical%20self-attention%20for%20medical%20image%20classification) · DOI: `10.1016/j.media.2026.104419`
-
-584. `1C|TMI` **Progressive Dose-Gradient Guided Image Fusion Network for Standard-Dose CE-MRI Synthesis from 5% Gadolinium Dose** (2026-12-04)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tmi.2026.3760561) | [Google Scholar](https://scholar.google.com/scholar?q=Progressive%20Dose-Gradient%20Guided%20Image%20Fusion%20Network%20for%20Standard-Dose%20CE-MRI%20Synthesis%20from%205%25%20Gadolinium%20Dose) · DOI: `10.1109/tmi.2026.3760561`
-
-585. `1C|NeuralNetw` **WFCT-Mamba: a wavelet frequency-domain enhanced mamba with cross-temporal interaction for remote sensing change detection** (2026-12-04)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109978) | [Google Scholar](https://scholar.google.com/scholar?q=WFCT-Mamba%3A%20a%20wavelet%20frequency-domain%20enhanced%20mamba%20with%20cross-temporal%20interaction%20for%20remote%20sensing%20change%20detection) · DOI: `10.1016/j.neunet.2026.109978`
-
-586. `1C|NeuralNetw` **STAR: Systematic training and adaptation refinement for few-shot learning** (2026-12-04)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109996) | [Google Scholar](https://scholar.google.com/scholar?q=STAR%3A%20Systematic%20training%20and%20adaptation%20refinement%20for%20few-shot%20learning) · DOI: `10.1016/j.neunet.2026.109996`
-
-587. `1C|NeuralNetw` **Functional relevance between brain areas as informational facilitator for high-fidelity neural signal generation** (2026-12-03)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110005) | [Google Scholar](https://scholar.google.com/scholar?q=Functional%20relevance%20between%20brain%20areas%20as%20informational%20facilitator%20for%20high-fidelity%20neural%20signal%20generation) · DOI: `10.1016/j.neunet.2026.110005`
-
-588. `1C|NeuralNetw` **APDDPM: Adversarial purification through denoise diffusion probabilistic model training via GANs** (2026-12-03)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110010) | [Google Scholar](https://scholar.google.com/scholar?q=APDDPM%3A%20Adversarial%20purification%20through%20denoise%20diffusion%20probabilistic%20model%20training%20via%20GANs) · DOI: `10.1016/j.neunet.2026.110010`
-
-589. `1C|CVIU` **PGR-Net: Progressive Global Rectification Network for medical image segmentation** (2026-12-03)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105046) | [Google Scholar](https://scholar.google.com/scholar?q=PGR-Net%3A%20Progressive%20Global%20Rectification%20Network%20for%20medical%20image%20segmentation) · DOI: `10.1016/j.cviu.2026.105046`
-
-590. `1C|NeuralNetw` **CrossXAD: Explainable time series anomaly detection via cross-variable heterogeneity and counterfactual explanation** (2026-12-02)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109983) | [Google Scholar](https://scholar.google.com/scholar?q=CrossXAD%3A%20Explainable%20time%20series%20anomaly%20detection%20via%20cross-variable%20heterogeneity%20and%20counterfactual%20explanation) · DOI: `10.1016/j.neunet.2026.109983`
-
-591. `1C|CVIU` **Global-local fusion Mamba network for unsupervised chest radiograph anomaly detection** (2026-12-02)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105029) | [Google Scholar](https://scholar.google.com/scholar?q=Global-local%20fusion%20Mamba%20network%20for%20unsupervised%20chest%20radiograph%20anomaly%20detection) · DOI: `10.1016/j.cviu.2026.105029`
-
-592. `1C|TMLR` **Self-Augmented Diffusion Guidance for Physics-Informed Generation** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=pJ46ISHg2H) | [Google Scholar](https://scholar.google.com/scholar?q=Self-Augmented%20Diffusion%20Guidance%20for%20Physics-Informed%20Generation) · DOI: `10.48550/arxiv.2608.26748`
-
-593. `1C|TMLR` **PLDiv: Measuring Dataset Diversity and Semantic Collapse via Persistence Landscapes** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=s2jFzGTfUD) | [Google Scholar](https://scholar.google.com/scholar?q=PLDiv%3A%20Measuring%20Dataset%20Diversity%20and%20Semantic%20Collapse%20via%20Persistence%20Landscapes) · DOI: `10.48550/arxiv.2610.14031`
-
-594. `1C|TMLR` **Domain Shift in Machine Learning Systems: The Elephant in the Room and How to Handle It** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=1buSkuYbmk) | [Google Scholar](https://scholar.google.com/scholar?q=Domain%20Shift%20in%20Machine%20Learning%20Systems%3A%20The%20Elephant%20in%20the%20Room%20and%20How%20to%20Handle%20It)
-
-595. `1C|TMLR` **Correct Components, Worse Agents: Evidence of Composition Tax in Tool-Using LLM Agents** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=dqfTfBIrvr) | [Google Scholar](https://scholar.google.com/scholar?q=Correct%20Components%2C%20Worse%20Agents%3A%20Evidence%20of%20Composition%20Tax%20in%20Tool-Using%20LLM%20Agents)
-
-596. `1C|MLJ` **MRD-shield: Mutual Reachability Distance Based Privacy-Preserving Poisoning Detection for Hierarchical Federated Learning** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1007/s10994-026-07151-6) | [Google Scholar](https://scholar.google.com/scholar?q=MRD-shield%3A%20Mutual%20Reachability%20Distance%20Based%20Privacy-Preserving%20Poisoning%20Detection%20for%20Hierarchical%20Federated%20Learning) · DOI: `10.1007/s10994-026-07151-6`
-
-597. `1C|MLJ` **A Semi-supervised Video Fire Detection Based on DINOv2 and Dual-View Consistency** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1007/s10994-026-07206-8) | [Google Scholar](https://scholar.google.com/scholar?q=A%20Semi-supervised%20Video%20Fire%20Detection%20Based%20on%20DINOv2%20and%20Dual-View%20Consistency) · DOI: `10.1007/s10994-026-07206-8`
-
-598. `1C|NeuralNetw` **DAFNet: A Coronary Artery Segmentation Network for DSA Images via Multi-scale Deformable Fusion and Semantic-Spatial Fusion Bridge** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109998) | [Google Scholar](https://scholar.google.com/scholar?q=DAFNet%3A%20A%20Coronary%20Artery%20Segmentation%20Network%20for%20DSA%20Images%20via%20Multi-scale%20Deformable%20Fusion%20and%20Semantic-Spatial%20Fusion%20Bridge) · DOI: `10.1016/j.neunet.2026.109998`
-
-599. `1C|NeuralNetw` **Template-Dependent Acceptance Constraints Alter Representational Growth in a Coherence-Driven Self-Organizing Neural System** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110065) | [Google Scholar](https://scholar.google.com/scholar?q=Template-Dependent%20Acceptance%20Constraints%20Alter%20Representational%20Growth%20in%20a%20Coherence-Driven%20Self-Organizing%20Neural%20System) · DOI: `10.1016/j.neunet.2026.110065`
-
-600. `1C|NeuralNetw` **BeaST: Brain-Inspired Bilateral Spatio-Temporal Joint Topology Learning for Auditory Attention Decoding** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110081) | [Google Scholar](https://scholar.google.com/scholar?q=BeaST%3A%20Brain-Inspired%20Bilateral%20Spatio-Temporal%20Joint%20Topology%20Learning%20for%20Auditory%20Attention%20Decoding) · DOI: `10.1016/j.neunet.2026.110081`
-
-601. `1C|CVIU` **SGCR: Stability-Gated Cross-Level Recalibration of hierarchical features for medical image recognition** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105037) | [Google Scholar](https://scholar.google.com/scholar?q=SGCR%3A%20Stability-Gated%20Cross-Level%20Recalibration%20of%20hierarchical%20features%20for%20medical%20image%20recognition) · DOI: `10.1016/j.cviu.2026.105037`
-
-602. `1C|TPAMI` **LUMA4D: Generative Prior-Guided Relightable Volumetric Performance Reconstruction With Disentangled Motion-Appearance Gaussians** (2026-11-30)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tpami.2026.3757443) | [Google Scholar](https://scholar.google.com/scholar?q=LUMA4D%3A%20Generative%20Prior-Guided%20Relightable%20Volumetric%20Performance%20Reconstruction%20With%20Disentangled%20Motion-Appearance%20Gaussians) · DOI: `10.1109/tpami.2026.3757443`
-
-603. `1C|CVIU` **SFM: Self-verifiable forgery-aware watermarking for face forgery detection** (2026-11-30)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105034) | [Google Scholar](https://scholar.google.com/scholar?q=SFM%3A%20Self-verifiable%20forgery-aware%20watermarking%20for%20face%20forgery%20detection) · DOI: `10.1016/j.cviu.2026.105034`
-
-604. `1C|NeuralNetw` **MDCA: Leveraging multi-granularity description generation and cross-modal semantic alignment for self-supervised skeleton-based action recognition** (2026-11-28)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109973) | [Google Scholar](https://scholar.google.com/scholar?q=MDCA%3A%20Leveraging%20multi-granularity%20description%20generation%20and%20cross-modal%20semantic%20alignment%20for%20self-supervised%20skeleton-based%20action%20recognition) · DOI: `10.1016/j.neunet.2026.109973`
-
-605. `1C|MedIA` **Interleaved hybrid spatiotemporal modeling with linear temporal complexity for surgical workflow recognition** (2026-11-26)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104407) | [Google Scholar](https://scholar.google.com/scholar?q=Interleaved%20hybrid%20spatiotemporal%20modeling%20with%20linear%20temporal%20complexity%20for%20surgical%20workflow%20recognition) · DOI: `10.1016/j.media.2026.104407`
-
-606. `1C|AIJ` **Long-term trajectory prediction method based on diffusion attention model in sparse data** (2026-11-26)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.artint.2026.104662) | [Google Scholar](https://scholar.google.com/scholar?q=Long-term%20trajectory%20prediction%20method%20based%20on%20diffusion%20attention%20model%20in%20sparse%20data) · DOI: `10.1016/j.artint.2026.104662`
-
-607. `1C|TPAMI` **Narrative Action Evaluation With Contrastive Text Generation** (2026-11-25)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tpami.2026.3756994) | [Google Scholar](https://scholar.google.com/scholar?q=Narrative%20Action%20Evaluation%20With%20Contrastive%20Text%20Generation) · DOI: `10.1109/tpami.2026.3756994`
-
-608. `1C|CVIU` **BLGSNet: A balanced local-global synergy network for medical image segmentation** (2026-11-24)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105006) | [Google Scholar](https://scholar.google.com/scholar?q=BLGSNet%3A%20A%20balanced%20local-global%20synergy%20network%20for%20medical%20image%20segmentation) · DOI: `10.1016/j.cviu.2026.105006`
-
-609. `1C|CVIU` **Hierarchical Semantic Query Anchoring with cross-stage consistency for continual image segmentation** (2026-11-24)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105005) | [Google Scholar](https://scholar.google.com/scholar?q=Hierarchical%20Semantic%20Query%20Anchoring%20with%20cross-stage%20consistency%20for%20continual%20image%20segmentation) · DOI: `10.1016/j.cviu.2026.105005`
-
-610. `1C|TVCG` **Visualization for Quantum Computing: Current State and Future Directions** (2026-11-20)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3756075) | [Google Scholar](https://scholar.google.com/scholar?q=Visualization%20for%20Quantum%20Computing%3A%20Current%20State%20and%20Future%20Directions) · DOI: `10.1109/tvcg.2026.3756075`
-
-611. `1C|CVIU` **Confidence-aware multi-granularity feature fusion for few-shot image classification** (2026-11-14)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105022) | [Google Scholar](https://scholar.google.com/scholar?q=Confidence-aware%20multi-granularity%20feature%20fusion%20for%20few-shot%20image%20classification) · DOI: `10.1016/j.cviu.2026.105022`
-
-612. `1C|CVIU` **Hierarchical prototype routing for multi-level action segmentation in procedural videos** (2026-11-12)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105012) | [Google Scholar](https://scholar.google.com/scholar?q=Hierarchical%20prototype%20routing%20for%20multi-level%20action%20segmentation%20in%20procedural%20videos) · DOI: `10.1016/j.cviu.2026.105012`
-
-613. `1C|CVIU` **DualFocus: A framework for efficient decoupling of visual representation and focus fusion in video LLM** (2026-11-11)
-   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.5861650) | [Google Scholar](https://scholar.google.com/scholar?q=DualFocus%3A%20A%20framework%20for%20efficient%20decoupling%20of%20visual%20representation%20and%20focus%20fusion%20in%20video%20LLM) · DOI: `10.1016/j.cviu.2026.105003`
-
-614. `1C|CVIU` **Dual-domain feature enhancement for 3D point-cloud recognition** (2026-11-11)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105010) | [Google Scholar](https://scholar.google.com/scholar?q=Dual-domain%20feature%20enhancement%20for%203D%20point-cloud%20recognition) · DOI: `10.1016/j.cviu.2026.105010`
-
-615. `1C|MedIA` **MoCE-GAN: Mixture of Complexity Experts with generative adversarial networks for image restoration in sparse-view and limited-view photoacoustic tomography** (2026-11-07)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104388) | [Google Scholar](https://scholar.google.com/scholar?q=MoCE-GAN%3A%20Mixture%20of%20Complexity%20Experts%20with%20generative%20adversarial%20networks%20for%20image%20restoration%20in%20sparse-view%20and%20limited-view%20photoacoustic%20tomography) · DOI: `10.1016/j.media.2026.104388`
-
-616. `1C|MedIA` **Voxelwise white-matter compositional connectivity mapping from diffusion MRI via reliability-aware hierarchical inference** (2026-10-31)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104381) | [Google Scholar](https://scholar.google.com/scholar?q=Voxelwise%20white-matter%20compositional%20connectivity%20mapping%20from%20diffusion%20MRI%20via%20reliability-aware%20hierarchical%20inference) · DOI: `10.1016/j.media.2026.104381`
-
-617. `1C|PR` **Frequency-decoupled structural reformulation and hierarchical response refinement for SAR ship detection** (2026-12-25)
+550. `1C|PR` **Frequency-decoupled structural reformulation and hierarchical response refinement for SAR ship detection** (2026-12-25)
    - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115699) | [Google Scholar](https://scholar.google.com/scholar?q=Frequency-decoupled%20structural%20reformulation%20and%20hierarchical%20response%20refinement%20for%20SAR%20ship%20detection) · DOI: `10.1016/j.patcog.2026.115699`
 
-618. `1C|NeuralNetw` **Unleashing spatial reasoning in LLMs with graph-based spatial memory for next POI recommendation** (2026-12-28)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110072) | [Google Scholar](https://scholar.google.com/scholar?q=Unleashing%20spatial%20reasoning%20in%20LLMs%20with%20graph-based%20spatial%20memory%20for%20next%20POI%20recommendation) · DOI: `10.1016/j.neunet.2026.110072`
+551. `1C|PR` **MCGNet: Low-light image enhancement network based on multi-scale contextual features and Graph-inspired Channel-wise Attention** (2026-12-24)
+   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.6055451) | [Google Scholar](https://scholar.google.com/scholar?q=MCGNet%3A%20Low-light%20image%20enhancement%20network%20based%20on%20multi-scale%20contextual%20features%20and%20Graph-inspired%20Channel-wise%20Attention) · DOI: `10.1016/j.patcog.2026.115566`
+
+552. `1C|PR` **Data-derived time scales for label-free anomaly detection in sparse event streams** (2026-12-24)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115704) | [Google Scholar](https://scholar.google.com/scholar?q=Data-derived%20time%20scales%20for%20label-free%20anomaly%20detection%20in%20sparse%20event%20streams) · DOI: `10.1016/j.patcog.2026.115704`
+
+553. `1C|PR` **Outlier detection by fusing fuzzy granularity with density curvature and feature perturbation** (2026-12-22)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115575) | [Google Scholar](https://scholar.google.com/scholar?q=Outlier%20detection%20by%20fusing%20fuzzy%20granularity%20with%20density%20curvature%20and%20feature%20perturbation) · DOI: `10.1016/j.patcog.2026.115575`
+
+554. `1C|NeuralNetw` **PG-MoE: A probabilistically-guided multi-scale mixture of experts for unsupervised anomaly detection** (2026-12-22)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110058) | [Google Scholar](https://scholar.google.com/scholar?q=PG-MoE%3A%20A%20probabilistically-guided%20multi-scale%20mixture%20of%20experts%20for%20unsupervised%20anomaly%20detection) · DOI: `10.1016/j.neunet.2026.110058`
+
+555. `1C|NeuralNetw` **KTGCN: A node importance ranking model based on CNN-enhanced graph convolutional network** (2026-12-22)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110061) | [Google Scholar](https://scholar.google.com/scholar?q=KTGCN%3A%20A%20node%20importance%20ranking%20model%20based%20on%20CNN-enhanced%20graph%20convolutional%20network) · DOI: `10.1016/j.neunet.2026.110061`
+
+556. `1C|PR` **MultiConSeg: Multi-level constraint learning for weakly supervised thyroid nodule segmentation** (2026-12-19)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115559) | [Google Scholar](https://scholar.google.com/scholar?q=MultiConSeg%3A%20Multi-level%20constraint%20learning%20for%20weakly%20supervised%20thyroid%20nodule%20segmentation) · DOI: `10.1016/j.patcog.2026.115559`
+
+557. `1C|NeuralNetw` **Enhancing knowledge tracing with feedback-driven difficulty assessment and LLM-based semantic modeling** (2026-12-19)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110051) | [Google Scholar](https://scholar.google.com/scholar?q=Enhancing%20knowledge%20tracing%20with%20feedback-driven%20difficulty%20assessment%20and%20LLM-based%20semantic%20modeling) · DOI: `10.1016/j.neunet.2026.110051`
+
+558. `1C|PR` **ND-DiagNet: Fusion modeling of multiscale rs-fMRI and LLM-driven clinical semantics for neurodegenerative disease diagnosis** (2026-12-18)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115488) | [Google Scholar](https://scholar.google.com/scholar?q=ND-DiagNet%3A%20Fusion%20modeling%20of%20multiscale%20rs-fMRI%20and%20LLM-driven%20clinical%20semantics%20for%20neurodegenerative%20disease%20diagnosis) · DOI: `10.1016/j.patcog.2026.115488`
+
+559. `1C|NeuralNetw` **HLGR-Net: Hybrid local-global Co-encoding and reconciliation network for medical image segmentation** (2026-12-18)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110052) | [Google Scholar](https://scholar.google.com/scholar?q=HLGR-Net%3A%20Hybrid%20local-global%20Co-encoding%20and%20reconciliation%20network%20for%20medical%20image%20segmentation) · DOI: `10.1016/j.neunet.2026.110052`
+
+560. `1C|InfoFusion` **OT-FlowFuse: straightening generative flows via optimal transport for pan-cancer lesion segmentation** (2026-12-17)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105081) | [Google Scholar](https://scholar.google.com/scholar?q=OT-FlowFuse%3A%20straightening%20generative%20flows%20via%20optimal%20transport%20for%20pan-cancer%20lesion%20segmentation) · DOI: `10.1016/j.inffus.2026.105081`
+
+561. `1C|NeuralNetw` **Robust out-of-distribution detection through analysis of auxiliary data regularization** (2026-12-17)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110047) | [Google Scholar](https://scholar.google.com/scholar?q=Robust%20out-of-distribution%20detection%20through%20analysis%20of%20auxiliary%20data%20regularization) · DOI: `10.1016/j.neunet.2026.110047`
+
+562. `1C|InfoFusion` **WisCAD: Window and summary causal discrepancy for multivariate time series anomaly detection** (2026-12-16)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105078) | [Google Scholar](https://scholar.google.com/scholar?q=WisCAD%3A%20Window%20and%20summary%20causal%20discrepancy%20for%20multivariate%20time%20series%20anomaly%20detection) · DOI: `10.1016/j.inffus.2026.105078`
+
+563. `1C|PR` **Spatially-adaptive physical adversary for domain generalization in medical image segmentation** (2026-12-16)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115543) | [Google Scholar](https://scholar.google.com/scholar?q=Spatially-adaptive%20physical%20adversary%20for%20domain%20generalization%20in%20medical%20image%20segmentation) · DOI: `10.1016/j.patcog.2026.115543`
+
+564. `1C|TIP` **Optimal Scale-Equivariant Estimation and Robust Analytical Lloyd-Max Centroid Reconstruction for JPEG-Standard Image Compression** (2026-12-15)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tip.2026.3758230) | [Google Scholar](https://scholar.google.com/scholar?q=Optimal%20Scale-Equivariant%20Estimation%20and%20Robust%20Analytical%20Lloyd-Max%20Centroid%20Reconstruction%20for%20JPEG-Standard%20Image%20Compression) · DOI: `10.1109/tip.2026.3758230`
+
+565. `1C|MedIA` **PaGeNet: Multiscale pathology and genomic data fusion for predicting HER2-low expression in breast cancer** (2026-12-15)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104424) | [Google Scholar](https://scholar.google.com/scholar?q=PaGeNet%3A%20Multiscale%20pathology%20and%20genomic%20data%20fusion%20for%20predicting%20HER2-low%20expression%20in%20breast%20cancer) · DOI: `10.1016/j.media.2026.104424`
+
+566. `1C|PR` **One-class palmprint anti-spoofing via cross-scale coupling and spoof-aware anomaly detection** (2026-12-15)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115535) | [Google Scholar](https://scholar.google.com/scholar?q=One-class%20palmprint%20anti-spoofing%20via%20cross-scale%20coupling%20and%20spoof-aware%20anomaly%20detection) · DOI: `10.1016/j.patcog.2026.115535`
+
+567. `1C|TNNLS` **SPARK—Signal Processing With Adaptive Reconstruction via Knowledge-Aware GNNs** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3754188) | [Google Scholar](https://scholar.google.com/scholar?q=SPARK%E2%80%94Signal%20Processing%20With%20Adaptive%20Reconstruction%20via%20Knowledge-Aware%20GNNs) · DOI: `10.1109/tnnls.2026.3754188`
+
+568. `1C|TNNLS` **Unseen-Level Fault Data Generation via Fault Evolution Modeling in Latent Space for Ground-Source Heat Pump System** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3756415) | [Google Scholar](https://scholar.google.com/scholar?q=Unseen-Level%20Fault%20Data%20Generation%20via%20Fault%20Evolution%20Modeling%20in%20Latent%20Space%20for%20Ground-Source%20Heat%20Pump%20System) · DOI: `10.1109/tnnls.2026.3756415`
+
+569. `1C|TNNLS` **Geometry-Aware Harmonized Penalty Prototype Network With Dynamic High-Sensitivity Distance for Cross-Domain Few-Shot Fault Diagnosis** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3758720) | [Google Scholar](https://scholar.google.com/scholar?q=Geometry-Aware%20Harmonized%20Penalty%20Prototype%20Network%20With%20Dynamic%20High-Sensitivity%20Distance%20for%20Cross-Domain%20Few-Shot%20Fault%20Diagnosis) · DOI: `10.1109/tnnls.2026.3758720`
+
+570. `1C|MedIA` **Clinically-adapted quality-aware template matching for CT intracranial hemorrhage segmentation** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104434) | [Google Scholar](https://scholar.google.com/scholar?q=Clinically-adapted%20quality-aware%20template%20matching%20for%20CT%20intracranial%20hemorrhage%20segmentation) · DOI: `10.1016/j.media.2026.104434`
+
+571. `1C|PR` **SeM-TAD: Self-learning memory encoder for disentangled multivariate time series anomaly detection** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115539) | [Google Scholar](https://scholar.google.com/scholar?q=SeM-TAD%3A%20Self-learning%20memory%20encoder%20for%20disentangled%20multivariate%20time%20series%20anomaly%20detection) · DOI: `10.1016/j.patcog.2026.115539`
+
+572. `1C|PR` **Robust OOD detection via perturbation-semantic duality with stable perturbation optimization** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115529) | [Google Scholar](https://scholar.google.com/scholar?q=Robust%20OOD%20detection%20via%20perturbation-semantic%20duality%20with%20stable%20perturbation%20optimization) · DOI: `10.1016/j.patcog.2026.115529`
+
+573. `1C|PR` **PGLA-Fusion: A lightweight progressive ghost and local-attention network for infrared and visible image fusion** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115531) | [Google Scholar](https://scholar.google.com/scholar?q=PGLA-Fusion%3A%20A%20lightweight%20progressive%20ghost%20and%20local-attention%20network%20for%20infrared%20and%20visible%20image%20fusion) · DOI: `10.1016/j.patcog.2026.115531`
+
+574. `1C|NeuralNetw` **Handwritten mathematical expression recognition based on multi-granularity adaptive frequency domain fusion** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110043) | [Google Scholar](https://scholar.google.com/scholar?q=Handwritten%20mathematical%20expression%20recognition%20based%20on%20multi-granularity%20adaptive%20frequency%20domain%20fusion) · DOI: `10.1016/j.neunet.2026.110043`
+
+575. `1C|NeuralNetw` **Efficient video shadow detection via risk-guided token merging** (2026-12-13)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110042) | [Google Scholar](https://scholar.google.com/scholar?q=Efficient%20video%20shadow%20detection%20via%20risk-guided%20token%20merging) · DOI: `10.1016/j.neunet.2026.110042`
+
+576. `1C|PR` **TopoSAM: A multi-domain topology-preserving segmentation network for elongated structures** (2026-12-11)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115462) | [Google Scholar](https://scholar.google.com/scholar?q=TopoSAM%3A%20A%20multi-domain%20topology-preserving%20segmentation%20network%20for%20elongated%20structures) · DOI: `10.1016/j.patcog.2026.115462`
+
+577. `1C|PR` **SR-AGENTS: Cognitive decoupling for autonomous scientific equation discovery** (2026-12-10)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115512) | [Google Scholar](https://scholar.google.com/scholar?q=SR-AGENTS%3A%20Cognitive%20decoupling%20for%20autonomous%20scientific%20equation%20discovery) · DOI: `10.1016/j.patcog.2026.115512`
+
+578. `1C|PR` **Controllable single motion synthesis** (2026-12-10)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115517) | [Google Scholar](https://scholar.google.com/scholar?q=Controllable%20single%20motion%20synthesis) · DOI: `10.1016/j.patcog.2026.115517`
+
+579. `1C|PR` **Low-Rank Stochastic Perturbation for robust EEG-based visual decoding under uncertain neural observations** (2026-12-10)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115513) | [Google Scholar](https://scholar.google.com/scholar?q=Low-Rank%20Stochastic%20Perturbation%20for%20robust%20EEG-based%20visual%20decoding%20under%20uncertain%20neural%20observations) · DOI: `10.1016/j.patcog.2026.115513`
+
+580. `1C|PR` **Multi-scale fuzzy information fusion for granular-ball outlier detection** (2026-12-10)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115458) | [Google Scholar](https://scholar.google.com/scholar?q=Multi-scale%20fuzzy%20information%20fusion%20for%20granular-ball%20outlier%20detection) · DOI: `10.1016/j.patcog.2026.115458`
+
+581. `1C|InfoFusion` **Prototype-guided dynamic mixture-of-experts network for partially labeled multi-organ segmentation** (2026-12-10)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105072) | [Google Scholar](https://scholar.google.com/scholar?q=Prototype-guided%20dynamic%20mixture-of-experts%20network%20for%20partially%20labeled%20multi-organ%20segmentation) · DOI: `10.1016/j.inffus.2026.105072`
+
+582. `1C|NeuralNetw` **Vision-informed neural solvers for vehicle routing optimization** (2026-12-10)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110027) | [Google Scholar](https://scholar.google.com/scholar?q=Vision-informed%20neural%20solvers%20for%20vehicle%20routing%20optimization) · DOI: `10.1016/j.neunet.2026.110027`
+
+583. `1C|CVIU` **Conv-ViT-FFT: A cross-domain hybrid framework for robust and real-time deepfake detection on edge devices** (2026-12-09)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105053) | [Google Scholar](https://scholar.google.com/scholar?q=Conv-ViT-FFT%3A%20A%20cross-domain%20hybrid%20framework%20for%20robust%20and%20real-time%20deepfake%20detection%20on%20edge%20devices) · DOI: `10.1016/j.cviu.2026.105053`
+
+584. `1C|TIP` **2D Robust Non-Uniform Block Sparse Bayesian Learning for ISAR Pulse Reconstruction and Imaging** (2026-12-07)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tip.2026.3758229) | [Google Scholar](https://scholar.google.com/scholar?q=2D%20Robust%20Non-Uniform%20Block%20Sparse%20Bayesian%20Learning%20for%20ISAR%20Pulse%20Reconstruction%20and%20Imaging) · DOI: `10.1109/tip.2026.3758229`
+
+585. `1C|MedIA` **CEG-Net: Dual-branch edge-guided network with cross-branch gated fusion and adaptive statistical self-attention for medical image classification** (2026-12-07)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104419) | [Google Scholar](https://scholar.google.com/scholar?q=CEG-Net%3A%20Dual-branch%20edge-guided%20network%20with%20cross-branch%20gated%20fusion%20and%20adaptive%20statistical%20self-attention%20for%20medical%20image%20classification) · DOI: `10.1016/j.media.2026.104419`
+
+586. `1C|TMI` **Progressive Dose-Gradient Guided Image Fusion Network for Standard-Dose CE-MRI Synthesis from 5% Gadolinium Dose** (2026-12-04)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tmi.2026.3760561) | [Google Scholar](https://scholar.google.com/scholar?q=Progressive%20Dose-Gradient%20Guided%20Image%20Fusion%20Network%20for%20Standard-Dose%20CE-MRI%20Synthesis%20from%205%25%20Gadolinium%20Dose) · DOI: `10.1109/tmi.2026.3760561`
+
+587. `1C|NeuralNetw` **WFCT-Mamba: a wavelet frequency-domain enhanced mamba with cross-temporal interaction for remote sensing change detection** (2026-12-04)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109978) | [Google Scholar](https://scholar.google.com/scholar?q=WFCT-Mamba%3A%20a%20wavelet%20frequency-domain%20enhanced%20mamba%20with%20cross-temporal%20interaction%20for%20remote%20sensing%20change%20detection) · DOI: `10.1016/j.neunet.2026.109978`
+
+588. `1C|NeuralNetw` **STAR: Systematic training and adaptation refinement for few-shot learning** (2026-12-04)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109996) | [Google Scholar](https://scholar.google.com/scholar?q=STAR%3A%20Systematic%20training%20and%20adaptation%20refinement%20for%20few-shot%20learning) · DOI: `10.1016/j.neunet.2026.109996`
+
+589. `1C|NeuralNetw` **Functional relevance between brain areas as informational facilitator for high-fidelity neural signal generation** (2026-12-03)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110005) | [Google Scholar](https://scholar.google.com/scholar?q=Functional%20relevance%20between%20brain%20areas%20as%20informational%20facilitator%20for%20high-fidelity%20neural%20signal%20generation) · DOI: `10.1016/j.neunet.2026.110005`
+
+590. `1C|NeuralNetw` **APDDPM: Adversarial purification through denoise diffusion probabilistic model training via GANs** (2026-12-03)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110010) | [Google Scholar](https://scholar.google.com/scholar?q=APDDPM%3A%20Adversarial%20purification%20through%20denoise%20diffusion%20probabilistic%20model%20training%20via%20GANs) · DOI: `10.1016/j.neunet.2026.110010`
+
+591. `1C|CVIU` **PGR-Net: Progressive Global Rectification Network for medical image segmentation** (2026-12-03)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105046) | [Google Scholar](https://scholar.google.com/scholar?q=PGR-Net%3A%20Progressive%20Global%20Rectification%20Network%20for%20medical%20image%20segmentation) · DOI: `10.1016/j.cviu.2026.105046`
+
+592. `1C|NeuralNetw` **CrossXAD: Explainable time series anomaly detection via cross-variable heterogeneity and counterfactual explanation** (2026-12-02)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109983) | [Google Scholar](https://scholar.google.com/scholar?q=CrossXAD%3A%20Explainable%20time%20series%20anomaly%20detection%20via%20cross-variable%20heterogeneity%20and%20counterfactual%20explanation) · DOI: `10.1016/j.neunet.2026.109983`
+
+593. `1C|CVIU` **Global-local fusion Mamba network for unsupervised chest radiograph anomaly detection** (2026-12-02)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105029) | [Google Scholar](https://scholar.google.com/scholar?q=Global-local%20fusion%20Mamba%20network%20for%20unsupervised%20chest%20radiograph%20anomaly%20detection) · DOI: `10.1016/j.cviu.2026.105029`
+
+594. `1C|TMLR` **Self-Augmented Diffusion Guidance for Physics-Informed Generation** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=pJ46ISHg2H) | [Google Scholar](https://scholar.google.com/scholar?q=Self-Augmented%20Diffusion%20Guidance%20for%20Physics-Informed%20Generation) · DOI: `10.48550/arxiv.2608.26748`
+
+595. `1C|TMLR` **PLDiv: Measuring Dataset Diversity and Semantic Collapse via Persistence Landscapes** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=s2jFzGTfUD) | [Google Scholar](https://scholar.google.com/scholar?q=PLDiv%3A%20Measuring%20Dataset%20Diversity%20and%20Semantic%20Collapse%20via%20Persistence%20Landscapes) · DOI: `10.48550/arxiv.2610.14031`
+
+596. `1C|TMLR` **Domain Shift in Machine Learning Systems: The Elephant in the Room and How to Handle It** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=1buSkuYbmk) | [Google Scholar](https://scholar.google.com/scholar?q=Domain%20Shift%20in%20Machine%20Learning%20Systems%3A%20The%20Elephant%20in%20the%20Room%20and%20How%20to%20Handle%20It)
+
+597. `1C|TMLR` **Correct Components, Worse Agents: Evidence of Composition Tax in Tool-Using LLM Agents** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=dqfTfBIrvr) | [Google Scholar](https://scholar.google.com/scholar?q=Correct%20Components%2C%20Worse%20Agents%3A%20Evidence%20of%20Composition%20Tax%20in%20Tool-Using%20LLM%20Agents)
+
+598. `1C|MLJ` **MRD-shield: Mutual Reachability Distance Based Privacy-Preserving Poisoning Detection for Hierarchical Federated Learning** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1007/s10994-026-07151-6) | [Google Scholar](https://scholar.google.com/scholar?q=MRD-shield%3A%20Mutual%20Reachability%20Distance%20Based%20Privacy-Preserving%20Poisoning%20Detection%20for%20Hierarchical%20Federated%20Learning) · DOI: `10.1007/s10994-026-07151-6`
+
+599. `1C|MLJ` **A Semi-supervised Video Fire Detection Based on DINOv2 and Dual-View Consistency** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1007/s10994-026-07206-8) | [Google Scholar](https://scholar.google.com/scholar?q=A%20Semi-supervised%20Video%20Fire%20Detection%20Based%20on%20DINOv2%20and%20Dual-View%20Consistency) · DOI: `10.1007/s10994-026-07206-8`
+
+600. `1C|NeuralNetw` **DAFNet: A Coronary Artery Segmentation Network for DSA Images via Multi-scale Deformable Fusion and Semantic-Spatial Fusion Bridge** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109998) | [Google Scholar](https://scholar.google.com/scholar?q=DAFNet%3A%20A%20Coronary%20Artery%20Segmentation%20Network%20for%20DSA%20Images%20via%20Multi-scale%20Deformable%20Fusion%20and%20Semantic-Spatial%20Fusion%20Bridge) · DOI: `10.1016/j.neunet.2026.109998`
+
+601. `1C|NeuralNetw` **Template-Dependent Acceptance Constraints Alter Representational Growth in a Coherence-Driven Self-Organizing Neural System** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110065) | [Google Scholar](https://scholar.google.com/scholar?q=Template-Dependent%20Acceptance%20Constraints%20Alter%20Representational%20Growth%20in%20a%20Coherence-Driven%20Self-Organizing%20Neural%20System) · DOI: `10.1016/j.neunet.2026.110065`
+
+602. `1C|NeuralNetw` **BeaST: Brain-Inspired Bilateral Spatio-Temporal Joint Topology Learning for Auditory Attention Decoding** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110081) | [Google Scholar](https://scholar.google.com/scholar?q=BeaST%3A%20Brain-Inspired%20Bilateral%20Spatio-Temporal%20Joint%20Topology%20Learning%20for%20Auditory%20Attention%20Decoding) · DOI: `10.1016/j.neunet.2026.110081`
+
+603. `1C|CVIU` **SGCR: Stability-Gated Cross-Level Recalibration of hierarchical features for medical image recognition** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105037) | [Google Scholar](https://scholar.google.com/scholar?q=SGCR%3A%20Stability-Gated%20Cross-Level%20Recalibration%20of%20hierarchical%20features%20for%20medical%20image%20recognition) · DOI: `10.1016/j.cviu.2026.105037`
+
+604. `1C|TPAMI` **LUMA4D: Generative Prior-Guided Relightable Volumetric Performance Reconstruction With Disentangled Motion-Appearance Gaussians** (2026-11-30)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tpami.2026.3757443) | [Google Scholar](https://scholar.google.com/scholar?q=LUMA4D%3A%20Generative%20Prior-Guided%20Relightable%20Volumetric%20Performance%20Reconstruction%20With%20Disentangled%20Motion-Appearance%20Gaussians) · DOI: `10.1109/tpami.2026.3757443`
+
+605. `1C|CVIU` **SFM: Self-verifiable forgery-aware watermarking for face forgery detection** (2026-11-30)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105034) | [Google Scholar](https://scholar.google.com/scholar?q=SFM%3A%20Self-verifiable%20forgery-aware%20watermarking%20for%20face%20forgery%20detection) · DOI: `10.1016/j.cviu.2026.105034`
+
+606. `1C|NeuralNetw` **MDCA: Leveraging multi-granularity description generation and cross-modal semantic alignment for self-supervised skeleton-based action recognition** (2026-11-28)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109973) | [Google Scholar](https://scholar.google.com/scholar?q=MDCA%3A%20Leveraging%20multi-granularity%20description%20generation%20and%20cross-modal%20semantic%20alignment%20for%20self-supervised%20skeleton-based%20action%20recognition) · DOI: `10.1016/j.neunet.2026.109973`
+
+607. `1C|MedIA` **Interleaved hybrid spatiotemporal modeling with linear temporal complexity for surgical workflow recognition** (2026-11-26)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104407) | [Google Scholar](https://scholar.google.com/scholar?q=Interleaved%20hybrid%20spatiotemporal%20modeling%20with%20linear%20temporal%20complexity%20for%20surgical%20workflow%20recognition) · DOI: `10.1016/j.media.2026.104407`
+
+608. `1C|AIJ` **Long-term trajectory prediction method based on diffusion attention model in sparse data** (2026-11-26)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.artint.2026.104662) | [Google Scholar](https://scholar.google.com/scholar?q=Long-term%20trajectory%20prediction%20method%20based%20on%20diffusion%20attention%20model%20in%20sparse%20data) · DOI: `10.1016/j.artint.2026.104662`
+
+609. `1C|TPAMI` **Narrative Action Evaluation With Contrastive Text Generation** (2026-11-25)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tpami.2026.3756994) | [Google Scholar](https://scholar.google.com/scholar?q=Narrative%20Action%20Evaluation%20With%20Contrastive%20Text%20Generation) · DOI: `10.1109/tpami.2026.3756994`
+
+610. `1C|CVIU` **BLGSNet: A balanced local-global synergy network for medical image segmentation** (2026-11-24)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105006) | [Google Scholar](https://scholar.google.com/scholar?q=BLGSNet%3A%20A%20balanced%20local-global%20synergy%20network%20for%20medical%20image%20segmentation) · DOI: `10.1016/j.cviu.2026.105006`
+
+611. `1C|CVIU` **Hierarchical Semantic Query Anchoring with cross-stage consistency for continual image segmentation** (2026-11-24)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105005) | [Google Scholar](https://scholar.google.com/scholar?q=Hierarchical%20Semantic%20Query%20Anchoring%20with%20cross-stage%20consistency%20for%20continual%20image%20segmentation) · DOI: `10.1016/j.cviu.2026.105005`
+
+612. `1C|TVCG` **Visualization for Quantum Computing: Current State and Future Directions** (2026-11-20)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3756075) | [Google Scholar](https://scholar.google.com/scholar?q=Visualization%20for%20Quantum%20Computing%3A%20Current%20State%20and%20Future%20Directions) · DOI: `10.1109/tvcg.2026.3756075`
+
+613. `1C|CVIU` **Confidence-aware multi-granularity feature fusion for few-shot image classification** (2026-11-14)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105022) | [Google Scholar](https://scholar.google.com/scholar?q=Confidence-aware%20multi-granularity%20feature%20fusion%20for%20few-shot%20image%20classification) · DOI: `10.1016/j.cviu.2026.105022`
+
+614. `1C|CVIU` **Hierarchical prototype routing for multi-level action segmentation in procedural videos** (2026-11-12)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105012) | [Google Scholar](https://scholar.google.com/scholar?q=Hierarchical%20prototype%20routing%20for%20multi-level%20action%20segmentation%20in%20procedural%20videos) · DOI: `10.1016/j.cviu.2026.105012`
+
+615. `1C|CVIU` **DualFocus: A framework for efficient decoupling of visual representation and focus fusion in video LLM** (2026-11-11)
+   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.5861650) | [Google Scholar](https://scholar.google.com/scholar?q=DualFocus%3A%20A%20framework%20for%20efficient%20decoupling%20of%20visual%20representation%20and%20focus%20fusion%20in%20video%20LLM) · DOI: `10.1016/j.cviu.2026.105003`
+
+616. `1C|CVIU` **Dual-domain feature enhancement for 3D point-cloud recognition** (2026-11-11)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105010) | [Google Scholar](https://scholar.google.com/scholar?q=Dual-domain%20feature%20enhancement%20for%203D%20point-cloud%20recognition) · DOI: `10.1016/j.cviu.2026.105010`
+
+617. `1C|MedIA` **MoCE-GAN: Mixture of Complexity Experts with generative adversarial networks for image restoration in sparse-view and limited-view photoacoustic tomography** (2026-11-07)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104388) | [Google Scholar](https://scholar.google.com/scholar?q=MoCE-GAN%3A%20Mixture%20of%20Complexity%20Experts%20with%20generative%20adversarial%20networks%20for%20image%20restoration%20in%20sparse-view%20and%20limited-view%20photoacoustic%20tomography) · DOI: `10.1016/j.media.2026.104388`
+
+618. `1C|MedIA` **Voxelwise white-matter compositional connectivity mapping from diffusion MRI via reliability-aware hierarchical inference** (2026-10-31)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104381) | [Google Scholar](https://scholar.google.com/scholar?q=Voxelwise%20white-matter%20compositional%20connectivity%20mapping%20from%20diffusion%20MRI%20via%20reliability-aware%20hierarchical%20inference) · DOI: `10.1016/j.media.2026.104381`
 
 619. `1C|TVCG` **Comparative Analysis of Mixed Reality and Traditional Methods for Assembly Training: A Tangram Case Study** (2026-12-21)
    - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3766290) | [Google Scholar](https://scholar.google.com/scholar?q=Comparative%20Analysis%20of%20Mixed%20Reality%20and%20Traditional%20Methods%20for%20Assembly%20Training%3A%20A%20Tangram%20Case%20Study) · DOI: `10.1109/tvcg.2026.3766290`
@@ -3254,404 +3358,404 @@
 699. `1C|TVCG` **UnitoPia: Interactive Construction of Pictorial Unit Visualization Using a Contain-and-Fill Model** (2026-12-25)
    - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3767819) | [Google Scholar](https://scholar.google.com/scholar?q=UnitoPia%3A%20Interactive%20Construction%20of%20Pictorial%20Unit%20Visualization%20Using%20a%20Contain-and-Fill%20Model) · DOI: `10.1109/tvcg.2026.3767819`
 
-700. `1C|TVCG` **When Data Offers No Right Answer: Designing Failure in Serious Data Visualization Games** (2026-12-24)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3767789) | [Google Scholar](https://scholar.google.com/scholar?q=When%20Data%20Offers%20No%20Right%20Answer%3A%20Designing%20Failure%20in%20Serious%20Data%20Visualization%20Games) · DOI: `10.1109/tvcg.2026.3767789`
-
-701. `1C|TNNLS` **An Open Stackelberg Game Framework With Physics-Fusion Continual Learning and Its Application to Microgrid Clusters** (2026-12-23)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3759955) | [Google Scholar](https://scholar.google.com/scholar?q=An%20Open%20Stackelberg%20Game%20Framework%20With%20Physics-Fusion%20Continual%20Learning%20and%20Its%20Application%20to%20Microgrid%20Clusters) · DOI: `10.1109/tnnls.2026.3759955`
-
-702. `1C|MedIA` **An integrated framework for prosthetically driven implant planning via occlusion-aware crown reconstruction and spatial energy minimization** (2026-12-23)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104442) | [Google Scholar](https://scholar.google.com/scholar?q=An%20integrated%20framework%20for%20prosthetically%20driven%20implant%20planning%20via%20occlusion-aware%20crown%20reconstruction%20and%20spatial%20energy%20minimization) · DOI: `10.1016/j.media.2026.104442`
-
-703. `1C|PR` **NGCCL: A node-level graph contrastive consistency learning framework for multiple tasks** (2026-12-23)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115573) | [Google Scholar](https://scholar.google.com/scholar?q=NGCCL%3A%20A%20node-level%20graph%20contrastive%20consistency%20learning%20framework%20for%20multiple%20tasks) · DOI: `10.1016/j.patcog.2026.115573`
-
-704. `1C|PR` **Class prototype similarity-guided open-set operating performance assessment for industrial processes with few labeled samples** (2026-12-22)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115576) | [Google Scholar](https://scholar.google.com/scholar?q=Class%20prototype%20similarity-guided%20open-set%20operating%20performance%20assessment%20for%20industrial%20processes%20with%20few%20labeled%20samples) · DOI: `10.1016/j.patcog.2026.115576`
-
-705. `1C|PR` **Task-aware sparse LoRA for time series forecasting with limited data** (2026-12-22)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115585) | [Google Scholar](https://scholar.google.com/scholar?q=Task-aware%20sparse%20LoRA%20for%20time%20series%20forecasting%20with%20limited%20data) · DOI: `10.1016/j.patcog.2026.115585`
-
-706. `1C|TVCG` **Hot Wire 5D+: Evaluating Cognitive and Motor Trade-offs of Visual Feedback for 5D Augmented Reality Trajectories** (2026-12-21)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3766343) | [Google Scholar](https://scholar.google.com/scholar?q=Hot%20Wire%205D%2B%3A%20Evaluating%20Cognitive%20and%20Motor%20Trade-offs%20of%20Visual%20Feedback%20for%205D%20Augmented%20Reality%20Trajectories) · DOI: `10.1109/tvcg.2026.3766343`
-
-707. `1C|TVCG` **Increasing Bar Width Increases Ratio Judgment Error in Bar Charts** (2026-12-21)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3765764) | [Google Scholar](https://scholar.google.com/scholar?q=Increasing%20Bar%20Width%20Increases%20Ratio%20Judgment%20Error%20in%20Bar%20Charts) · DOI: `10.1109/tvcg.2026.3765764`
-
-708. `1C|NeuralNetw` **Linear accessibility of a fourth-order texture statistic across vision models: A controlled probe analysis** (2026-12-21)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110055) | [Google Scholar](https://scholar.google.com/scholar?q=Linear%20accessibility%20of%20a%20fourth-order%20texture%20statistic%20across%20vision%20models%3A%20A%20controlled%20probe%20analysis) · DOI: `10.1016/j.neunet.2026.110055`
-
-709. `1C|MedIA` **EndoKeyAnchor: Grid-anchored and occlusion-resilient target localization and tracking in endoscopy video** (2026-12-20)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104440) | [Google Scholar](https://scholar.google.com/scholar?q=EndoKeyAnchor%3A%20Grid-anchored%20and%20occlusion-resilient%20target%20localization%20and%20tracking%20in%20endoscopy%20video) · DOI: `10.1016/j.media.2026.104440`
-
-710. `1C|NeuralNetw` **Decoupled alignment framework for single-labelled domain generalisation: Achieving better generalisation performance in a scenario with substantial label missingness** (2026-12-20)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109986) | [Google Scholar](https://scholar.google.com/scholar?q=Decoupled%20alignment%20framework%20for%20single-labelled%20domain%20generalisation%3A%20Achieving%20better%20generalisation%20performance%20in%20a%20scenario%20with%20substantial%20label%20missingness) · DOI: `10.1016/j.neunet.2026.109986`
-
-711. `1C|PR` **ReactMVC: Reliability-aware evidential consensus learning for deep multi-view clustering** (2026-12-19)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115557) | [Google Scholar](https://scholar.google.com/scholar?q=ReactMVC%3A%20Reliability-aware%20evidential%20consensus%20learning%20for%20deep%20multi-view%20clustering) · DOI: `10.1016/j.patcog.2026.115557`
-
-712. `1C|InfoFusion` **Dual non-stationarity-aware test-time fusion adaptation for RGB-T tracking** (2026-12-19)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105086) | [Google Scholar](https://scholar.google.com/scholar?q=Dual%20non-stationarity-aware%20test-time%20fusion%20adaptation%20for%20RGB-T%20tracking) · DOI: `10.1016/j.inffus.2026.105086`
-
-713. `1C|PR` **Domain Distribution Bridge: Synthesizing continuous style manifolds for robust generalization** (2026-12-19)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115560) | [Google Scholar](https://scholar.google.com/scholar?q=Domain%20Distribution%20Bridge%3A%20Synthesizing%20continuous%20style%20manifolds%20for%20robust%20generalization) · DOI: `10.1016/j.patcog.2026.115560`
-
-714. `1C|PR` **Memory-constrained class-incremental learning for continually growing visual big data** (2026-12-19)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115461) | [Google Scholar](https://scholar.google.com/scholar?q=Memory-constrained%20class-incremental%20learning%20for%20continually%20growing%20visual%20big%20data) · DOI: `10.1016/j.patcog.2026.115461`
-
-715. `1C|PR` **SFCM: A Spatial–Frequency Collaborative Mamba network for low-light image enhancement** (2026-12-19)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115547) | [Google Scholar](https://scholar.google.com/scholar?q=SFCM%3A%20A%20Spatial%E2%80%93Frequency%20Collaborative%20Mamba%20network%20for%20low-light%20image%20enhancement) · DOI: `10.1016/j.patcog.2026.115547`
-
-716. `1C|PR` **TMBA: Task-Aware Multi-Branch Adapter for heterogeneous downstream EEG settings** (2026-12-19)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115561) | [Google Scholar](https://scholar.google.com/scholar?q=TMBA%3A%20Task-Aware%20Multi-Branch%20Adapter%20for%20heterogeneous%20downstream%20EEG%20settings) · DOI: `10.1016/j.patcog.2026.115561`
-
-717. `1C|PR` **Supervised granular ball graph coarsening with random vector functional link network** (2026-12-17)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115549) | [Google Scholar](https://scholar.google.com/scholar?q=Supervised%20granular%20ball%20graph%20coarsening%20with%20random%20vector%20functional%20link%20network) · DOI: `10.1016/j.patcog.2026.115549`
-
-718. `1C|PR` **GMFuse: Explicit semantic-guided topological reasoning for infrared and visible image fusion** (2026-12-17)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115548) | [Google Scholar](https://scholar.google.com/scholar?q=GMFuse%3A%20Explicit%20semantic-guided%20topological%20reasoning%20for%20infrared%20and%20visible%20image%20fusion) · DOI: `10.1016/j.patcog.2026.115548`
-
-719. `1C|PR` **A 3D vertex chain code as a lossless encoding for voxelized objects** (2026-12-17)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115546) | [Google Scholar](https://scholar.google.com/scholar?q=A%203D%20vertex%20chain%20code%20as%20a%20lossless%20encoding%20for%20voxelized%20objects) · DOI: `10.1016/j.patcog.2026.115546`
-
-720. `1C|InfoFusion` **AGBC-LT3WD: Adaptive granular-ball clustering via local topology and three-way decision** (2026-12-17)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105079) | [Google Scholar](https://scholar.google.com/scholar?q=AGBC-LT3WD%3A%20Adaptive%20granular-ball%20clustering%20via%20local%20topology%20and%20three-way%20decision) · DOI: `10.1016/j.inffus.2026.105079`
-
-721. `1C|InfoFusion` **ReCoMed: dual-view clinical relation learning with code-wise fusion for medication recommendation** (2026-12-17)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105066) | [Google Scholar](https://scholar.google.com/scholar?q=ReCoMed%3A%20dual-view%20clinical%20relation%20learning%20with%20code-wise%20fusion%20for%20medication%20recommendation) · DOI: `10.1016/j.inffus.2026.105066`
-
-722. `1C|NeuralNetw` **Attribute-free user cold-start federated recommendation via adaptive modulation** (2026-12-17)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110032) | [Google Scholar](https://scholar.google.com/scholar?q=Attribute-free%20user%20cold-start%20federated%20recommendation%20via%20adaptive%20modulation) · DOI: `10.1016/j.neunet.2026.110032`
-
-723. `1C|PR` **EASI-Net: Indexed conditional mixing for street scene parsing in entrepreneurship and employment research** (2026-12-16)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115433) | [Google Scholar](https://scholar.google.com/scholar?q=EASI-Net%3A%20Indexed%20conditional%20mixing%20for%20street%20scene%20parsing%20in%20entrepreneurship%20and%20employment%20research) · DOI: `10.1016/j.patcog.2026.115433`
-
-724. `1C|TNNLS` **SDD-Net: A Sparse Deep-Unfolding Decoupling-Denoising Network for Direction-of-Arrival Estimation** (2026-12-15)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3754104) | [Google Scholar](https://scholar.google.com/scholar?q=SDD-Net%3A%20A%20Sparse%20Deep-Unfolding%20Decoupling-Denoising%20Network%20for%20Direction-of-Arrival%20Estimation) · DOI: `10.1109/tnnls.2026.3754104`
-
-725. `1C|InfoFusion` **Reliable stereo depth estimation: A survey of confidence, uncertainty, calibration, and robustness** (2026-12-15)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105077) | [Google Scholar](https://scholar.google.com/scholar?q=Reliable%20stereo%20depth%20estimation%3A%20A%20survey%20of%20confidence%2C%20uncertainty%2C%20calibration%2C%20and%20robustness) · DOI: `10.1016/j.inffus.2026.105077`
-
-726. `1C|NeuralNetw` **From local class knowledge preservation to global alignment: Reliable knowledge in federated graph learning** (2026-12-15)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110037) | [Google Scholar](https://scholar.google.com/scholar?q=From%20local%20class%20knowledge%20preservation%20to%20global%20alignment%3A%20Reliable%20knowledge%20in%20federated%20graph%20learning) · DOI: `10.1016/j.neunet.2026.110037`
-
-727. `1C|NeuralNetw` **Spectral-spatial modulation and nonlinear relational projection for multi-scale morphological delineation enhancing in complex OCT macular pathologies** (2026-12-15)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110048) | [Google Scholar](https://scholar.google.com/scholar?q=Spectral-spatial%20modulation%20and%20nonlinear%20relational%20projection%20for%20multi-scale%20morphological%20delineation%20enhancing%20in%20complex%20OCT%20macular%20pathologies) · DOI: `10.1016/j.neunet.2026.110048`
-
-728. `1C|NeuralNetw` **Robust multi-scenario recommendation with hierarchical distributionally robust optimization** (2026-12-15)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110036) | [Google Scholar](https://scholar.google.com/scholar?q=Robust%20multi-scenario%20recommendation%20with%20hierarchical%20distributionally%20robust%20optimization) · DOI: `10.1016/j.neunet.2026.110036`
-
-729. `1C|TIP` **An Energy-Conserving Smoothing Filtering Approach for Images With Missing Values** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tip.2026.3761542) | [Google Scholar](https://scholar.google.com/scholar?q=An%20Energy-Conserving%20Smoothing%20Filtering%20Approach%20for%20Images%20With%20Missing%20Values) · DOI: `10.1109/tip.2026.3761542`
-
-730. `1C|PR` **Diff-ISS: Cross-view consistent indoor scene synthesis from sparse RGBD with fused latent** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115569) | [Google Scholar](https://scholar.google.com/scholar?q=Diff-ISS%3A%20Cross-view%20consistent%20indoor%20scene%20synthesis%20from%20sparse%20RGBD%20with%20fused%20latent) · DOI: `10.1016/j.patcog.2026.115569`
-
-731. `1C|PR` **Local optimal transport with topological guidance for unpaired single-cell multi-omics clustering** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115532) | [Google Scholar](https://scholar.google.com/scholar?q=Local%20optimal%20transport%20with%20topological%20guidance%20for%20unpaired%20single-cell%20multi-omics%20clustering) · DOI: `10.1016/j.patcog.2026.115532`
-
-732. `1C|PR` **ArMo: Target conditioned set-to-flow transport for arbitrary missing modality MRI synthesis** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115541) | [Google Scholar](https://scholar.google.com/scholar?q=ArMo%3A%20Target%20conditioned%20set-to-flow%20transport%20for%20arbitrary%20missing%20modality%20MRI%20synthesis) · DOI: `10.1016/j.patcog.2026.115541`
-
-733. `1C|PR` **FocusIR: Focusing on informative regions for efficient image restoration** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115530) | [Google Scholar](https://scholar.google.com/scholar?q=FocusIR%3A%20Focusing%20on%20informative%20regions%20for%20efficient%20image%20restoration) · DOI: `10.1016/j.patcog.2026.115530`
-
-734. `1C|NeuralNetw` **Uncertainty-aware multi-view classification** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110041) | [Google Scholar](https://scholar.google.com/scholar?q=Uncertainty-aware%20multi-view%20classification) · DOI: `10.1016/j.neunet.2026.110041`
-
-735. `1C|MLJ` **VOUCH: Anytime-Valid Certificates for Machine Unlearning via Paired-Canary Hypothesis-Betting** (2026-12-14)
-   - 链接: [原文/DOI](https://doi.org/10.1007/s10994-026-07196-7) | [Google Scholar](https://scholar.google.com/scholar?q=VOUCH%3A%20Anytime-Valid%20Certificates%20for%20Machine%20Unlearning%20via%20Paired-Canary%20Hypothesis-Betting) · DOI: `10.1007/s10994-026-07196-7`
-
-736. `1C|PR` **Resolving the Upsampling Paradox: Spatial-gated efficient unsupervised stereo matching for high-resolution imagery via bilateral geometric consistency** (2026-12-13)
-   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.6908637) | [Google Scholar](https://scholar.google.com/scholar?q=Resolving%20the%20Upsampling%20Paradox%3A%20Spatial-gated%20efficient%20unsupervised%20stereo%20matching%20for%20high-resolution%20imagery%20via%20bilateral%20geometric%20consistency) · DOI: `10.1016/j.patcog.2026.115536`
-
-737. `1C|PR` **Clustering by local fastest Densification Direction alignment for complex data with heterogeneous density** (2026-12-13)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115537) | [Google Scholar](https://scholar.google.com/scholar?q=Clustering%20by%20local%20fastest%20Densification%20Direction%20alignment%20for%20complex%20data%20with%20heterogeneous%20density) · DOI: `10.1016/j.patcog.2026.115537`
-
-738. `1C|NeuralNetw` **Deciphering the Ink Rhythm of artistically intricate glyphs** (2026-12-13)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110044) | [Google Scholar](https://scholar.google.com/scholar?q=Deciphering%20the%20Ink%20Rhythm%20of%20artistically%20intricate%20glyphs) · DOI: `10.1016/j.neunet.2026.110044`
-
-739. `1C|PR` **Companion encoder for unsupervised cross-modal medical image registration** (2026-12-12)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115555) | [Google Scholar](https://scholar.google.com/scholar?q=Companion%20encoder%20for%20unsupervised%20cross-modal%20medical%20image%20registration) · DOI: `10.1016/j.patcog.2026.115555`
-
-740. `1C|PR` **Pruning by merging: A residual-energy-guided paradigm** (2026-12-12)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115533) | [Google Scholar](https://scholar.google.com/scholar?q=Pruning%20by%20merging%3A%20A%20residual-energy-guided%20paradigm) · DOI: `10.1016/j.patcog.2026.115533`
-
-741. `1C|PR` **SMG-Fusion: A Superpixel-Guided Mixture of Experts Graph Network for infrared and visible image fusion** (2026-12-12)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115445) | [Google Scholar](https://scholar.google.com/scholar?q=SMG-Fusion%3A%20A%20Superpixel-Guided%20Mixture%20of%20Experts%20Graph%20Network%20for%20infrared%20and%20visible%20image%20fusion) · DOI: `10.1016/j.patcog.2026.115445`
-
-742. `1C|PR` **Learning adaptive impact-absorption patterns from avian water landings** (2026-12-12)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115518) | [Google Scholar](https://scholar.google.com/scholar?q=Learning%20adaptive%20impact-absorption%20patterns%20from%20avian%20water%20landings) · DOI: `10.1016/j.patcog.2026.115518`
-
-743. `1C|PR` **SF-Font: A novel skeleton–fusion framework for font generation via component-matching training** (2026-12-12)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115516) | [Google Scholar](https://scholar.google.com/scholar?q=SF-Font%3A%20A%20novel%20skeleton%E2%80%93fusion%20framework%20for%20font%20generation%20via%20component-matching%20training) · DOI: `10.1016/j.patcog.2026.115516`
-
-744. `1C|PR` **Dual-Dynamic Multi-Source Domain Adaptation with Triple-Criteria Reliable Sample Selection** (2026-12-12)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115492) | [Google Scholar](https://scholar.google.com/scholar?q=Dual-Dynamic%20Multi-Source%20Domain%20Adaptation%20with%20Triple-Criteria%20Reliable%20Sample%20Selection) · DOI: `10.1016/j.patcog.2026.115492`
-
-745. `1C|NeuralNetw` **Centrality-Informed diffusion prediction model in social networks** (2026-12-12)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110035) | [Google Scholar](https://scholar.google.com/scholar?q=Centrality-Informed%20diffusion%20prediction%20model%20in%20social%20networks) · DOI: `10.1016/j.neunet.2026.110035`
-
-746. `1C|AIJ` **Proportionally representative clustering** (2026-12-11)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.artint.2026.104676) | [Google Scholar](https://scholar.google.com/scholar?q=Proportionally%20representative%20clustering) · DOI: `10.1016/j.artint.2026.104676`
-
-747. `1C|PR` **FSGM-Sum: Factorized Spatio-Temporal Gating Mixer for efficient video summarization** (2026-12-11)
-   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.7197211) | [Google Scholar](https://scholar.google.com/scholar?q=FSGM-Sum%3A%20Factorized%20Spatio-Temporal%20Gating%20Mixer%20for%20efficient%20video%20summarization) · DOI: `10.1016/j.patcog.2026.115469`
-
-748. `1C|PR` **Uncertainty-inspired signal enhancement: A trusted method** (2026-12-11)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115470) | [Google Scholar](https://scholar.google.com/scholar?q=Uncertainty-inspired%20signal%20enhancement%3A%20A%20trusted%20method) · DOI: `10.1016/j.patcog.2026.115470`
-
-749. `1C|NeuralNetw` **Semantic-prompted multi-relational graph network for cross-modal stroke prognosis** (2026-12-11)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110034) | [Google Scholar](https://scholar.google.com/scholar?q=Semantic-prompted%20multi-relational%20graph%20network%20for%20cross-modal%20stroke%20prognosis) · DOI: `10.1016/j.neunet.2026.110034`
-
-750. `1C|CVIU` **BCDE-MFIF: A progressive multi-focus image fusion network with bidirectional calibration and difference enhancement** (2026-12-11)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105065) | [Google Scholar](https://scholar.google.com/scholar?q=BCDE-MFIF%3A%20A%20progressive%20multi-focus%20image%20fusion%20network%20with%20bidirectional%20calibration%20and%20difference%20enhancement) · DOI: `10.1016/j.cviu.2026.105065`
-
-751. `1C|TVCG` **Cone Construction for Global Seamless Conformal Parameterizations** (2026-12-10)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3761933) | [Google Scholar](https://scholar.google.com/scholar?q=Cone%20Construction%20for%20Global%20Seamless%20Conformal%20Parameterizations) · DOI: `10.1109/tvcg.2026.3761933`
-
-752. `1C|InfoFusion` **A survey Of multi-view learning: An evidential perspective** (2026-12-10)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105070) | [Google Scholar](https://scholar.google.com/scholar?q=A%20survey%20Of%20multi-view%20learning%3A%20An%20evidential%20perspective) · DOI: `10.1016/j.inffus.2026.105070`
-
-753. `1C|InfoFusion` **GBAGTLR: Scalable multi-view clustering via granular-ball anchor graph learning and tensor log-determinant regularization** (2026-12-10)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105071) | [Google Scholar](https://scholar.google.com/scholar?q=GBAGTLR%3A%20Scalable%20multi-view%20clustering%20via%20granular-ball%20anchor%20graph%20learning%20and%20tensor%20log-determinant%20regularization) · DOI: `10.1016/j.inffus.2026.105071`
-
-754. `1C|TVCG` **Effects of User Embodiment and Perceptuo-Motor Calibration on Avoidance Behaviors with Virtual Humans in Frontal Encounters in VR** (2026-12-09)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3761775) | [Google Scholar](https://scholar.google.com/scholar?q=Effects%20of%20User%20Embodiment%20and%20Perceptuo-Motor%20Calibration%20on%20Avoidance%20Behaviors%20with%20Virtual%20Humans%20in%20Frontal%20Encounters%20in%20VR) · DOI: `10.1109/tvcg.2026.3761775`
-
-755. `1C|PR` **TriQ-IMVC: Quality-aware optimization framework for robust fully incomplete multi-view clustering** (2026-12-09)
-   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.7101544) | [Google Scholar](https://scholar.google.com/scholar?q=TriQ-IMVC%3A%20Quality-aware%20optimization%20framework%20for%20robust%20fully%20incomplete%20multi-view%20clustering) · DOI: `10.1016/j.patcog.2026.115493`
-
-756. `1C|InfoFusion` **GAINet: dual difference-perception geometry and appearance interactive network for light field occlusion removal** (2026-12-09)
-   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.7138676) | [Google Scholar](https://scholar.google.com/scholar?q=GAINet%3A%20dual%20difference-perception%20geometry%20and%20appearance%20interactive%20network%20for%20light%20field%20occlusion%20removal) · DOI: `10.1016/j.inffus.2026.105067`
-
-757. `1C|InfoFusion` **Observation-aware multiscale diffusion structure learning for incomplete multi-view clustering** (2026-12-09)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105059) | [Google Scholar](https://scholar.google.com/scholar?q=Observation-aware%20multiscale%20diffusion%20structure%20learning%20for%20incomplete%20multi-view%20clustering) · DOI: `10.1016/j.inffus.2026.105059`
-
-758. `1C|PR` **PoLARIS: Polar-coordinate Language Alignment for Reasoning In Multi-View 3D Scenes** (2026-12-09)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115501) | [Google Scholar](https://scholar.google.com/scholar?q=PoLARIS%3A%20Polar-coordinate%20Language%20Alignment%20for%20Reasoning%20In%20Multi-View%203D%20Scenes) · DOI: `10.1016/j.patcog.2026.115501`
-
-759. `1C|NeuralNetw` **IRF-Net: Implicit restoration-embedded low-light infrared and visible image fusion network** (2026-12-09)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110000) | [Google Scholar](https://scholar.google.com/scholar?q=IRF-Net%3A%20Implicit%20restoration-embedded%20low-light%20infrared%20and%20visible%20image%20fusion%20network) · DOI: `10.1016/j.neunet.2026.110000`
-
-760. `1C|NeuralNetw` **Heterogeneous graph diffusion with meta-path-aware fusion for recommendation** (2026-12-09)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109985) | [Google Scholar](https://scholar.google.com/scholar?q=Heterogeneous%20graph%20diffusion%20with%20meta-path-aware%20fusion%20for%20recommendation) · DOI: `10.1016/j.neunet.2026.109985`
-
-761. `1C|MedIA` **From learning to grounding: Waterjet Scale Probe framework for metric reconstruction in monocular endoscopy** (2026-12-08)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104418) | [Google Scholar](https://scholar.google.com/scholar?q=From%20learning%20to%20grounding%3A%20Waterjet%20Scale%20Probe%20framework%20for%20metric%20reconstruction%20in%20monocular%20endoscopy) · DOI: `10.1016/j.media.2026.104418`
-
-762. `1C|AIJ` **Emergence of social norms in generative agent societies: Principles and architecture** (2026-12-08)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.artint.2026.104665) | [Google Scholar](https://scholar.google.com/scholar?q=Emergence%20of%20social%20norms%20in%20generative%20agent%20societies%3A%20Principles%20and%20architecture) · DOI: `10.1016/j.artint.2026.104665`
-
-763. `1C|NeuralNetw` **Kernel networks with Nyström sampling in a weakly dependent process** (2026-12-08)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110004) | [Google Scholar](https://scholar.google.com/scholar?q=Kernel%20networks%20with%20Nystr%C3%B6m%20sampling%20in%20a%20weakly%20dependent%20process) · DOI: `10.1016/j.neunet.2026.110004`
-
-764. `1C|CVIU` **Modality representation disentanglement and domain-guided learning for unsupervised domain adaptation** (2026-12-08)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105055) | [Google Scholar](https://scholar.google.com/scholar?q=Modality%20representation%20disentanglement%20and%20domain-guided%20learning%20for%20unsupervised%20domain%20adaptation) · DOI: `10.1016/j.cviu.2026.105055`
-
-765. `1C|CVIU` **Shallow style-aware distributed matching network for artistic style transfer** (2026-12-08)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105041) | [Google Scholar](https://scholar.google.com/scholar?q=Shallow%20style-aware%20distributed%20matching%20network%20for%20artistic%20style%20transfer) · DOI: `10.1016/j.cviu.2026.105041`
-
-766. `1C|CVIU` **CPMF: Consistent Prompt-guided Multi-scale Fusion Network in Aerial–Ground Person Re-Identification** (2026-12-07)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105045) | [Google Scholar](https://scholar.google.com/scholar?q=CPMF%3A%20Consistent%20Prompt-guided%20Multi-scale%20Fusion%20Network%20in%20Aerial%E2%80%93Ground%20Person%20Re-Identification) · DOI: `10.1016/j.cviu.2026.105045`
-
-767. `1C|MedIA` **Clinically admissible counterfactual decoding for hallucination-robust medical vision–language models** (2026-12-05)
-   - 链接: [原文/DOI](https://doi.org/10.48620/103285) | [Google Scholar](https://scholar.google.com/scholar?q=Clinically%20admissible%20counterfactual%20decoding%20for%20hallucination-robust%20medical%20vision%E2%80%93language%20models) · DOI: `10.1016/j.media.2026.104411`
-
-768. `1C|TVCG` **The Impact of Olfactory Stimuli in Virtual Reality on User Experience: A Systematic Review** (2026-12-04)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3760686) | [Google Scholar](https://scholar.google.com/scholar?q=The%20Impact%20of%20Olfactory%20Stimuli%20in%20Virtual%20Reality%20on%20User%20Experience%3A%20A%20Systematic%20Review) · DOI: `10.1109/tvcg.2026.3760686`
-
-769. `1C|NeuralNetw` **FaceGuardian: A black-box defense for diffusion-based face-swapping via surrogate-driven adversarial perturbations** (2026-12-04)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110008) | [Google Scholar](https://scholar.google.com/scholar?q=FaceGuardian%3A%20A%20black-box%20defense%20for%20diffusion-based%20face-swapping%20via%20surrogate-driven%20adversarial%20perturbations) · DOI: `10.1016/j.neunet.2026.110008`
-
-770. `1C|NeuralNetw` **Fractal-guided recursive network with differentiable structural priors for cloud removal** (2026-12-04)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109987) | [Google Scholar](https://scholar.google.com/scholar?q=Fractal-guided%20recursive%20network%20with%20differentiable%20structural%20priors%20for%20cloud%20removal) · DOI: `10.1016/j.neunet.2026.109987`
-
-771. `1C|NeuralNetw` **Dynamic adaptive boundary-aware negative sampling for collaborative filtering** (2026-12-04)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109984) | [Google Scholar](https://scholar.google.com/scholar?q=Dynamic%20adaptive%20boundary-aware%20negative%20sampling%20for%20collaborative%20filtering) · DOI: `10.1016/j.neunet.2026.109984`
-
-772. `1C|NeuralNetw` **TACMixer: A trend-aware cyclical and multi-scale disentangled interaction framework for non-stationary time series forecasting** (2026-12-04)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109999) | [Google Scholar](https://scholar.google.com/scholar?q=TACMixer%3A%20A%20trend-aware%20cyclical%20and%20multi-scale%20disentangled%20interaction%20framework%20for%20non-stationary%20time%20series%20forecasting) · DOI: `10.1016/j.neunet.2026.109999`
-
-773. `1C|NeuralNetw` **PRISM: Pairwise relational and inter-capacity spherical alignment for Matryoshka sentence embeddings** (2026-12-04)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110002) | [Google Scholar](https://scholar.google.com/scholar?q=PRISM%3A%20Pairwise%20relational%20and%20inter-capacity%20spherical%20alignment%20for%20Matryoshka%20sentence%20embeddings) · DOI: `10.1016/j.neunet.2026.110002`
-
-774. `1C|CompLing` **Revisiting the Sound–Meaning Systematicity: A Fine-grained Computational Analysis** (2026-12-03)
-   - 链接: [原文/DOI](https://doi.org/10.1162/coli.a.664) | [Google Scholar](https://scholar.google.com/scholar?q=Revisiting%20the%20Sound%E2%80%93Meaning%20Systematicity%3A%20A%20Fine-grained%20Computational%20Analysis) · DOI: `10.1162/coli.a.664`
-
-775. `1C|NeuralNetw` **TriFus-CDA: integrating biological attributes and multi-scale network structures for CircRNA-disease association prediction** (2026-12-03)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110012) | [Google Scholar](https://scholar.google.com/scholar?q=TriFus-CDA%3A%20integrating%20biological%20attributes%20and%20multi-scale%20network%20structures%20for%20CircRNA-disease%20association%20prediction) · DOI: `10.1016/j.neunet.2026.110012`
-
-776. `1C|CVIU` **SCF: Separated Cascade Fusion for SAR-optical remote sensing images cloud removal** (2026-12-03)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105042) | [Google Scholar](https://scholar.google.com/scholar?q=SCF%3A%20Separated%20Cascade%20Fusion%20for%20SAR-optical%20remote%20sensing%20images%20cloud%20removal) · DOI: `10.1016/j.cviu.2026.105042`
-
-777. `1C|CVIU` **LGIE: Local Chrominance-Guided Global Illuminance Enhancement for Low-Light Images** (2026-12-03)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105039) | [Google Scholar](https://scholar.google.com/scholar?q=LGIE%3A%20Local%20Chrominance-Guided%20Global%20Illuminance%20Enhancement%20for%20Low-Light%20Images) · DOI: `10.1016/j.cviu.2026.105039`
-
-778. `1C|TVCG` **From Interaction to Systems Thinking: A Visual Analytics Approach for Exploring Pupils’ Behavior in a Digital Learning Environment** (2026-12-02)
-   - 链接: [原文/DOI](http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-230056) | [Google Scholar](https://scholar.google.com/scholar?q=From%20Interaction%20to%20Systems%20Thinking%3A%20A%20Visual%20Analytics%20Approach%20for%20Exploring%20Pupils%E2%80%99%20Behavior%20in%20a%20Digital%20Learning%20Environment) · DOI: `10.1109/tvcg.2026.3759496`
-
-779. `1C|TMLR` **Impact of Fairness Regulations on Institutions' Policies and Population Qualifications** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=oXZOIFH5te) | [Google Scholar](https://scholar.google.com/scholar?q=Impact%20of%20Fairness%20Regulations%20on%20Institutions%27%20Policies%20and%20Population%20Qualifications) · DOI: `10.48550/arxiv.2404.04534`
-
-780. `1C|TMLR` **On the disintegration of the stochastic majority vote: From PAC-Bayesian bounds to a self-bounding algorithm** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=mxQSkV3yzk) | [Google Scholar](https://scholar.google.com/scholar?q=On%20the%20disintegration%20of%20the%20stochastic%20majority%20vote%3A%20From%20PAC-Bayesian%20bounds%20to%20a%20self-bounding%20algorithm) · DOI: `10.48550/arxiv.2609.16803`
-
-781. `1C|TMLR` **A Compact Recurrent Backbone with Shared-Cell Unrolling and Runtime Depth Control** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=VdkpM1YKFf) | [Google Scholar](https://scholar.google.com/scholar?q=A%20Compact%20Recurrent%20Backbone%20with%20Shared-Cell%20Unrolling%20and%20Runtime%20Depth%20Control)
-
-782. `1C|TMLR` **Faster Distributed Optimization through Phase Transitions and Local Stepsizes** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=AfQpzD7VQn) | [Google Scholar](https://scholar.google.com/scholar?q=Faster%20Distributed%20Optimization%20through%20Phase%20Transitions%20and%20Local%20Stepsizes)
-
-783. `1C|TMLR` **A Dual-Branch Disentanglement Diffusion for ID-Attribute Conditional Face Generation** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=LyZL8UuATf) | [Google Scholar](https://scholar.google.com/scholar?q=A%20Dual-Branch%20Disentanglement%20Diffusion%20for%20ID-Attribute%20Conditional%20Face%20Generation)
-
-784. `1C|TMLR` **Forgetting in Small, Capacity-Stressed Selective SSMs is Recall-Capability Loss** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=P94Yy9BdGj) | [Google Scholar](https://scholar.google.com/scholar?q=Forgetting%20in%20Small%2C%20Capacity-Stressed%20Selective%20SSMs%20is%20Recall-Capability%20Loss)
-
-785. `1C|TMLR` **Preprocessing Robustness in Heterogeneous Tabular Learning: Sensitivity and Volatility Indices Across Model Families** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=1JhhSxdBS1) | [Google Scholar](https://scholar.google.com/scholar?q=Preprocessing%20Robustness%20in%20Heterogeneous%20Tabular%20Learning%3A%20Sensitivity%20and%20Volatility%20Indices%20Across%20Model%20Families)
-
-786. `1C|TMLR` **Predicting Downstream Performance Change from Distributional Divergence with Differentially Private Synthetic Data** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=PJnmsa0RlM) | [Google Scholar](https://scholar.google.com/scholar?q=Predicting%20Downstream%20Performance%20Change%20from%20Distributional%20Divergence%20with%20Differentially%20Private%20Synthetic%20Data)
-
-787. `1C|TMLR` **A Matter of Perspective: Efficient Rotation Canonicalization** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=5Qe2RCzJX7) | [Google Scholar](https://scholar.google.com/scholar?q=A%20Matter%20of%20Perspective%3A%20Efficient%20Rotation%20Canonicalization)
-
-788. `1C|TMLR` **Plasticity by Precision: Exemplar-free Analytic Adaptation for Class-Incremental Learning** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=qZ8ppalHKT) | [Google Scholar](https://scholar.google.com/scholar?q=Plasticity%20by%20Precision%3A%20Exemplar-free%20Analytic%20Adaptation%20for%20Class-Incremental%20Learning)
-
-789. `1C|TMLR` **Dynamic Slot Topology: In-Loop Structural Editing for Variable-Cardinality Object-Centric Learning** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=hJr9cnGL1d) | [Google Scholar](https://scholar.google.com/scholar?q=Dynamic%20Slot%20Topology%3A%20In-Loop%20Structural%20Editing%20for%20Variable-Cardinality%20Object-Centric%20Learning)
-
-790. `1C|TMLR` **Global Concentration, Local Variation: The Geometry of Biomedical Encoders** (2026-12-01)
-   - 链接: [原文/DOI](https://openreview.net/forum?id=UINWyW6QxO) | [Google Scholar](https://scholar.google.com/scholar?q=Global%20Concentration%2C%20Local%20Variation%3A%20The%20Geometry%20of%20Biomedical%20Encoders)
-
-791. `1C|TNNLS` **Spatiotemporal Dynamics Modeling of Brain Activity for Stroke Lesion Localization via Deterministic Learning** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3758276) | [Google Scholar](https://scholar.google.com/scholar?q=Spatiotemporal%20Dynamics%20Modeling%20of%20Brain%20Activity%20for%20Stroke%20Lesion%20Localization%20via%20Deterministic%20Learning) · DOI: `10.1109/tnnls.2026.3758276`
-
-792. `1C|MedIA` **Improving the anatomical accuracy of tractography by leveraging the unique strengths of different algorithms** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104413) | [Google Scholar](https://scholar.google.com/scholar?q=Improving%20the%20anatomical%20accuracy%20of%20tractography%20by%20leveraging%20the%20unique%20strengths%20of%20different%20algorithms) · DOI: `10.1016/j.media.2026.104413`
-
-793. `1C|MedIA` **Revisiting the noise independence assumption: A frequency-consistent self-supervised framework for LDCT denoising** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104443) | [Google Scholar](https://scholar.google.com/scholar?q=Revisiting%20the%20noise%20independence%20assumption%3A%20A%20frequency-consistent%20self-supervised%20framework%20for%20LDCT%20denoising) · DOI: `10.1016/j.media.2026.104443`
-
-794. `1C|TVCG` **Connectivity-Faithful Graph Sparsification for Connectivity-Faithful Graph Drawing** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3758890) | [Google Scholar](https://scholar.google.com/scholar?q=Connectivity-Faithful%20Graph%20Sparsification%20for%20Connectivity-Faithful%20Graph%20Drawing) · DOI: `10.1109/tvcg.2026.3758890`
-
-795. `1C|TVCG` **NaviCap: Uniform and Comprehensive View Sampling with Augmented Reality Navigation** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3759264) | [Google Scholar](https://scholar.google.com/scholar?q=NaviCap%3A%20Uniform%20and%20Comprehensive%20View%20Sampling%20with%20Augmented%20Reality%20Navigation) · DOI: `10.1109/tvcg.2026.3759264`
-
-796. `1C|NeuralNetw` **Diffusion-Based Image Restoration with Low-Rank and Sparse Constraints in Data Consistency** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110062) | [Google Scholar](https://scholar.google.com/scholar?q=Diffusion-Based%20Image%20Restoration%20with%20Low-Rank%20and%20Sparse%20Constraints%20in%20Data%20Consistency) · DOI: `10.1016/j.neunet.2026.110062`
-
-797. `1C|NeuralNetw` **D2CF: Depth-Guided Degradation-Aware Cross-Fusion Framework for Underwater Image Enhancement** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110056) | [Google Scholar](https://scholar.google.com/scholar?q=D2CF%3A%20Depth-Guided%20Degradation-Aware%20Cross-Fusion%20Framework%20for%20Underwater%20Image%20Enhancement) · DOI: `10.1016/j.neunet.2026.110056`
-
-798. `1C|NeuralNetw` **Accelerated hybrid-order primal-dual neurodynamic approach for distributed k-winners-take-all network** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110071) | [Google Scholar](https://scholar.google.com/scholar?q=Accelerated%20hybrid-order%20primal-dual%20neurodynamic%20approach%20for%20distributed%20k-winners-take-all%20network) · DOI: `10.1016/j.neunet.2026.110071`
-
-799. `1C|CVIU` **Bisect-mix assisted visual-language network for visible-infrared person re-identification** (2026-12-01)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105069) | [Google Scholar](https://scholar.google.com/scholar?q=Bisect-mix%20assisted%20visual-language%20network%20for%20visible-infrared%20person%20re-identification) · DOI: `10.1016/j.cviu.2026.105069`
-
-800. `1C|MedIA` **ProALIGN-Net: Enhancing prostate tumor delineation via anatomically constrained joint alignment and cross-modal adaptive frequency fusion** (2026-11-30)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104414) | [Google Scholar](https://scholar.google.com/scholar?q=ProALIGN-Net%3A%20Enhancing%20prostate%20tumor%20delineation%20via%20anatomically%20constrained%20joint%20alignment%20and%20cross-modal%20adaptive%20frequency%20fusion) · DOI: `10.1016/j.media.2026.104414`
-
-801. `1C|NeuralNetw` **ADT-Track: Multi-object tracking with adaptive dual-template** (2026-11-28)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109964) | [Google Scholar](https://scholar.google.com/scholar?q=ADT-Track%3A%20Multi-object%20tracking%20with%20adaptive%20dual-template) · DOI: `10.1016/j.neunet.2026.109964`
-
-802. `1C|TNNLS` **Multiobjective Source Location by a Two-Stage Execution Scheme With Learning Behavior-Promoted Quantum Imitation Algorithm** (2026-11-27)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3739124) | [Google Scholar](https://scholar.google.com/scholar?q=Multiobjective%20Source%20Location%20by%20a%20Two-Stage%20Execution%20Scheme%20With%20Learning%20Behavior-Promoted%20Quantum%20Imitation%20Algorithm) · DOI: `10.1109/tnnls.2026.3739124`
-
-803. `1C|CVIU` **DORUK: Deep optimization and refinement using learnable kernels and temporal census loss for video demoireing** (2026-11-27)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105038) | [Google Scholar](https://scholar.google.com/scholar?q=DORUK%3A%20Deep%20optimization%20and%20refinement%20using%20learnable%20kernels%20and%20temporal%20census%20loss%20for%20video%20demoireing) · DOI: `10.1016/j.cviu.2026.105038`
-
-804. `1C|CVIU` **CoFeTalk: Frequency-aware facial modeling for coordinated holistic co-speech motion generation** (2026-11-26)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105030) | [Google Scholar](https://scholar.google.com/scholar?q=CoFeTalk%3A%20Frequency-aware%20facial%20modeling%20for%20coordinated%20holistic%20co-speech%20motion%20generation) · DOI: `10.1016/j.cviu.2026.105030`
-
-805. `1C|TPAMI` **Did I Know You? Person De-reidentification from Data-constrained Perspective** (2026-11-25)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tpami.2026.3756945) | [Google Scholar](https://scholar.google.com/scholar?q=Did%20I%20Know%20You%3F%20Person%20De-reidentification%20from%20Data-constrained%20Perspective) · DOI: `10.1109/tpami.2026.3756945`
-
-806. `1C|TPAMI` **Heavy-Tailed Distributed Kernel Regression via Adaptive Huberization and Nyström Sketching** (2026-11-24)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tpami.2026.3756965) | [Google Scholar](https://scholar.google.com/scholar?q=Heavy-Tailed%20Distributed%20Kernel%20Regression%20via%20Adaptive%20Huberization%20and%20Nystr%C3%B6m%20Sketching) · DOI: `10.1109/tpami.2026.3756965`
-
-807. `1C|MedIA` **Dual-domain regularized deep unrolled MR fingerprinting reconstruction using structural and spatial constraints** (2026-11-24)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104405) | [Google Scholar](https://scholar.google.com/scholar?q=Dual-domain%20regularized%20deep%20unrolled%20MR%20fingerprinting%20reconstruction%20using%20structural%20and%20spatial%20constraints) · DOI: `10.1016/j.media.2026.104405`
-
-808. `1C|CompLing` **Life and Symbols** (2026-11-21)
-   - 链接: [原文/DOI](https://doi.org/10.1162/coli.a.662) | [Google Scholar](https://scholar.google.com/scholar?q=Life%20and%20Symbols) · DOI: `10.1162/coli.a.662`
-
-809. `1C|MedIA` **DAF: Deterministic affinity-guided latent flow for flexible many-to-many multiphase liver MRI synthesis** (2026-11-20)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104402) | [Google Scholar](https://scholar.google.com/scholar?q=DAF%3A%20Deterministic%20affinity-guided%20latent%20flow%20for%20flexible%20many-to-many%20multiphase%20liver%20MRI%20synthesis) · DOI: `10.1016/j.media.2026.104402`
-
-810. `1C|TVCG` **OmniMorpher: Zero-Inversion and Zero-Tuning 3D Morphing via Rectified-Flow Interpolation** (2026-11-20)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3756111) | [Google Scholar](https://scholar.google.com/scholar?q=OmniMorpher%3A%20Zero-Inversion%20and%20Zero-Tuning%203D%20Morphing%20via%20Rectified-Flow%20Interpolation) · DOI: `10.1109/tvcg.2026.3756111`
-
-811. `1C|AIJ` **Serialisability in formal argumentation** (2026-11-19)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.artint.2026.104659) | [Google Scholar](https://scholar.google.com/scholar?q=Serialisability%20in%20formal%20argumentation) · DOI: `10.1016/j.artint.2026.104659`
-
-812. `1C|CVIU` **AdaConfNet: Reliability-aware decision-making for hierarchical classification of degraded images** (2026-11-18)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105024) | [Google Scholar](https://scholar.google.com/scholar?q=AdaConfNet%3A%20Reliability-aware%20decision-making%20for%20hierarchical%20classification%20of%20degraded%20images) · DOI: `10.1016/j.cviu.2026.105024`
-
-813. `1C|CVIU` **Self-Predictive Actor Critic for continuous control** (2026-11-18)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105023) | [Google Scholar](https://scholar.google.com/scholar?q=Self-Predictive%20Actor%20Critic%20for%20continuous%20control) · DOI: `10.1016/j.cviu.2026.105023`
-
-814. `1C|TOG` **Stress-Driven Anisotropic Voronoi Structures** (2026-11-16)
-   - 链接: [原文/DOI](https://doi.org/10.1145/3864020) | [Google Scholar](https://scholar.google.com/scholar?q=Stress-Driven%20Anisotropic%20Voronoi%20Structures) · DOI: `10.1145/3864020`
-
-815. `1C|CVIU` **STAR: Style Transfer with Adversarial Regularization for Single-Source Domain Generalization** (2026-11-13)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105004) | [Google Scholar](https://scholar.google.com/scholar?q=STAR%3A%20Style%20Transfer%20with%20Adversarial%20Regularization%20for%20Single-Source%20Domain%20Generalization) · DOI: `10.1016/j.cviu.2026.105004`
-
-816. `1C|TVCG` **MetaPoem: Generating 3D Scene Animation from Classical Chinese Poetry** (2026-11-11)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3752231) | [Google Scholar](https://scholar.google.com/scholar?q=MetaPoem%3A%20Generating%203D%20Scene%20Animation%20from%20Classical%20Chinese%20Poetry) · DOI: `10.1109/tvcg.2026.3752231`
-
-817. `1C|CVIU` **Geometric primitives for 3D occupancy prediction: A survey of continuous scene representations** (2026-11-11)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105011) | [Google Scholar](https://scholar.google.com/scholar?q=Geometric%20primitives%20for%203D%20occupancy%20prediction%3A%20A%20survey%20of%20continuous%20scene%20representations) · DOI: `10.1016/j.cviu.2026.105011`
-
-818. `1C|CVIU` **ShapVRP: Shapley-guided valuable region selection for prompt learning** (2026-11-11)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105009) | [Google Scholar](https://scholar.google.com/scholar?q=ShapVRP%3A%20Shapley-guided%20valuable%20region%20selection%20for%20prompt%20learning) · DOI: `10.1016/j.cviu.2026.105009`
-
-819. `1C|TMI` **Multi-phase liver CT virtual contrast enhancement and diagnosis based on phase-aware diffusion network** (2026-11-10)
-   - 链接: [原文/DOI](https://doi.org/10.1109/tmi.2026.3752023) | [Google Scholar](https://scholar.google.com/scholar?q=Multi-phase%20liver%20CT%20virtual%20contrast%20enhancement%20and%20diagnosis%20based%20on%20phase-aware%20diffusion%20network) · DOI: `10.1109/tmi.2026.3752023`
-
-820. `1C|MedIA` **Tuda: Tucker-parameterized unified dual-stream asymmetric architecture for label-free 3D subcellular structure prediction** (2026-11-07)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104384) | [Google Scholar](https://scholar.google.com/scholar?q=Tuda%3A%20Tucker-parameterized%20unified%20dual-stream%20asymmetric%20architecture%20for%20label-free%203D%20subcellular%20structure%20prediction) · DOI: `10.1016/j.media.2026.104384`
-
-821. `1C|CVIU` **Asymmetric feature fusion with local enhancement for visual tracking** (2026-11-04)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.104997) | [Google Scholar](https://scholar.google.com/scholar?q=Asymmetric%20feature%20fusion%20with%20local%20enhancement%20for%20visual%20tracking) · DOI: `10.1016/j.cviu.2026.104997`
-
-822. `1C|MedIA` **Depth-compensated regularization for volumetric inverse electrocardiography** (2026-11-03)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104377) | [Google Scholar](https://scholar.google.com/scholar?q=Depth-compensated%20regularization%20for%20volumetric%20inverse%20electrocardiography) · DOI: `10.1016/j.media.2026.104377`
-
-823. `1C|CVIU` **SODA: Stabilized Optimal Transport based Domain Alignment for Domain Generalization via a Dynamic Feature Reservoir** (2026-11-03)
-   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.5611717) | [Google Scholar](https://scholar.google.com/scholar?q=SODA%3A%20Stabilized%20Optimal%20Transport%20based%20Domain%20Alignment%20for%20Domain%20Generalization%20via%20a%20Dynamic%20Feature%20Reservoir) · DOI: `10.1016/j.cviu.2026.104999`
-
-824. `1C|CVIU` **Edge-focus network: Balanced density regression network for cell localization** (2026-11-03)
-   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.6138943) | [Google Scholar](https://scholar.google.com/scholar?q=Edge-focus%20network%3A%20Balanced%20density%20regression%20network%20for%20cell%20localization) · DOI: `10.1016/j.cviu.2026.104995`
-
-825. `1C|CVIU` **Suppress uncertainty in action quality assessment** (2026-11-03)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.104996) | [Google Scholar](https://scholar.google.com/scholar?q=Suppress%20uncertainty%20in%20action%20quality%20assessment) · DOI: `10.1016/j.cviu.2026.104996`
-
-826. `1C|MedIA` **Meta-PET: A graininess-modulated test-time adaptive network for low-count PET denoising** (2026-11-02)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104366) | [Google Scholar](https://scholar.google.com/scholar?q=Meta-PET%3A%20A%20graininess-modulated%20test-time%20adaptive%20network%20for%20low-count%20PET%20denoising) · DOI: `10.1016/j.media.2026.104366`
-
-827. `1C|AIJ` **Constraint-search collaborative genetic algorithm for Bayesian network structure learning** (2026-11-02)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.artint.2026.104655) | [Google Scholar](https://scholar.google.com/scholar?q=Constraint-search%20collaborative%20genetic%20algorithm%20for%20Bayesian%20network%20structure%20learning) · DOI: `10.1016/j.artint.2026.104655`
-
-828. `1C|MedIA` **MedReShaper: mesh-based AI for 3D anatomical shape completion in orbital fracture reconstruction with controlled technical validation** (2026-11-01)
-   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104385) | [Google Scholar](https://scholar.google.com/scholar?q=MedReShaper%3A%20mesh-based%20AI%20for%203D%20anatomical%20shape%20completion%20in%20orbital%20fracture%20reconstruction%20with%20controlled%20technical%20validation) · DOI: `10.1016/j.media.2026.104385`
-
-829. `1C|CVIU` **Learning emotion palettes by intervention: Global and spatially grounded color prototypes for emotion-driven image recoloring** (2026-11-01)
-   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.6778920) | [Google Scholar](https://scholar.google.com/scholar?q=Learning%20emotion%20palettes%20by%20intervention%3A%20Global%20and%20spatially%20grounded%20color%20prototypes%20for%20emotion-driven%20image%20recoloring) · DOI: `10.1016/j.cviu.2026.105028`
-
-830. `1C|PR` **FedDARE: dual-phase alignment and robust evaluation for model-heterogeneous personalized federated learning** (2026-12-25)
+700. `1C|PR` **FedDARE: dual-phase alignment and robust evaluation for model-heterogeneous personalized federated learning** (2026-12-25)
    - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.6029577) | [Google Scholar](https://scholar.google.com/scholar?q=FedDARE%3A%20dual-phase%20alignment%20and%20robust%20evaluation%20for%20model-heterogeneous%20personalized%20federated%20learning) · DOI: `10.1016/j.patcog.2026.115722`
 
-831. `1C|InfoFusion` **Knowledge-guided floodwater level reasoning for cloud-edge collaborative monitoring** (2026-12-25)
-   - 链接: [原文/DOI](https://arxiv.org/abs/2611.01970) | [Google Scholar](https://scholar.google.com/scholar?q=Knowledge-guided%20floodwater%20level%20reasoning%20for%20cloud-edge%20collaborative%20monitoring) · DOI: `10.1016/j.inffus.2026.105098`
+701. `1C|InfoFusion` **Knowledge-guided floodwater level reasoning for cloud-edge collaborative monitoring** (2026-12-25)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105098) | [Google Scholar](https://scholar.google.com/scholar?q=Knowledge-guided%20floodwater%20level%20reasoning%20for%20cloud-edge%20collaborative%20monitoring) · DOI: `10.1016/j.inffus.2026.105098`
 
-832. `1C|PR` **FAIR-TEMP: fair temporal knowledge graphs for clinical text summarization** (2026-12-24)
+702. `1C|TVCG` **When Data Offers No Right Answer: Designing Failure in Serious Data Visualization Games** (2026-12-24)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3767789) | [Google Scholar](https://scholar.google.com/scholar?q=When%20Data%20Offers%20No%20Right%20Answer%3A%20Designing%20Failure%20in%20Serious%20Data%20Visualization%20Games) · DOI: `10.1109/tvcg.2026.3767789`
+
+703. `1C|PR` **FAIR-TEMP: fair temporal knowledge graphs for clinical text summarization** (2026-12-24)
    - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115692) | [Google Scholar](https://scholar.google.com/scholar?q=FAIR-TEMP%3A%20fair%20temporal%20knowledge%20graphs%20for%20clinical%20text%20summarization) · DOI: `10.1016/j.patcog.2026.115692`
+
+704. `1C|TNNLS` **An Open Stackelberg Game Framework With Physics-Fusion Continual Learning and Its Application to Microgrid Clusters** (2026-12-23)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3759955) | [Google Scholar](https://scholar.google.com/scholar?q=An%20Open%20Stackelberg%20Game%20Framework%20With%20Physics-Fusion%20Continual%20Learning%20and%20Its%20Application%20to%20Microgrid%20Clusters) · DOI: `10.1109/tnnls.2026.3759955`
+
+705. `1C|MedIA` **An integrated framework for prosthetically driven implant planning via occlusion-aware crown reconstruction and spatial energy minimization** (2026-12-23)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104442) | [Google Scholar](https://scholar.google.com/scholar?q=An%20integrated%20framework%20for%20prosthetically%20driven%20implant%20planning%20via%20occlusion-aware%20crown%20reconstruction%20and%20spatial%20energy%20minimization) · DOI: `10.1016/j.media.2026.104442`
+
+706. `1C|PR` **NGCCL: A node-level graph contrastive consistency learning framework for multiple tasks** (2026-12-23)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115573) | [Google Scholar](https://scholar.google.com/scholar?q=NGCCL%3A%20A%20node-level%20graph%20contrastive%20consistency%20learning%20framework%20for%20multiple%20tasks) · DOI: `10.1016/j.patcog.2026.115573`
+
+707. `1C|PR` **Class prototype similarity-guided open-set operating performance assessment for industrial processes with few labeled samples** (2026-12-22)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115576) | [Google Scholar](https://scholar.google.com/scholar?q=Class%20prototype%20similarity-guided%20open-set%20operating%20performance%20assessment%20for%20industrial%20processes%20with%20few%20labeled%20samples) · DOI: `10.1016/j.patcog.2026.115576`
+
+708. `1C|PR` **Task-aware sparse LoRA for time series forecasting with limited data** (2026-12-22)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115585) | [Google Scholar](https://scholar.google.com/scholar?q=Task-aware%20sparse%20LoRA%20for%20time%20series%20forecasting%20with%20limited%20data) · DOI: `10.1016/j.patcog.2026.115585`
+
+709. `1C|TVCG` **Hot Wire 5D+: Evaluating Cognitive and Motor Trade-offs of Visual Feedback for 5D Augmented Reality Trajectories** (2026-12-21)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3766343) | [Google Scholar](https://scholar.google.com/scholar?q=Hot%20Wire%205D%2B%3A%20Evaluating%20Cognitive%20and%20Motor%20Trade-offs%20of%20Visual%20Feedback%20for%205D%20Augmented%20Reality%20Trajectories) · DOI: `10.1109/tvcg.2026.3766343`
+
+710. `1C|TVCG` **Increasing Bar Width Increases Ratio Judgment Error in Bar Charts** (2026-12-21)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3765764) | [Google Scholar](https://scholar.google.com/scholar?q=Increasing%20Bar%20Width%20Increases%20Ratio%20Judgment%20Error%20in%20Bar%20Charts) · DOI: `10.1109/tvcg.2026.3765764`
+
+711. `1C|NeuralNetw` **Linear accessibility of a fourth-order texture statistic across vision models: A controlled probe analysis** (2026-12-21)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110055) | [Google Scholar](https://scholar.google.com/scholar?q=Linear%20accessibility%20of%20a%20fourth-order%20texture%20statistic%20across%20vision%20models%3A%20A%20controlled%20probe%20analysis) · DOI: `10.1016/j.neunet.2026.110055`
+
+712. `1C|MedIA` **EndoKeyAnchor: Grid-anchored and occlusion-resilient target localization and tracking in endoscopy video** (2026-12-20)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104440) | [Google Scholar](https://scholar.google.com/scholar?q=EndoKeyAnchor%3A%20Grid-anchored%20and%20occlusion-resilient%20target%20localization%20and%20tracking%20in%20endoscopy%20video) · DOI: `10.1016/j.media.2026.104440`
+
+713. `1C|NeuralNetw` **Decoupled alignment framework for single-labelled domain generalisation: Achieving better generalisation performance in a scenario with substantial label missingness** (2026-12-20)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109986) | [Google Scholar](https://scholar.google.com/scholar?q=Decoupled%20alignment%20framework%20for%20single-labelled%20domain%20generalisation%3A%20Achieving%20better%20generalisation%20performance%20in%20a%20scenario%20with%20substantial%20label%20missingness) · DOI: `10.1016/j.neunet.2026.109986`
+
+714. `1C|PR` **ReactMVC: Reliability-aware evidential consensus learning for deep multi-view clustering** (2026-12-19)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115557) | [Google Scholar](https://scholar.google.com/scholar?q=ReactMVC%3A%20Reliability-aware%20evidential%20consensus%20learning%20for%20deep%20multi-view%20clustering) · DOI: `10.1016/j.patcog.2026.115557`
+
+715. `1C|InfoFusion` **Dual non-stationarity-aware test-time fusion adaptation for RGB-T tracking** (2026-12-19)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105086) | [Google Scholar](https://scholar.google.com/scholar?q=Dual%20non-stationarity-aware%20test-time%20fusion%20adaptation%20for%20RGB-T%20tracking) · DOI: `10.1016/j.inffus.2026.105086`
+
+716. `1C|PR` **Domain Distribution Bridge: Synthesizing continuous style manifolds for robust generalization** (2026-12-19)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115560) | [Google Scholar](https://scholar.google.com/scholar?q=Domain%20Distribution%20Bridge%3A%20Synthesizing%20continuous%20style%20manifolds%20for%20robust%20generalization) · DOI: `10.1016/j.patcog.2026.115560`
+
+717. `1C|PR` **Memory-constrained class-incremental learning for continually growing visual big data** (2026-12-19)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115461) | [Google Scholar](https://scholar.google.com/scholar?q=Memory-constrained%20class-incremental%20learning%20for%20continually%20growing%20visual%20big%20data) · DOI: `10.1016/j.patcog.2026.115461`
+
+718. `1C|PR` **SFCM: A Spatial–Frequency Collaborative Mamba network for low-light image enhancement** (2026-12-19)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115547) | [Google Scholar](https://scholar.google.com/scholar?q=SFCM%3A%20A%20Spatial%E2%80%93Frequency%20Collaborative%20Mamba%20network%20for%20low-light%20image%20enhancement) · DOI: `10.1016/j.patcog.2026.115547`
+
+719. `1C|PR` **TMBA: Task-Aware Multi-Branch Adapter for heterogeneous downstream EEG settings** (2026-12-19)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115561) | [Google Scholar](https://scholar.google.com/scholar?q=TMBA%3A%20Task-Aware%20Multi-Branch%20Adapter%20for%20heterogeneous%20downstream%20EEG%20settings) · DOI: `10.1016/j.patcog.2026.115561`
+
+720. `1C|PR` **Supervised granular ball graph coarsening with random vector functional link network** (2026-12-17)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115549) | [Google Scholar](https://scholar.google.com/scholar?q=Supervised%20granular%20ball%20graph%20coarsening%20with%20random%20vector%20functional%20link%20network) · DOI: `10.1016/j.patcog.2026.115549`
+
+721. `1C|PR` **GMFuse: Explicit semantic-guided topological reasoning for infrared and visible image fusion** (2026-12-17)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115548) | [Google Scholar](https://scholar.google.com/scholar?q=GMFuse%3A%20Explicit%20semantic-guided%20topological%20reasoning%20for%20infrared%20and%20visible%20image%20fusion) · DOI: `10.1016/j.patcog.2026.115548`
+
+722. `1C|PR` **A 3D vertex chain code as a lossless encoding for voxelized objects** (2026-12-17)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115546) | [Google Scholar](https://scholar.google.com/scholar?q=A%203D%20vertex%20chain%20code%20as%20a%20lossless%20encoding%20for%20voxelized%20objects) · DOI: `10.1016/j.patcog.2026.115546`
+
+723. `1C|InfoFusion` **AGBC-LT3WD: Adaptive granular-ball clustering via local topology and three-way decision** (2026-12-17)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105079) | [Google Scholar](https://scholar.google.com/scholar?q=AGBC-LT3WD%3A%20Adaptive%20granular-ball%20clustering%20via%20local%20topology%20and%20three-way%20decision) · DOI: `10.1016/j.inffus.2026.105079`
+
+724. `1C|InfoFusion` **ReCoMed: dual-view clinical relation learning with code-wise fusion for medication recommendation** (2026-12-17)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105066) | [Google Scholar](https://scholar.google.com/scholar?q=ReCoMed%3A%20dual-view%20clinical%20relation%20learning%20with%20code-wise%20fusion%20for%20medication%20recommendation) · DOI: `10.1016/j.inffus.2026.105066`
+
+725. `1C|NeuralNetw` **Attribute-free user cold-start federated recommendation via adaptive modulation** (2026-12-17)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110032) | [Google Scholar](https://scholar.google.com/scholar?q=Attribute-free%20user%20cold-start%20federated%20recommendation%20via%20adaptive%20modulation) · DOI: `10.1016/j.neunet.2026.110032`
+
+726. `1C|PR` **EASI-Net: Indexed conditional mixing for street scene parsing in entrepreneurship and employment research** (2026-12-16)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115433) | [Google Scholar](https://scholar.google.com/scholar?q=EASI-Net%3A%20Indexed%20conditional%20mixing%20for%20street%20scene%20parsing%20in%20entrepreneurship%20and%20employment%20research) · DOI: `10.1016/j.patcog.2026.115433`
+
+727. `1C|TNNLS` **SDD-Net: A Sparse Deep-Unfolding Decoupling-Denoising Network for Direction-of-Arrival Estimation** (2026-12-15)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3754104) | [Google Scholar](https://scholar.google.com/scholar?q=SDD-Net%3A%20A%20Sparse%20Deep-Unfolding%20Decoupling-Denoising%20Network%20for%20Direction-of-Arrival%20Estimation) · DOI: `10.1109/tnnls.2026.3754104`
+
+728. `1C|InfoFusion` **Reliable stereo depth estimation: A survey of confidence, uncertainty, calibration, and robustness** (2026-12-15)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105077) | [Google Scholar](https://scholar.google.com/scholar?q=Reliable%20stereo%20depth%20estimation%3A%20A%20survey%20of%20confidence%2C%20uncertainty%2C%20calibration%2C%20and%20robustness) · DOI: `10.1016/j.inffus.2026.105077`
+
+729. `1C|NeuralNetw` **From local class knowledge preservation to global alignment: Reliable knowledge in federated graph learning** (2026-12-15)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110037) | [Google Scholar](https://scholar.google.com/scholar?q=From%20local%20class%20knowledge%20preservation%20to%20global%20alignment%3A%20Reliable%20knowledge%20in%20federated%20graph%20learning) · DOI: `10.1016/j.neunet.2026.110037`
+
+730. `1C|NeuralNetw` **Spectral-spatial modulation and nonlinear relational projection for multi-scale morphological delineation enhancing in complex OCT macular pathologies** (2026-12-15)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110048) | [Google Scholar](https://scholar.google.com/scholar?q=Spectral-spatial%20modulation%20and%20nonlinear%20relational%20projection%20for%20multi-scale%20morphological%20delineation%20enhancing%20in%20complex%20OCT%20macular%20pathologies) · DOI: `10.1016/j.neunet.2026.110048`
+
+731. `1C|NeuralNetw` **Robust multi-scenario recommendation with hierarchical distributionally robust optimization** (2026-12-15)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110036) | [Google Scholar](https://scholar.google.com/scholar?q=Robust%20multi-scenario%20recommendation%20with%20hierarchical%20distributionally%20robust%20optimization) · DOI: `10.1016/j.neunet.2026.110036`
+
+732. `1C|TIP` **An Energy-Conserving Smoothing Filtering Approach for Images With Missing Values** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tip.2026.3761542) | [Google Scholar](https://scholar.google.com/scholar?q=An%20Energy-Conserving%20Smoothing%20Filtering%20Approach%20for%20Images%20With%20Missing%20Values) · DOI: `10.1109/tip.2026.3761542`
+
+733. `1C|PR` **Diff-ISS: Cross-view consistent indoor scene synthesis from sparse RGBD with fused latent** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115569) | [Google Scholar](https://scholar.google.com/scholar?q=Diff-ISS%3A%20Cross-view%20consistent%20indoor%20scene%20synthesis%20from%20sparse%20RGBD%20with%20fused%20latent) · DOI: `10.1016/j.patcog.2026.115569`
+
+734. `1C|PR` **Local optimal transport with topological guidance for unpaired single-cell multi-omics clustering** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115532) | [Google Scholar](https://scholar.google.com/scholar?q=Local%20optimal%20transport%20with%20topological%20guidance%20for%20unpaired%20single-cell%20multi-omics%20clustering) · DOI: `10.1016/j.patcog.2026.115532`
+
+735. `1C|PR` **ArMo: Target conditioned set-to-flow transport for arbitrary missing modality MRI synthesis** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115541) | [Google Scholar](https://scholar.google.com/scholar?q=ArMo%3A%20Target%20conditioned%20set-to-flow%20transport%20for%20arbitrary%20missing%20modality%20MRI%20synthesis) · DOI: `10.1016/j.patcog.2026.115541`
+
+736. `1C|PR` **FocusIR: Focusing on informative regions for efficient image restoration** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115530) | [Google Scholar](https://scholar.google.com/scholar?q=FocusIR%3A%20Focusing%20on%20informative%20regions%20for%20efficient%20image%20restoration) · DOI: `10.1016/j.patcog.2026.115530`
+
+737. `1C|NeuralNetw` **Uncertainty-aware multi-view classification** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110041) | [Google Scholar](https://scholar.google.com/scholar?q=Uncertainty-aware%20multi-view%20classification) · DOI: `10.1016/j.neunet.2026.110041`
+
+738. `1C|MLJ` **VOUCH: Anytime-Valid Certificates for Machine Unlearning via Paired-Canary Hypothesis-Betting** (2026-12-14)
+   - 链接: [原文/DOI](https://doi.org/10.1007/s10994-026-07196-7) | [Google Scholar](https://scholar.google.com/scholar?q=VOUCH%3A%20Anytime-Valid%20Certificates%20for%20Machine%20Unlearning%20via%20Paired-Canary%20Hypothesis-Betting) · DOI: `10.1007/s10994-026-07196-7`
+
+739. `1C|PR` **Resolving the Upsampling Paradox: Spatial-gated efficient unsupervised stereo matching for high-resolution imagery via bilateral geometric consistency** (2026-12-13)
+   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.6908637) | [Google Scholar](https://scholar.google.com/scholar?q=Resolving%20the%20Upsampling%20Paradox%3A%20Spatial-gated%20efficient%20unsupervised%20stereo%20matching%20for%20high-resolution%20imagery%20via%20bilateral%20geometric%20consistency) · DOI: `10.1016/j.patcog.2026.115536`
+
+740. `1C|PR` **Clustering by local fastest Densification Direction alignment for complex data with heterogeneous density** (2026-12-13)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115537) | [Google Scholar](https://scholar.google.com/scholar?q=Clustering%20by%20local%20fastest%20Densification%20Direction%20alignment%20for%20complex%20data%20with%20heterogeneous%20density) · DOI: `10.1016/j.patcog.2026.115537`
+
+741. `1C|NeuralNetw` **Deciphering the Ink Rhythm of artistically intricate glyphs** (2026-12-13)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110044) | [Google Scholar](https://scholar.google.com/scholar?q=Deciphering%20the%20Ink%20Rhythm%20of%20artistically%20intricate%20glyphs) · DOI: `10.1016/j.neunet.2026.110044`
+
+742. `1C|PR` **Companion encoder for unsupervised cross-modal medical image registration** (2026-12-12)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115555) | [Google Scholar](https://scholar.google.com/scholar?q=Companion%20encoder%20for%20unsupervised%20cross-modal%20medical%20image%20registration) · DOI: `10.1016/j.patcog.2026.115555`
+
+743. `1C|PR` **Pruning by merging: A residual-energy-guided paradigm** (2026-12-12)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115533) | [Google Scholar](https://scholar.google.com/scholar?q=Pruning%20by%20merging%3A%20A%20residual-energy-guided%20paradigm) · DOI: `10.1016/j.patcog.2026.115533`
+
+744. `1C|PR` **SMG-Fusion: A Superpixel-Guided Mixture of Experts Graph Network for infrared and visible image fusion** (2026-12-12)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115445) | [Google Scholar](https://scholar.google.com/scholar?q=SMG-Fusion%3A%20A%20Superpixel-Guided%20Mixture%20of%20Experts%20Graph%20Network%20for%20infrared%20and%20visible%20image%20fusion) · DOI: `10.1016/j.patcog.2026.115445`
+
+745. `1C|PR` **Learning adaptive impact-absorption patterns from avian water landings** (2026-12-12)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115518) | [Google Scholar](https://scholar.google.com/scholar?q=Learning%20adaptive%20impact-absorption%20patterns%20from%20avian%20water%20landings) · DOI: `10.1016/j.patcog.2026.115518`
+
+746. `1C|PR` **SF-Font: A novel skeleton–fusion framework for font generation via component-matching training** (2026-12-12)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115516) | [Google Scholar](https://scholar.google.com/scholar?q=SF-Font%3A%20A%20novel%20skeleton%E2%80%93fusion%20framework%20for%20font%20generation%20via%20component-matching%20training) · DOI: `10.1016/j.patcog.2026.115516`
+
+747. `1C|PR` **Dual-Dynamic Multi-Source Domain Adaptation with Triple-Criteria Reliable Sample Selection** (2026-12-12)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115492) | [Google Scholar](https://scholar.google.com/scholar?q=Dual-Dynamic%20Multi-Source%20Domain%20Adaptation%20with%20Triple-Criteria%20Reliable%20Sample%20Selection) · DOI: `10.1016/j.patcog.2026.115492`
+
+748. `1C|NeuralNetw` **Centrality-Informed diffusion prediction model in social networks** (2026-12-12)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110035) | [Google Scholar](https://scholar.google.com/scholar?q=Centrality-Informed%20diffusion%20prediction%20model%20in%20social%20networks) · DOI: `10.1016/j.neunet.2026.110035`
+
+749. `1C|AIJ` **Proportionally representative clustering** (2026-12-11)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.artint.2026.104676) | [Google Scholar](https://scholar.google.com/scholar?q=Proportionally%20representative%20clustering) · DOI: `10.1016/j.artint.2026.104676`
+
+750. `1C|PR` **FSGM-Sum: Factorized Spatio-Temporal Gating Mixer for efficient video summarization** (2026-12-11)
+   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.7197211) | [Google Scholar](https://scholar.google.com/scholar?q=FSGM-Sum%3A%20Factorized%20Spatio-Temporal%20Gating%20Mixer%20for%20efficient%20video%20summarization) · DOI: `10.1016/j.patcog.2026.115469`
+
+751. `1C|PR` **Uncertainty-inspired signal enhancement: A trusted method** (2026-12-11)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115470) | [Google Scholar](https://scholar.google.com/scholar?q=Uncertainty-inspired%20signal%20enhancement%3A%20A%20trusted%20method) · DOI: `10.1016/j.patcog.2026.115470`
+
+752. `1C|NeuralNetw` **Semantic-prompted multi-relational graph network for cross-modal stroke prognosis** (2026-12-11)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110034) | [Google Scholar](https://scholar.google.com/scholar?q=Semantic-prompted%20multi-relational%20graph%20network%20for%20cross-modal%20stroke%20prognosis) · DOI: `10.1016/j.neunet.2026.110034`
+
+753. `1C|CVIU` **BCDE-MFIF: A progressive multi-focus image fusion network with bidirectional calibration and difference enhancement** (2026-12-11)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105065) | [Google Scholar](https://scholar.google.com/scholar?q=BCDE-MFIF%3A%20A%20progressive%20multi-focus%20image%20fusion%20network%20with%20bidirectional%20calibration%20and%20difference%20enhancement) · DOI: `10.1016/j.cviu.2026.105065`
+
+754. `1C|TVCG` **Cone Construction for Global Seamless Conformal Parameterizations** (2026-12-10)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3761933) | [Google Scholar](https://scholar.google.com/scholar?q=Cone%20Construction%20for%20Global%20Seamless%20Conformal%20Parameterizations) · DOI: `10.1109/tvcg.2026.3761933`
+
+755. `1C|InfoFusion` **A survey Of multi-view learning: An evidential perspective** (2026-12-10)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105070) | [Google Scholar](https://scholar.google.com/scholar?q=A%20survey%20Of%20multi-view%20learning%3A%20An%20evidential%20perspective) · DOI: `10.1016/j.inffus.2026.105070`
+
+756. `1C|InfoFusion` **GBAGTLR: Scalable multi-view clustering via granular-ball anchor graph learning and tensor log-determinant regularization** (2026-12-10)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105071) | [Google Scholar](https://scholar.google.com/scholar?q=GBAGTLR%3A%20Scalable%20multi-view%20clustering%20via%20granular-ball%20anchor%20graph%20learning%20and%20tensor%20log-determinant%20regularization) · DOI: `10.1016/j.inffus.2026.105071`
+
+757. `1C|TVCG` **Effects of User Embodiment and Perceptuo-Motor Calibration on Avoidance Behaviors with Virtual Humans in Frontal Encounters in VR** (2026-12-09)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3761775) | [Google Scholar](https://scholar.google.com/scholar?q=Effects%20of%20User%20Embodiment%20and%20Perceptuo-Motor%20Calibration%20on%20Avoidance%20Behaviors%20with%20Virtual%20Humans%20in%20Frontal%20Encounters%20in%20VR) · DOI: `10.1109/tvcg.2026.3761775`
+
+758. `1C|PR` **TriQ-IMVC: Quality-aware optimization framework for robust fully incomplete multi-view clustering** (2026-12-09)
+   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.7101544) | [Google Scholar](https://scholar.google.com/scholar?q=TriQ-IMVC%3A%20Quality-aware%20optimization%20framework%20for%20robust%20fully%20incomplete%20multi-view%20clustering) · DOI: `10.1016/j.patcog.2026.115493`
+
+759. `1C|InfoFusion` **GAINet: dual difference-perception geometry and appearance interactive network for light field occlusion removal** (2026-12-09)
+   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.7138676) | [Google Scholar](https://scholar.google.com/scholar?q=GAINet%3A%20dual%20difference-perception%20geometry%20and%20appearance%20interactive%20network%20for%20light%20field%20occlusion%20removal) · DOI: `10.1016/j.inffus.2026.105067`
+
+760. `1C|InfoFusion` **Observation-aware multiscale diffusion structure learning for incomplete multi-view clustering** (2026-12-09)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.inffus.2026.105059) | [Google Scholar](https://scholar.google.com/scholar?q=Observation-aware%20multiscale%20diffusion%20structure%20learning%20for%20incomplete%20multi-view%20clustering) · DOI: `10.1016/j.inffus.2026.105059`
+
+761. `1C|PR` **PoLARIS: Polar-coordinate Language Alignment for Reasoning In Multi-View 3D Scenes** (2026-12-09)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.patcog.2026.115501) | [Google Scholar](https://scholar.google.com/scholar?q=PoLARIS%3A%20Polar-coordinate%20Language%20Alignment%20for%20Reasoning%20In%20Multi-View%203D%20Scenes) · DOI: `10.1016/j.patcog.2026.115501`
+
+762. `1C|NeuralNetw` **IRF-Net: Implicit restoration-embedded low-light infrared and visible image fusion network** (2026-12-09)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110000) | [Google Scholar](https://scholar.google.com/scholar?q=IRF-Net%3A%20Implicit%20restoration-embedded%20low-light%20infrared%20and%20visible%20image%20fusion%20network) · DOI: `10.1016/j.neunet.2026.110000`
+
+763. `1C|NeuralNetw` **Heterogeneous graph diffusion with meta-path-aware fusion for recommendation** (2026-12-09)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109985) | [Google Scholar](https://scholar.google.com/scholar?q=Heterogeneous%20graph%20diffusion%20with%20meta-path-aware%20fusion%20for%20recommendation) · DOI: `10.1016/j.neunet.2026.109985`
+
+764. `1C|MedIA` **From learning to grounding: Waterjet Scale Probe framework for metric reconstruction in monocular endoscopy** (2026-12-08)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104418) | [Google Scholar](https://scholar.google.com/scholar?q=From%20learning%20to%20grounding%3A%20Waterjet%20Scale%20Probe%20framework%20for%20metric%20reconstruction%20in%20monocular%20endoscopy) · DOI: `10.1016/j.media.2026.104418`
+
+765. `1C|AIJ` **Emergence of social norms in generative agent societies: Principles and architecture** (2026-12-08)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.artint.2026.104665) | [Google Scholar](https://scholar.google.com/scholar?q=Emergence%20of%20social%20norms%20in%20generative%20agent%20societies%3A%20Principles%20and%20architecture) · DOI: `10.1016/j.artint.2026.104665`
+
+766. `1C|NeuralNetw` **Kernel networks with Nyström sampling in a weakly dependent process** (2026-12-08)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110004) | [Google Scholar](https://scholar.google.com/scholar?q=Kernel%20networks%20with%20Nystr%C3%B6m%20sampling%20in%20a%20weakly%20dependent%20process) · DOI: `10.1016/j.neunet.2026.110004`
+
+767. `1C|CVIU` **Modality representation disentanglement and domain-guided learning for unsupervised domain adaptation** (2026-12-08)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105055) | [Google Scholar](https://scholar.google.com/scholar?q=Modality%20representation%20disentanglement%20and%20domain-guided%20learning%20for%20unsupervised%20domain%20adaptation) · DOI: `10.1016/j.cviu.2026.105055`
+
+768. `1C|CVIU` **Shallow style-aware distributed matching network for artistic style transfer** (2026-12-08)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105041) | [Google Scholar](https://scholar.google.com/scholar?q=Shallow%20style-aware%20distributed%20matching%20network%20for%20artistic%20style%20transfer) · DOI: `10.1016/j.cviu.2026.105041`
+
+769. `1C|CVIU` **CPMF: Consistent Prompt-guided Multi-scale Fusion Network in Aerial–Ground Person Re-Identification** (2026-12-07)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105045) | [Google Scholar](https://scholar.google.com/scholar?q=CPMF%3A%20Consistent%20Prompt-guided%20Multi-scale%20Fusion%20Network%20in%20Aerial%E2%80%93Ground%20Person%20Re-Identification) · DOI: `10.1016/j.cviu.2026.105045`
+
+770. `1C|MedIA` **Clinically admissible counterfactual decoding for hallucination-robust medical vision–language models** (2026-12-05)
+   - 链接: [原文/DOI](https://doi.org/10.48620/103285) | [Google Scholar](https://scholar.google.com/scholar?q=Clinically%20admissible%20counterfactual%20decoding%20for%20hallucination-robust%20medical%20vision%E2%80%93language%20models) · DOI: `10.1016/j.media.2026.104411`
+
+771. `1C|TVCG` **The Impact of Olfactory Stimuli in Virtual Reality on User Experience: A Systematic Review** (2026-12-04)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3760686) | [Google Scholar](https://scholar.google.com/scholar?q=The%20Impact%20of%20Olfactory%20Stimuli%20in%20Virtual%20Reality%20on%20User%20Experience%3A%20A%20Systematic%20Review) · DOI: `10.1109/tvcg.2026.3760686`
+
+772. `1C|NeuralNetw` **FaceGuardian: A black-box defense for diffusion-based face-swapping via surrogate-driven adversarial perturbations** (2026-12-04)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110008) | [Google Scholar](https://scholar.google.com/scholar?q=FaceGuardian%3A%20A%20black-box%20defense%20for%20diffusion-based%20face-swapping%20via%20surrogate-driven%20adversarial%20perturbations) · DOI: `10.1016/j.neunet.2026.110008`
+
+773. `1C|NeuralNetw` **Fractal-guided recursive network with differentiable structural priors for cloud removal** (2026-12-04)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109987) | [Google Scholar](https://scholar.google.com/scholar?q=Fractal-guided%20recursive%20network%20with%20differentiable%20structural%20priors%20for%20cloud%20removal) · DOI: `10.1016/j.neunet.2026.109987`
+
+774. `1C|NeuralNetw` **Dynamic adaptive boundary-aware negative sampling for collaborative filtering** (2026-12-04)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109984) | [Google Scholar](https://scholar.google.com/scholar?q=Dynamic%20adaptive%20boundary-aware%20negative%20sampling%20for%20collaborative%20filtering) · DOI: `10.1016/j.neunet.2026.109984`
+
+775. `1C|NeuralNetw` **TACMixer: A trend-aware cyclical and multi-scale disentangled interaction framework for non-stationary time series forecasting** (2026-12-04)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109999) | [Google Scholar](https://scholar.google.com/scholar?q=TACMixer%3A%20A%20trend-aware%20cyclical%20and%20multi-scale%20disentangled%20interaction%20framework%20for%20non-stationary%20time%20series%20forecasting) · DOI: `10.1016/j.neunet.2026.109999`
+
+776. `1C|NeuralNetw` **PRISM: Pairwise relational and inter-capacity spherical alignment for Matryoshka sentence embeddings** (2026-12-04)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110002) | [Google Scholar](https://scholar.google.com/scholar?q=PRISM%3A%20Pairwise%20relational%20and%20inter-capacity%20spherical%20alignment%20for%20Matryoshka%20sentence%20embeddings) · DOI: `10.1016/j.neunet.2026.110002`
+
+777. `1C|CompLing` **Revisiting the Sound–Meaning Systematicity: A Fine-grained Computational Analysis** (2026-12-03)
+   - 链接: [原文/DOI](https://doi.org/10.1162/coli.a.664) | [Google Scholar](https://scholar.google.com/scholar?q=Revisiting%20the%20Sound%E2%80%93Meaning%20Systematicity%3A%20A%20Fine-grained%20Computational%20Analysis) · DOI: `10.1162/coli.a.664`
+
+778. `1C|NeuralNetw` **TriFus-CDA: integrating biological attributes and multi-scale network structures for CircRNA-disease association prediction** (2026-12-03)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110012) | [Google Scholar](https://scholar.google.com/scholar?q=TriFus-CDA%3A%20integrating%20biological%20attributes%20and%20multi-scale%20network%20structures%20for%20CircRNA-disease%20association%20prediction) · DOI: `10.1016/j.neunet.2026.110012`
+
+779. `1C|CVIU` **SCF: Separated Cascade Fusion for SAR-optical remote sensing images cloud removal** (2026-12-03)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105042) | [Google Scholar](https://scholar.google.com/scholar?q=SCF%3A%20Separated%20Cascade%20Fusion%20for%20SAR-optical%20remote%20sensing%20images%20cloud%20removal) · DOI: `10.1016/j.cviu.2026.105042`
+
+780. `1C|CVIU` **LGIE: Local Chrominance-Guided Global Illuminance Enhancement for Low-Light Images** (2026-12-03)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105039) | [Google Scholar](https://scholar.google.com/scholar?q=LGIE%3A%20Local%20Chrominance-Guided%20Global%20Illuminance%20Enhancement%20for%20Low-Light%20Images) · DOI: `10.1016/j.cviu.2026.105039`
+
+781. `1C|TVCG` **From Interaction to Systems Thinking: A Visual Analytics Approach for Exploring Pupils’ Behavior in a Digital Learning Environment** (2026-12-02)
+   - 链接: [原文/DOI](http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-230056) | [Google Scholar](https://scholar.google.com/scholar?q=From%20Interaction%20to%20Systems%20Thinking%3A%20A%20Visual%20Analytics%20Approach%20for%20Exploring%20Pupils%E2%80%99%20Behavior%20in%20a%20Digital%20Learning%20Environment) · DOI: `10.1109/tvcg.2026.3759496`
+
+782. `1C|TMLR` **Impact of Fairness Regulations on Institutions' Policies and Population Qualifications** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=oXZOIFH5te) | [Google Scholar](https://scholar.google.com/scholar?q=Impact%20of%20Fairness%20Regulations%20on%20Institutions%27%20Policies%20and%20Population%20Qualifications) · DOI: `10.48550/arxiv.2404.04534`
+
+783. `1C|TMLR` **On the disintegration of the stochastic majority vote: From PAC-Bayesian bounds to a self-bounding algorithm** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=mxQSkV3yzk) | [Google Scholar](https://scholar.google.com/scholar?q=On%20the%20disintegration%20of%20the%20stochastic%20majority%20vote%3A%20From%20PAC-Bayesian%20bounds%20to%20a%20self-bounding%20algorithm) · DOI: `10.48550/arxiv.2609.16803`
+
+784. `1C|TMLR` **A Compact Recurrent Backbone with Shared-Cell Unrolling and Runtime Depth Control** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=VdkpM1YKFf) | [Google Scholar](https://scholar.google.com/scholar?q=A%20Compact%20Recurrent%20Backbone%20with%20Shared-Cell%20Unrolling%20and%20Runtime%20Depth%20Control)
+
+785. `1C|TMLR` **Faster Distributed Optimization through Phase Transitions and Local Stepsizes** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=AfQpzD7VQn) | [Google Scholar](https://scholar.google.com/scholar?q=Faster%20Distributed%20Optimization%20through%20Phase%20Transitions%20and%20Local%20Stepsizes)
+
+786. `1C|TMLR` **A Dual-Branch Disentanglement Diffusion for ID-Attribute Conditional Face Generation** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=LyZL8UuATf) | [Google Scholar](https://scholar.google.com/scholar?q=A%20Dual-Branch%20Disentanglement%20Diffusion%20for%20ID-Attribute%20Conditional%20Face%20Generation)
+
+787. `1C|TMLR` **Forgetting in Small, Capacity-Stressed Selective SSMs is Recall-Capability Loss** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=P94Yy9BdGj) | [Google Scholar](https://scholar.google.com/scholar?q=Forgetting%20in%20Small%2C%20Capacity-Stressed%20Selective%20SSMs%20is%20Recall-Capability%20Loss)
+
+788. `1C|TMLR` **Preprocessing Robustness in Heterogeneous Tabular Learning: Sensitivity and Volatility Indices Across Model Families** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=1JhhSxdBS1) | [Google Scholar](https://scholar.google.com/scholar?q=Preprocessing%20Robustness%20in%20Heterogeneous%20Tabular%20Learning%3A%20Sensitivity%20and%20Volatility%20Indices%20Across%20Model%20Families)
+
+789. `1C|TMLR` **Predicting Downstream Performance Change from Distributional Divergence with Differentially Private Synthetic Data** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=PJnmsa0RlM) | [Google Scholar](https://scholar.google.com/scholar?q=Predicting%20Downstream%20Performance%20Change%20from%20Distributional%20Divergence%20with%20Differentially%20Private%20Synthetic%20Data)
+
+790. `1C|TMLR` **A Matter of Perspective: Efficient Rotation Canonicalization** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=5Qe2RCzJX7) | [Google Scholar](https://scholar.google.com/scholar?q=A%20Matter%20of%20Perspective%3A%20Efficient%20Rotation%20Canonicalization)
+
+791. `1C|TMLR` **Plasticity by Precision: Exemplar-free Analytic Adaptation for Class-Incremental Learning** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=qZ8ppalHKT) | [Google Scholar](https://scholar.google.com/scholar?q=Plasticity%20by%20Precision%3A%20Exemplar-free%20Analytic%20Adaptation%20for%20Class-Incremental%20Learning)
+
+792. `1C|TMLR` **Dynamic Slot Topology: In-Loop Structural Editing for Variable-Cardinality Object-Centric Learning** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=hJr9cnGL1d) | [Google Scholar](https://scholar.google.com/scholar?q=Dynamic%20Slot%20Topology%3A%20In-Loop%20Structural%20Editing%20for%20Variable-Cardinality%20Object-Centric%20Learning)
+
+793. `1C|TMLR` **Global Concentration, Local Variation: The Geometry of Biomedical Encoders** (2026-12-01)
+   - 链接: [原文/DOI](https://openreview.net/forum?id=UINWyW6QxO) | [Google Scholar](https://scholar.google.com/scholar?q=Global%20Concentration%2C%20Local%20Variation%3A%20The%20Geometry%20of%20Biomedical%20Encoders)
+
+794. `1C|TNNLS` **Spatiotemporal Dynamics Modeling of Brain Activity for Stroke Lesion Localization via Deterministic Learning** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3758276) | [Google Scholar](https://scholar.google.com/scholar?q=Spatiotemporal%20Dynamics%20Modeling%20of%20Brain%20Activity%20for%20Stroke%20Lesion%20Localization%20via%20Deterministic%20Learning) · DOI: `10.1109/tnnls.2026.3758276`
+
+795. `1C|MedIA` **Improving the anatomical accuracy of tractography by leveraging the unique strengths of different algorithms** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104413) | [Google Scholar](https://scholar.google.com/scholar?q=Improving%20the%20anatomical%20accuracy%20of%20tractography%20by%20leveraging%20the%20unique%20strengths%20of%20different%20algorithms) · DOI: `10.1016/j.media.2026.104413`
+
+796. `1C|MedIA` **Revisiting the noise independence assumption: A frequency-consistent self-supervised framework for LDCT denoising** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104443) | [Google Scholar](https://scholar.google.com/scholar?q=Revisiting%20the%20noise%20independence%20assumption%3A%20A%20frequency-consistent%20self-supervised%20framework%20for%20LDCT%20denoising) · DOI: `10.1016/j.media.2026.104443`
+
+797. `1C|TVCG` **Connectivity-Faithful Graph Sparsification for Connectivity-Faithful Graph Drawing** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3758890) | [Google Scholar](https://scholar.google.com/scholar?q=Connectivity-Faithful%20Graph%20Sparsification%20for%20Connectivity-Faithful%20Graph%20Drawing) · DOI: `10.1109/tvcg.2026.3758890`
+
+798. `1C|TVCG` **NaviCap: Uniform and Comprehensive View Sampling with Augmented Reality Navigation** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3759264) | [Google Scholar](https://scholar.google.com/scholar?q=NaviCap%3A%20Uniform%20and%20Comprehensive%20View%20Sampling%20with%20Augmented%20Reality%20Navigation) · DOI: `10.1109/tvcg.2026.3759264`
+
+799. `1C|NeuralNetw` **Diffusion-Based Image Restoration with Low-Rank and Sparse Constraints in Data Consistency** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110062) | [Google Scholar](https://scholar.google.com/scholar?q=Diffusion-Based%20Image%20Restoration%20with%20Low-Rank%20and%20Sparse%20Constraints%20in%20Data%20Consistency) · DOI: `10.1016/j.neunet.2026.110062`
+
+800. `1C|NeuralNetw` **D2CF: Depth-Guided Degradation-Aware Cross-Fusion Framework for Underwater Image Enhancement** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110056) | [Google Scholar](https://scholar.google.com/scholar?q=D2CF%3A%20Depth-Guided%20Degradation-Aware%20Cross-Fusion%20Framework%20for%20Underwater%20Image%20Enhancement) · DOI: `10.1016/j.neunet.2026.110056`
+
+801. `1C|NeuralNetw` **Accelerated hybrid-order primal-dual neurodynamic approach for distributed k-winners-take-all network** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.110071) | [Google Scholar](https://scholar.google.com/scholar?q=Accelerated%20hybrid-order%20primal-dual%20neurodynamic%20approach%20for%20distributed%20k-winners-take-all%20network) · DOI: `10.1016/j.neunet.2026.110071`
+
+802. `1C|CVIU` **Bisect-mix assisted visual-language network for visible-infrared person re-identification** (2026-12-01)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105069) | [Google Scholar](https://scholar.google.com/scholar?q=Bisect-mix%20assisted%20visual-language%20network%20for%20visible-infrared%20person%20re-identification) · DOI: `10.1016/j.cviu.2026.105069`
+
+803. `1C|MedIA` **ProALIGN-Net: Enhancing prostate tumor delineation via anatomically constrained joint alignment and cross-modal adaptive frequency fusion** (2026-11-30)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104414) | [Google Scholar](https://scholar.google.com/scholar?q=ProALIGN-Net%3A%20Enhancing%20prostate%20tumor%20delineation%20via%20anatomically%20constrained%20joint%20alignment%20and%20cross-modal%20adaptive%20frequency%20fusion) · DOI: `10.1016/j.media.2026.104414`
+
+804. `1C|NeuralNetw` **ADT-Track: Multi-object tracking with adaptive dual-template** (2026-11-28)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.neunet.2026.109964) | [Google Scholar](https://scholar.google.com/scholar?q=ADT-Track%3A%20Multi-object%20tracking%20with%20adaptive%20dual-template) · DOI: `10.1016/j.neunet.2026.109964`
+
+805. `1C|TNNLS` **Multiobjective Source Location by a Two-Stage Execution Scheme With Learning Behavior-Promoted Quantum Imitation Algorithm** (2026-11-27)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tnnls.2026.3739124) | [Google Scholar](https://scholar.google.com/scholar?q=Multiobjective%20Source%20Location%20by%20a%20Two-Stage%20Execution%20Scheme%20With%20Learning%20Behavior-Promoted%20Quantum%20Imitation%20Algorithm) · DOI: `10.1109/tnnls.2026.3739124`
+
+806. `1C|CVIU` **DORUK: Deep optimization and refinement using learnable kernels and temporal census loss for video demoireing** (2026-11-27)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105038) | [Google Scholar](https://scholar.google.com/scholar?q=DORUK%3A%20Deep%20optimization%20and%20refinement%20using%20learnable%20kernels%20and%20temporal%20census%20loss%20for%20video%20demoireing) · DOI: `10.1016/j.cviu.2026.105038`
+
+807. `1C|CVIU` **CoFeTalk: Frequency-aware facial modeling for coordinated holistic co-speech motion generation** (2026-11-26)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105030) | [Google Scholar](https://scholar.google.com/scholar?q=CoFeTalk%3A%20Frequency-aware%20facial%20modeling%20for%20coordinated%20holistic%20co-speech%20motion%20generation) · DOI: `10.1016/j.cviu.2026.105030`
+
+808. `1C|TPAMI` **Did I Know You? Person De-reidentification from Data-constrained Perspective** (2026-11-25)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tpami.2026.3756945) | [Google Scholar](https://scholar.google.com/scholar?q=Did%20I%20Know%20You%3F%20Person%20De-reidentification%20from%20Data-constrained%20Perspective) · DOI: `10.1109/tpami.2026.3756945`
+
+809. `1C|TPAMI` **Heavy-Tailed Distributed Kernel Regression via Adaptive Huberization and Nyström Sketching** (2026-11-24)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tpami.2026.3756965) | [Google Scholar](https://scholar.google.com/scholar?q=Heavy-Tailed%20Distributed%20Kernel%20Regression%20via%20Adaptive%20Huberization%20and%20Nystr%C3%B6m%20Sketching) · DOI: `10.1109/tpami.2026.3756965`
+
+810. `1C|MedIA` **Dual-domain regularized deep unrolled MR fingerprinting reconstruction using structural and spatial constraints** (2026-11-24)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104405) | [Google Scholar](https://scholar.google.com/scholar?q=Dual-domain%20regularized%20deep%20unrolled%20MR%20fingerprinting%20reconstruction%20using%20structural%20and%20spatial%20constraints) · DOI: `10.1016/j.media.2026.104405`
+
+811. `1C|CompLing` **Life and Symbols** (2026-11-21)
+   - 链接: [原文/DOI](https://doi.org/10.1162/coli.a.662) | [Google Scholar](https://scholar.google.com/scholar?q=Life%20and%20Symbols) · DOI: `10.1162/coli.a.662`
+
+812. `1C|MedIA` **DAF: Deterministic affinity-guided latent flow for flexible many-to-many multiphase liver MRI synthesis** (2026-11-20)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104402) | [Google Scholar](https://scholar.google.com/scholar?q=DAF%3A%20Deterministic%20affinity-guided%20latent%20flow%20for%20flexible%20many-to-many%20multiphase%20liver%20MRI%20synthesis) · DOI: `10.1016/j.media.2026.104402`
+
+813. `1C|TVCG` **OmniMorpher: Zero-Inversion and Zero-Tuning 3D Morphing via Rectified-Flow Interpolation** (2026-11-20)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3756111) | [Google Scholar](https://scholar.google.com/scholar?q=OmniMorpher%3A%20Zero-Inversion%20and%20Zero-Tuning%203D%20Morphing%20via%20Rectified-Flow%20Interpolation) · DOI: `10.1109/tvcg.2026.3756111`
+
+814. `1C|AIJ` **Serialisability in formal argumentation** (2026-11-19)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.artint.2026.104659) | [Google Scholar](https://scholar.google.com/scholar?q=Serialisability%20in%20formal%20argumentation) · DOI: `10.1016/j.artint.2026.104659`
+
+815. `1C|CVIU` **AdaConfNet: Reliability-aware decision-making for hierarchical classification of degraded images** (2026-11-18)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105024) | [Google Scholar](https://scholar.google.com/scholar?q=AdaConfNet%3A%20Reliability-aware%20decision-making%20for%20hierarchical%20classification%20of%20degraded%20images) · DOI: `10.1016/j.cviu.2026.105024`
+
+816. `1C|CVIU` **Self-Predictive Actor Critic for continuous control** (2026-11-18)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105023) | [Google Scholar](https://scholar.google.com/scholar?q=Self-Predictive%20Actor%20Critic%20for%20continuous%20control) · DOI: `10.1016/j.cviu.2026.105023`
+
+817. `1C|TOG` **Stress-Driven Anisotropic Voronoi Structures** (2026-11-16)
+   - 链接: [原文/DOI](https://doi.org/10.1145/3864020) | [Google Scholar](https://scholar.google.com/scholar?q=Stress-Driven%20Anisotropic%20Voronoi%20Structures) · DOI: `10.1145/3864020`
+
+818. `1C|CVIU` **STAR: Style Transfer with Adversarial Regularization for Single-Source Domain Generalization** (2026-11-13)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105004) | [Google Scholar](https://scholar.google.com/scholar?q=STAR%3A%20Style%20Transfer%20with%20Adversarial%20Regularization%20for%20Single-Source%20Domain%20Generalization) · DOI: `10.1016/j.cviu.2026.105004`
+
+819. `1C|TVCG` **MetaPoem: Generating 3D Scene Animation from Classical Chinese Poetry** (2026-11-11)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tvcg.2026.3752231) | [Google Scholar](https://scholar.google.com/scholar?q=MetaPoem%3A%20Generating%203D%20Scene%20Animation%20from%20Classical%20Chinese%20Poetry) · DOI: `10.1109/tvcg.2026.3752231`
+
+820. `1C|CVIU` **Geometric primitives for 3D occupancy prediction: A survey of continuous scene representations** (2026-11-11)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105011) | [Google Scholar](https://scholar.google.com/scholar?q=Geometric%20primitives%20for%203D%20occupancy%20prediction%3A%20A%20survey%20of%20continuous%20scene%20representations) · DOI: `10.1016/j.cviu.2026.105011`
+
+821. `1C|CVIU` **ShapVRP: Shapley-guided valuable region selection for prompt learning** (2026-11-11)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.105009) | [Google Scholar](https://scholar.google.com/scholar?q=ShapVRP%3A%20Shapley-guided%20valuable%20region%20selection%20for%20prompt%20learning) · DOI: `10.1016/j.cviu.2026.105009`
+
+822. `1C|TMI` **Multi-phase liver CT virtual contrast enhancement and diagnosis based on phase-aware diffusion network** (2026-11-10)
+   - 链接: [原文/DOI](https://doi.org/10.1109/tmi.2026.3752023) | [Google Scholar](https://scholar.google.com/scholar?q=Multi-phase%20liver%20CT%20virtual%20contrast%20enhancement%20and%20diagnosis%20based%20on%20phase-aware%20diffusion%20network) · DOI: `10.1109/tmi.2026.3752023`
+
+823. `1C|MedIA` **Tuda: Tucker-parameterized unified dual-stream asymmetric architecture for label-free 3D subcellular structure prediction** (2026-11-07)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104384) | [Google Scholar](https://scholar.google.com/scholar?q=Tuda%3A%20Tucker-parameterized%20unified%20dual-stream%20asymmetric%20architecture%20for%20label-free%203D%20subcellular%20structure%20prediction) · DOI: `10.1016/j.media.2026.104384`
+
+824. `1C|CVIU` **Asymmetric feature fusion with local enhancement for visual tracking** (2026-11-04)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.104997) | [Google Scholar](https://scholar.google.com/scholar?q=Asymmetric%20feature%20fusion%20with%20local%20enhancement%20for%20visual%20tracking) · DOI: `10.1016/j.cviu.2026.104997`
+
+825. `1C|MedIA` **Depth-compensated regularization for volumetric inverse electrocardiography** (2026-11-03)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104377) | [Google Scholar](https://scholar.google.com/scholar?q=Depth-compensated%20regularization%20for%20volumetric%20inverse%20electrocardiography) · DOI: `10.1016/j.media.2026.104377`
+
+826. `1C|CVIU` **SODA: Stabilized Optimal Transport based Domain Alignment for Domain Generalization via a Dynamic Feature Reservoir** (2026-11-03)
+   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.5611717) | [Google Scholar](https://scholar.google.com/scholar?q=SODA%3A%20Stabilized%20Optimal%20Transport%20based%20Domain%20Alignment%20for%20Domain%20Generalization%20via%20a%20Dynamic%20Feature%20Reservoir) · DOI: `10.1016/j.cviu.2026.104999`
+
+827. `1C|CVIU` **Edge-focus network: Balanced density regression network for cell localization** (2026-11-03)
+   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.6138943) | [Google Scholar](https://scholar.google.com/scholar?q=Edge-focus%20network%3A%20Balanced%20density%20regression%20network%20for%20cell%20localization) · DOI: `10.1016/j.cviu.2026.104995`
+
+828. `1C|CVIU` **Suppress uncertainty in action quality assessment** (2026-11-03)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.cviu.2026.104996) | [Google Scholar](https://scholar.google.com/scholar?q=Suppress%20uncertainty%20in%20action%20quality%20assessment) · DOI: `10.1016/j.cviu.2026.104996`
+
+829. `1C|MedIA` **Meta-PET: A graininess-modulated test-time adaptive network for low-count PET denoising** (2026-11-02)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104366) | [Google Scholar](https://scholar.google.com/scholar?q=Meta-PET%3A%20A%20graininess-modulated%20test-time%20adaptive%20network%20for%20low-count%20PET%20denoising) · DOI: `10.1016/j.media.2026.104366`
+
+830. `1C|AIJ` **Constraint-search collaborative genetic algorithm for Bayesian network structure learning** (2026-11-02)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.artint.2026.104655) | [Google Scholar](https://scholar.google.com/scholar?q=Constraint-search%20collaborative%20genetic%20algorithm%20for%20Bayesian%20network%20structure%20learning) · DOI: `10.1016/j.artint.2026.104655`
+
+831. `1C|MedIA` **MedReShaper: mesh-based AI for 3D anatomical shape completion in orbital fracture reconstruction with controlled technical validation** (2026-11-01)
+   - 链接: [原文/DOI](https://doi.org/10.1016/j.media.2026.104385) | [Google Scholar](https://scholar.google.com/scholar?q=MedReShaper%3A%20mesh-based%20AI%20for%203D%20anatomical%20shape%20completion%20in%20orbital%20fracture%20reconstruction%20with%20controlled%20technical%20validation) · DOI: `10.1016/j.media.2026.104385`
+
+832. `1C|CVIU` **Learning emotion palettes by intervention: Global and spatially grounded color prototypes for emotion-driven image recoloring** (2026-11-01)
+   - 链接: [原文/DOI](https://doi.org/10.2139/ssrn.6778920) | [Google Scholar](https://scholar.google.com/scholar?q=Learning%20emotion%20palettes%20by%20intervention%3A%20Global%20and%20spatially%20grounded%20color%20prototypes%20for%20emotion-driven%20image%20recoloring) · DOI: `10.1016/j.cviu.2026.105028`
 
 833. `2B|ACM MM` **VisionSelector: End-to-End Learnable Visual Token Compression for Efficient Multimodal LLMs** (2026-11-09)
    - 链接: [原文/DOI](https://doi.org/10.1145/3767308.3835408) | [Google Scholar](https://scholar.google.com/scholar?q=VisionSelector%3A%20End-to-End%20Learnable%20Visual%20Token%20Compression%20for%20Efficient%20Multimodal%20LLMs) · DOI: `10.1145/3767308.3835408`
